@@ -138,6 +138,10 @@ Before extending the engine, existing open-source work was surveyed. What was ad
 
 Full notices are in [`licenses/`](licenses/). To rebuild the drum bank from the dataset: `python3 -I scripts/build_groove_bank.py groove-v1.0.0-midionly.zip src/engine/data/groove.json`.
 
+## Full specification
+
+[`docs/SIDEMAN_SPEC.md`](docs/SIDEMAN_SPEC.md) describes the whole app (data model, every generator's rules, MIDI output, interface, reference tables and a porting guide) in enough detail to rebuild it on another platform.
+
 ## Layout
 
 ```
