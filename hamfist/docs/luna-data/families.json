@@ -1,0 +1,2430 @@
+[
+ {
+  "bpm": 112,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 5 6m 4",
+   "6m 4 1 5",
+   "1 4 6m 5",
+   "1 6m 4 5",
+   "4 1 5 6m",
+   "1 3m 4 5"
+  ],
+  "hr": 1,
+  "drums": "pop",
+  "bass": "pop",
+  "comp": "quarters",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "grand",
+  "chords": "epiano",
+  "bassI": "finger",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "pop",
+  "group": "Pop"
+ },
+ {
+  "bpm": 104,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b3 b7",
+   "1m b7 b6 b7",
+   "1m 4m b6 5",
+   "1m b3 b7 4m",
+   "1m b6 b7 1m"
+  ],
+  "hr": 1,
+  "drums": "pop",
+  "bass": "pop",
+  "comp": "push",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "bright",
+  "chords": "polysynth",
+  "bassI": "finger",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "popMinor",
+  "group": "Pop"
+ },
+ {
+  "bpm": 118,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b3 b7",
+   "6m 4 1 5",
+   "1m b7 b6 b6",
+   "1m 4m b6 b7",
+   "4 5 3m 6m"
+  ],
+  "hr": 1,
+  "drums": "synthwave",
+  "bass": "synth",
+  "comp": "eighths",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "909",
+  "lead": "saw",
+  "chords": "polysynth",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "synthpop",
+  "group": "Pop"
+ },
+ {
+  "bpm": 124,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m9 b6maj7 b3maj7 b7",
+   "1m7 4m7",
+   "6m7 2m7 5 1maj7",
+   "1m9 b7 b6maj7 5m7",
+   "4maj7 5 6m7 3m7"
+  ],
+  "hr": 1,
+  "drums": "four",
+  "bass": "offbeat",
+  "comp": "piano",
+  "arp": [
+   "updown",
+   1
+  ],
+  "kit": "909",
+  "lead": "pluck",
+  "chords": "grand",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "dancepop",
+  "group": "Pop"
+ },
+ {
+  "bpm": 72,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1maj7 5 6m7 4maj7",
+   "4maj7 5 3m7 6m7",
+   "1add9 6m7 4maj7 5sus4",
+   "2m7 5 1maj7 6m7"
+  ],
+  "hr": 1,
+  "drums": "ballad",
+  "bass": "half",
+  "comp": "half",
+  "arp": [
+   "broken",
+   2
+  ],
+  "kit": "brush",
+  "lead": "grand",
+  "chords": "grand",
+  "bassI": "finger",
+  "pad": "slowstr",
+  "arpI": "pluck",
+  "id": "ballad",
+  "group": "Pop"
+ },
+ {
+  "bpm": 132,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "4maj7 57 3m7 6m7",
+   "4 5 3m 6m",
+   "1 5 6m 3m 4 1 4 5",
+   "6m 4 5 1",
+   "4maj7 37 6m7 5m7"
+  ],
+  "hr": 1,
+  "drums": "pop",
+  "bass": "root8",
+  "comp": "eighths",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "bright",
+  "chords": "grand",
+  "bassI": "finger",
+  "pad": "strings",
+  "arpI": "pluck",
+  "id": "jpop",
+  "group": "Pop"
+ },
+ {
+  "bpm": 76,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 6m 4 5",
+   "1 6m 2m 5",
+   "1 4 5 4"
+  ],
+  "hr": 1,
+  "drums": "slow12",
+  "bass": "slow12",
+  "comp": "slow12",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "grand",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "choir",
+  "arpI": "pluck",
+  "id": "doowop",
+  "group": "Pop"
+ },
+ {
+  "bpm": 122,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "mixolydian",
+  "progs": [
+   "1 b7 4 1",
+   "1 4 5 4",
+   "1 5 b7 4",
+   "6m 4 1 5",
+   "1 4 1 5",
+   "1 b3 4 1"
+  ],
+  "hr": 1,
+  "drums": "rock",
+  "bass": "rock",
+  "comp": "strum",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "overdrive",
+  "chords": "clean",
+  "bassI": "pick",
+  "pad": "organ",
+  "arpI": "pluck",
+  "id": "rock",
+  "group": "Rock"
+ },
+ {
+  "bpm": 132,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor pentatonic",
+  "progs": [
+   "15 b75 45 15",
+   "15 45 55 45",
+   "15 b35 b75 45",
+   "15 b65 b75 15",
+   "15 55 b75 45"
+  ],
+  "hr": 1,
+  "drums": "rockHard",
+  "bass": "root8",
+  "comp": "chug",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "rock",
+  "lead": "dist",
+  "chords": "dist",
+  "bassI": "pick",
+  "pad": "rockorgan",
+  "arpI": "pluck",
+  "id": "hardrock",
+  "group": "Rock"
+ },
+ {
+  "bpm": 124,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 5 6m 4",
+   "6m 4 1 5",
+   "4 1 5 6m",
+   "1 3m 4 4m"
+  ],
+  "hr": 1,
+  "drums": "rock",
+  "bass": "root8",
+  "comp": "eighths",
+  "arp": [
+   "broken",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "clean",
+  "chords": "clean",
+  "bassI": "pick",
+  "pad": "glass",
+  "arpI": "pluck",
+  "id": "indie",
+  "group": "Rock"
+ },
+ {
+  "bpm": 176,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "15 b75 45 15",
+   "15 45 55 45",
+   "15 b35 b75 45",
+   "15 b65 b75 15",
+   "15 55 b75 45"
+  ],
+  "hr": 1,
+  "drums": "punk",
+  "bass": "root8",
+  "comp": "chug",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "rock",
+  "lead": "overdrive",
+  "chords": "dist",
+  "bassI": "pick",
+  "pad": "rockorgan",
+  "arpI": "pluck",
+  "id": "punk",
+  "group": "Rock"
+ },
+ {
+  "bpm": 96,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "lydian",
+  "progs": [
+   "1maj7 4maj7",
+   "1 3m 4 4",
+   "6m 4maj7 1 5sus4",
+   "1add9 5 4add9 4add9"
+  ],
+  "hr": 1,
+  "drums": "rock",
+  "bass": "root8",
+  "comp": "eighths",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "clean",
+  "chords": "overdrive",
+  "bassI": "pick",
+  "pad": "glass",
+  "arpI": "pluck",
+  "id": "shoegaze",
+  "group": "Rock"
+ },
+ {
+  "bpm": 150,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "15 b65 b75 15",
+   "15 b25 15 b75",
+   "15 b35 b65 55",
+   "15 15 b65 b55",
+   "15 b25 b35 b25"
+  ],
+  "hr": 1,
+  "drums": "metal",
+  "bass": "sixteenths",
+  "comp": "gallop",
+  "arp": [
+   "updown",
+   1
+  ],
+  "kit": "rock",
+  "lead": "dist",
+  "chords": "dist",
+  "bassI": "pick",
+  "pad": "choir",
+  "arpI": "pluck",
+  "id": "metal",
+  "group": "Metal"
+ },
+ {
+  "bpm": 62,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "phrygian",
+  "progs": [
+   "15 b65 b75 15",
+   "15 b25 15 b75",
+   "15 b35 b65 55",
+   "15 15 b65 b55",
+   "15 b25 b35 b25"
+  ],
+  "hr": 2,
+  "drums": "doom",
+  "bass": "hold",
+  "comp": "half",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "rock",
+  "lead": "dist",
+  "chords": "dist",
+  "bassI": "pick",
+  "pad": "church",
+  "arpI": "pluck",
+  "id": "doom",
+  "group": "Metal"
+ },
+ {
+  "bpm": 200,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "phrygian",
+  "progs": [
+   "15 b65 b75 15",
+   "15 b25 15 b75",
+   "15 b35 b65 55",
+   "15 15 b65 b55",
+   "15 b25 b35 b25"
+  ],
+  "hr": 1,
+  "drums": "blast",
+  "bass": "sixteenths",
+  "comp": "chug",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "rock",
+  "lead": "dist",
+  "chords": "dist",
+  "bassI": "pick",
+  "pad": "choir",
+  "arpI": "pluck",
+  "id": "extreme",
+  "group": "Metal"
+ },
+ {
+  "bpm": 160,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "harmonic minor",
+  "progs": [
+   "1m b7 b6 5",
+   "1m 4m 1m 5",
+   "1 6m 4 5"
+  ],
+  "hr": 1,
+  "drums": "twostep",
+  "bass": "root8",
+  "comp": "skank",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "clean",
+  "chords": "clean",
+  "bassI": "pick",
+  "pad": "organ",
+  "arpI": "pluck",
+  "id": "surf",
+  "group": "Rock"
+ },
+ {
+  "bpm": 100,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "minor blues",
+  "progs": [
+   "17 17 17 17 47 47 17 17 57 47 17 57",
+   "17 47 17 17 47 47 17 17 57 47 17 57"
+  ],
+  "hr": 1,
+  "drums": "shuffle",
+  "bass": "boogie",
+  "comp": "charleston",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "overdrive",
+  "chords": "organ",
+  "bassI": "finger",
+  "pad": "organ",
+  "arpI": "pluck",
+  "id": "blues",
+  "group": "Blues"
+ },
+ {
+  "bpm": 62,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "minor blues",
+  "progs": [
+   "1m7 1m7 1m7 1m7 4m7 4m7 1m7 1m7 b67 57 1m7 57"
+  ],
+  "hr": 1,
+  "drums": "slow12",
+  "bass": "slow12",
+  "comp": "slow12",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "clean",
+  "chords": "epiano",
+  "bassI": "finger",
+  "pad": "organ",
+  "arpI": "pluck",
+  "id": "slowblues",
+  "group": "Blues"
+ },
+ {
+  "bpm": 112,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major pentatonic",
+  "progs": [
+   "1 4 1 5",
+   "1 1 4 1 5 5 1 1",
+   "1 5 4 1",
+   "1 4 5 1",
+   "1 6m 4 5"
+  ],
+  "hr": 1,
+  "drums": "train",
+  "bass": "rootfive",
+  "comp": "strum",
+  "arp": [
+   "broken",
+   1
+  ],
+  "kit": "brush",
+  "lead": "steel",
+  "chords": "steel",
+  "bassI": "upright",
+  "pad": "fiddle",
+  "arpI": "banjo",
+  "id": "country",
+  "group": "Country"
+ },
+ {
+  "bpm": 150,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major pentatonic",
+  "progs": [
+   "1 4 1 5",
+   "1 1 4 1 5 5 1 1",
+   "1 5 4 1",
+   "1 4 5 1",
+   "1 6m 4 5"
+  ],
+  "hr": 1,
+  "drums": "none",
+  "bass": "rootfiveQ",
+  "comp": "backbeat",
+  "arp": [
+   "broken",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "banjo",
+  "chords": "steel",
+  "bassI": "upright",
+  "pad": "fiddle",
+  "arpI": "banjo",
+  "id": "bluegrass",
+  "group": "Country"
+ },
+ {
+  "bpm": 100,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 4 1 5",
+   "1 5 6m 4",
+   "6m 5 4 5",
+   "1 4 6m 5",
+   "1 2m 4 1"
+  ],
+  "hr": 1,
+  "drums": "ballad",
+  "bass": "rootfive",
+  "comp": "strum",
+  "arp": [
+   "broken",
+   2
+  ],
+  "kit": "brush",
+  "lead": "steel",
+  "chords": "steel",
+  "bassI": "upright",
+  "pad": "accordion",
+  "arpI": "nylon",
+  "id": "folk",
+  "group": "Folk"
+ },
+ {
+  "bpm": 116,
+  "meter": "6/8",
+  "swing": 0,
+  "scale": "dorian",
+  "progs": [
+   "1m b7 1m b7",
+   "1 b7 4 1",
+   "1m b7 b6 b7",
+   "1 5 1 4",
+   "1m b3 b7 1m"
+  ],
+  "hr": 1,
+  "drums": "jig",
+  "bass": "jig",
+  "comp": "jig",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "brush",
+  "lead": "fiddle",
+  "chords": "steel",
+  "bassI": "upright",
+  "pad": "bagpipe",
+  "arpI": "harp",
+  "id": "celtic",
+  "group": "Folk"
+ },
+ {
+  "bpm": 120,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 1 57 57 57 57 1 1",
+   "1 4 57 1",
+   "1 1 4 4 57 57 1 1"
+  ],
+  "hr": 1,
+  "drums": "polka",
+  "bass": "rootfiveQ",
+  "comp": "backbeat",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "accordion",
+  "chords": "accordion",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "clean",
+  "id": "polka",
+  "group": "Folk"
+ },
+ {
+  "bpm": 138,
+  "meter": "3/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 1 57 57 57 57 1 1",
+   "1 4 57 1",
+   "1 1 4 4 57 57 1 1"
+  ],
+  "hr": 1,
+  "drums": "waltz",
+  "bass": "waltz",
+  "comp": "waltz",
+  "arp": [
+   "up",
+   4
+  ],
+  "kit": "brush",
+  "lead": "violin",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "strings",
+  "arpI": "harp",
+  "id": "waltz",
+  "group": "Folk"
+ },
+ {
+  "bpm": 150,
+  "meter": "7/8",
+  "swing": 0,
+  "scale": "phrygian dominant",
+  "progs": [
+   "1m b7 1m 57",
+   "1 b2 1 4m",
+   "1m 4m 57 1m"
+  ],
+  "hr": 1,
+  "drums": "balkan7",
+  "bass": "balkan7",
+  "comp": "balkan7",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "accordion",
+  "chords": "accordion",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "violin",
+  "id": "balkan",
+  "group": "Folk"
+ },
+ {
+  "bpm": 132,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "phrygian dominant",
+  "progs": [
+   "1 4m 1 b7m",
+   "1 1 4m 1",
+   "1 b2 1 4m"
+  ],
+  "hr": 1,
+  "drums": "polka",
+  "bass": "rootfiveQ",
+  "comp": "backbeat",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "violin",
+  "chords": "accordion",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "violin",
+  "id": "klezmer",
+  "group": "Folk"
+ },
+ {
+  "bpm": 140,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "bebop major",
+  "progs": [
+   "2m7 57 1maj7 6m7",
+   "1maj7 6m7 2m7 57",
+   "2m7 57 1maj7 4maj7",
+   "3m7 67 2m7 57",
+   "1maj7 17 4maj7 4m6"
+  ],
+  "hr": 1,
+  "drums": "swing",
+  "bass": "walking",
+  "comp": "charleston",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "brush",
+  "lead": "sax",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "vibes",
+  "arpI": "jazzgtr",
+  "id": "swing",
+  "group": "Jazz"
+ },
+ {
+  "bpm": 126,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "dorian",
+  "progs": [
+   "2m7b5 57b9 1m7 1m6",
+   "1m7 4m7 2m7b5 57b9",
+   "1m7 b6maj7 2m7b5 57b9",
+   "1m9 4m9 b7 b3maj7"
+  ],
+  "hr": 1,
+  "drums": "swing",
+  "bass": "walking",
+  "comp": "swing",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "brush",
+  "lead": "trumpet",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "vibes",
+  "arpI": "jazzgtr",
+  "id": "jazzMinor",
+  "group": "Jazz"
+ },
+ {
+  "bpm": 132,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "dorian",
+  "progs": [
+   "1m7 1m7 b2maj7 1m7",
+   "1m7 47",
+   "1m11 1m11 b7 1m11",
+   "1sus4 1m7"
+  ],
+  "hr": 2,
+  "drums": "swing",
+  "bass": "walking",
+  "comp": "swing",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "brush",
+  "lead": "trumpet",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "vibes",
+  "arpI": "jazzgtr",
+  "id": "modal",
+  "group": "Jazz"
+ },
+ {
+  "bpm": 112,
+  "meter": "4/4",
+  "swing": 0.1,
+  "scale": "dorian",
+  "progs": [
+   "1m9 b3maj7 4m9 b7",
+   "1maj9 b7maj7 b6maj7 513",
+   "1m11 47 b3maj7 2m7b5"
+  ],
+  "hr": 1,
+  "drums": "funk",
+  "bass": "funk",
+  "comp": "soul",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "saw",
+  "chords": "epiano",
+  "bassI": "fretless",
+  "pad": "polysynth",
+  "arpI": "clean",
+  "id": "fusion",
+  "group": "Jazz"
+ },
+ {
+  "bpm": 104,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 67 27 57",
+   "1 1 4 4m 1 57 1 1",
+   "1 37 67 27 57 57 1 1"
+  ],
+  "hr": 1,
+  "drums": "none",
+  "bass": "march",
+  "comp": "backbeat",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "bright",
+  "chords": "bright",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "banjo",
+  "id": "ragtime",
+  "group": "Jazz"
+ },
+ {
+  "bpm": 190,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 67 27 57",
+   "1 1 4 4m 1 57 1 1",
+   "1 37 67 27 57 57 1 1"
+  ],
+  "hr": 1,
+  "drums": "swingHot",
+  "bass": "twofeel",
+  "comp": "charleston",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "trumpet",
+  "chords": "banjo",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "banjo",
+  "id": "dixie",
+  "group": "Jazz"
+ },
+ {
+  "bpm": 168,
+  "meter": "5/4",
+  "swing": 0,
+  "scale": "dorian",
+  "progs": [
+   "1m7 5m7",
+   "1m7 47"
+  ],
+  "hr": 1,
+  "drums": "five",
+  "bass": "five",
+  "comp": "five",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "brush",
+  "lead": "sax",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "vibes",
+  "arpI": "pluck",
+  "id": "five",
+  "group": "Jazz"
+ },
+ {
+  "bpm": 104,
+  "meter": "4/4",
+  "swing": 0.08,
+  "scale": "major",
+  "progs": [
+   "1maj7 3m7 4maj7 5",
+   "4maj7 3m7 2m7 1maj7",
+   "1 6m 4 5",
+   "2m7 3m7 4maj7 59sus4"
+  ],
+  "hr": 1,
+  "drums": "motown",
+  "bass": "motown",
+  "comp": "backbeat",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "epiano",
+  "chords": "epiano",
+  "bassI": "finger",
+  "pad": "strings",
+  "arpI": "clean",
+  "id": "soul",
+  "group": "Soul & Funk"
+ },
+ {
+  "bpm": 106,
+  "meter": "4/4",
+  "swing": 0.12,
+  "scale": "dorian",
+  "progs": [
+   "1m7 47",
+   "19 19 49 19",
+   "1m7 1m7 47 47",
+   "17#9",
+   "1m7 b7 47 1m7"
+  ],
+  "hr": 1,
+  "drums": "funk",
+  "bass": "funk",
+  "comp": "funk",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "clav",
+  "chords": "muted",
+  "bassI": "slap",
+  "pad": "brass",
+  "arpI": "clav",
+  "id": "funk",
+  "group": "Soul & Funk"
+ },
+ {
+  "bpm": 118,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "dorian",
+  "progs": [
+   "1m7 4m7 b7 b3maj7",
+   "2m7 57 1maj7 6m7",
+   "1m7 b3 4m7 5m7",
+   "6m7 2m7 5 1maj7"
+  ],
+  "hr": 1,
+  "drums": "disco",
+  "bass": "disco",
+  "comp": "clav",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "strings",
+  "chords": "epiano",
+  "bassI": "finger",
+  "pad": "strings",
+  "arpI": "muted",
+  "id": "disco",
+  "group": "Soul & Funk"
+ },
+ {
+  "bpm": 84,
+  "meter": "4/4",
+  "swing": 0.18,
+  "scale": "dorian",
+  "progs": [
+   "2m9 59sus4 1maj9 6m9",
+   "4maj9 3m7 2m9 1maj9",
+   "1m9 4m9 b6maj7 57#9",
+   "1maj9 b7maj7 4maj9 59sus4"
+  ],
+  "hr": 1,
+  "drums": "boombap",
+  "bass": "hiphop",
+  "comp": "soul",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "epiano",
+  "chords": "epiano",
+  "bassI": "sub",
+  "pad": "pad",
+  "arpI": "bell",
+  "id": "rnb",
+  "group": "Soul & Funk"
+ },
+ {
+  "bpm": 96,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 17 4 4m6 1 5 1 5",
+   "1 3m7 4 59sus4",
+   "4 5 3m7 6m7 2m7 57 1 1",
+   "1 6m7 2m7 57"
+  ],
+  "hr": 1,
+  "drums": "shuffle",
+  "bass": "shuffle",
+  "comp": "shuffle",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "grand",
+  "chords": "organ",
+  "bassI": "finger",
+  "pad": "choir",
+  "arpI": "pluck",
+  "id": "gospel",
+  "group": "Soul & Funk"
+ },
+ {
+  "bpm": 90,
+  "meter": "4/4",
+  "swing": 0.22,
+  "scale": "minor pentatonic",
+  "progs": [
+   "1m7 4m7",
+   "1m9 b6maj7",
+   "1m b6 5 5",
+   "2m7 3m7 1maj7 1maj7",
+   "1m7 b7 b6maj7 57"
+  ],
+  "hr": 1,
+  "drums": "boombap",
+  "bass": "hiphop",
+  "comp": "soul",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "lofi",
+  "lead": "epiano",
+  "chords": "epiano",
+  "bassI": "sub",
+  "pad": "strings",
+  "arpI": "vibes",
+  "id": "boombap",
+  "group": "Hip-Hop"
+ },
+ {
+  "bpm": 140,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "harmonic minor",
+  "progs": [
+   "1m b6 1m b7",
+   "1m 1m b6 57",
+   "1m b2 1m b7",
+   "1m 4m b6 5m"
+  ],
+  "hr": 2,
+  "drums": "trap",
+  "bass": "sub",
+  "comp": "trap",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "bell",
+  "chords": "grand",
+  "bassI": "sub",
+  "pad": "choir",
+  "arpI": "pluck",
+  "id": "trap",
+  "group": "Hip-Hop"
+ },
+ {
+  "bpm": 78,
+  "meter": "4/4",
+  "swing": 0.26,
+  "scale": "dorian",
+  "progs": [
+   "2m9 59sus4 1maj9 6m9",
+   "1maj7 3m7 6m7 2m7",
+   "4maj7 3m7 2m7 1maj7",
+   "1maj9 4maj9",
+   "6m9 2m9 5 1maj7"
+  ],
+  "hr": 1,
+  "drums": "lofi",
+  "bass": "hiphop",
+  "comp": "soul",
+  "arp": [
+   "broken",
+   2
+  ],
+  "kit": "lofi",
+  "lead": "epiano",
+  "chords": "epiano",
+  "bassI": "upright",
+  "pad": "pad",
+  "arpI": "nylon",
+  "id": "lofi",
+  "group": "Hip-Hop"
+ },
+ {
+  "bpm": 142,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "harmonic minor",
+  "progs": [
+   "1m b6 1m b7",
+   "1m 1m b6 57",
+   "1m b2 1m b7",
+   "1m 4m b6 5m"
+  ],
+  "hr": 2,
+  "drums": "drill",
+  "bass": "drill",
+  "comp": "trap",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "grand",
+  "chords": "strings",
+  "bassI": "sub",
+  "pad": "choir",
+  "arpI": "bell",
+  "id": "drill",
+  "group": "Hip-Hop"
+ },
+ {
+  "bpm": 124,
+  "meter": "4/4",
+  "swing": 0.1,
+  "scale": "dorian",
+  "progs": [
+   "1m9 b6maj7 b3maj7 b7",
+   "1m7 4m7",
+   "6m7 2m7 5 1maj7",
+   "1m9 b7 b6maj7 5m7",
+   "4maj7 5 6m7 3m7"
+  ],
+  "hr": 1,
+  "drums": "house",
+  "bass": "offbeat",
+  "comp": "house",
+  "arp": [
+   "updown",
+   1
+  ],
+  "kit": "909",
+  "lead": "pluck",
+  "chords": "organ",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "house",
+  "group": "House"
+ },
+ {
+  "bpm": 120,
+  "meter": "4/4",
+  "swing": 0.14,
+  "scale": "dorian",
+  "progs": [
+   "1m9 4m9",
+   "1m9 b6maj9 b3maj9 b7",
+   "2m9 59sus4 1maj9 1maj9",
+   "1m11 b3maj7 4m9 b6maj7"
+  ],
+  "hr": 2,
+  "drums": "house",
+  "bass": "twostep",
+  "comp": "house",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "909",
+  "lead": "epiano",
+  "chords": "epiano",
+  "bassI": "sub",
+  "pad": "pad",
+  "arpI": "vibes",
+  "id": "deephouse",
+  "group": "House"
+ },
+ {
+  "bpm": 132,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "phrygian",
+  "progs": [
+   "1m",
+   "1m 1m 1m b2",
+   "1m 1m 1m b6",
+   "15",
+   "1m 5m"
+  ],
+  "hr": 4,
+  "drums": "techno",
+  "bass": "rolling",
+  "comp": "stab",
+  "arp": [
+   "random",
+   1
+  ],
+  "kit": "909",
+  "lead": "square",
+  "chords": "polysynth",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "acid",
+  "id": "techno",
+  "group": "Techno"
+ },
+ {
+  "bpm": 138,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b3 b7",
+   "1m b7 b6 5m",
+   "6m 4 1 5",
+   "1m b6 b7 5m",
+   "1m 4m b6 b7"
+  ],
+  "hr": 1,
+  "drums": "trance",
+  "bass": "rolling",
+  "comp": "gate",
+  "arp": [
+   "updown",
+   1
+  ],
+  "kit": "909",
+  "lead": "supersaw",
+  "chords": "supersaw",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "trance",
+  "group": "Trance"
+ },
+ {
+  "bpm": 174,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b7 1m",
+   "1m9 b3maj7 b6maj7 b7",
+   "1m 1m b6 5m",
+   "1m7 4m7 b6maj7 57"
+  ],
+  "hr": 2,
+  "drums": "dnb",
+  "bass": "reese",
+  "comp": "push",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "909",
+  "lead": "epiano",
+  "chords": "pad",
+  "bassI": "reese",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "dnb",
+  "group": "Bass Music"
+ },
+ {
+  "bpm": 140,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "phrygian",
+  "progs": [
+   "1m b6 1m 5m",
+   "1m b2maj7",
+   "1m 1m b6 b6",
+   "1m 4m 1m b2"
+  ],
+  "hr": 2,
+  "drums": "halftime",
+  "bass": "reese",
+  "comp": "stab",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "saw",
+  "chords": "polysynth",
+  "bassI": "reese",
+  "pad": "choir",
+  "arpI": "square",
+  "id": "dubstep",
+  "group": "Bass Music"
+ },
+ {
+  "bpm": 132,
+  "meter": "4/4",
+  "swing": 0.24,
+  "scale": "dorian",
+  "progs": [
+   "1m9 4m9",
+   "1m9 b6maj9 b3maj9 b7",
+   "2m9 59sus4 1maj9 1maj9",
+   "1m11 b3maj7 4m9 b6maj7"
+  ],
+  "hr": 1,
+  "drums": "garage",
+  "bass": "twostep",
+  "comp": "house",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "909",
+  "lead": "organ",
+  "chords": "epiano",
+  "bassI": "sub",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "garage",
+  "group": "Bass Music"
+ },
+ {
+  "bpm": 132,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b7 1m",
+   "1m9 b3maj7 b6maj7 b7",
+   "1m 1m b6 5m",
+   "1m7 4m7 b6maj7 57"
+  ],
+  "hr": 1,
+  "drums": "breaks",
+  "bass": "funk",
+  "comp": "stab",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "909",
+  "lead": "saw",
+  "chords": "polysynth",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "acid",
+  "id": "breaks",
+  "group": "Bass Music"
+ },
+ {
+  "bpm": 126,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m",
+   "1m 1m 1m b2",
+   "1m 1m 1m b6",
+   "15",
+   "1m 5m"
+  ],
+  "hr": 2,
+  "drums": "electro",
+  "bass": "synth",
+  "comp": "stab",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "808",
+  "lead": "square",
+  "chords": "polysynth",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "square",
+  "id": "electro",
+  "group": "Electronic"
+ },
+ {
+  "bpm": 100,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b3 b7",
+   "6m 4 1 5",
+   "1m b7 b6 b6",
+   "1m 4m b6 b7",
+   "4 5 3m 6m"
+  ],
+  "hr": 1,
+  "drums": "synthwave",
+  "bass": "synth",
+  "comp": "pad",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "909",
+  "lead": "saw",
+  "chords": "polysynth",
+  "bassI": "synthbass",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "synthwave",
+  "group": "Electronic"
+ },
+ {
+  "bpm": 128,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "lydian",
+  "progs": [
+   "1maj7 4maj7",
+   "1sus2 6m7 4maj7 1sus2",
+   "1add9 1add9 4add9 4add9",
+   "1maj7 2",
+   "6m9 4maj9"
+  ],
+  "hr": 2,
+  "drums": "idm",
+  "bass": "twostep",
+  "comp": "push",
+  "arp": [
+   "random",
+   1
+  ],
+  "kit": "808",
+  "lead": "bell",
+  "chords": "glass",
+  "bassI": "sub",
+  "pad": "glass",
+  "arpI": "kalimba",
+  "id": "idm",
+  "group": "Electronic"
+ },
+ {
+  "bpm": 150,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "4maj7 57 3m7 6m7",
+   "4 5 3m 6m",
+   "1 5 6m 3m 4 1 4 5",
+   "6m 4 5 1",
+   "4maj7 37 6m7 5m7"
+  ],
+  "hr": 1,
+  "drums": "electro",
+  "bass": "octaves",
+  "comp": "eighths",
+  "arp": [
+   "up",
+   1
+  ],
+  "kit": "808",
+  "lead": "chip",
+  "chords": "chip",
+  "bassI": "chip",
+  "pad": "square",
+  "arpI": "chip",
+  "id": "chiptune",
+  "group": "Electronic"
+ },
+ {
+  "bpm": 70,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "lydian",
+  "progs": [
+   "1maj7 4maj7",
+   "1sus2 6m7 4maj7 1sus2",
+   "1add9 1add9 4add9 4add9",
+   "1maj7 2",
+   "6m9 4maj9"
+  ],
+  "hr": 2,
+  "drums": "none",
+  "bass": "hold",
+  "comp": "pad",
+  "arp": [
+   "random",
+   4
+  ],
+  "kit": "acoustic",
+  "lead": "glass",
+  "chords": "pad",
+  "bassI": "sub",
+  "pad": "slowstr",
+  "arpI": "bell",
+  "id": "ambient",
+  "group": "Ambient"
+ },
+ {
+  "bpm": 60,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "phrygian",
+  "progs": [
+   "1m b6 1m 5m",
+   "1m b2maj7",
+   "1m 1m b6 b6",
+   "1m 4m 1m b2"
+  ],
+  "hr": 4,
+  "drums": "none",
+  "bass": "hold",
+  "comp": "pad",
+  "arp": [
+   "random",
+   4
+  ],
+  "kit": "acoustic",
+  "lead": "glass",
+  "chords": "choir",
+  "bassI": "sub",
+  "pad": "slowstr",
+  "arpI": "bell",
+  "id": "darkambient",
+  "group": "Ambient"
+ },
+ {
+  "bpm": 92,
+  "meter": "4/4",
+  "swing": 0.15,
+  "scale": "dorian",
+  "progs": [
+   "2m9 59sus4 1maj9 6m9",
+   "1maj7 3m7 6m7 2m7",
+   "4maj7 3m7 2m7 1maj7",
+   "1maj9 4maj9",
+   "6m9 2m9 5 1maj7"
+  ],
+  "hr": 1,
+  "drums": "lofi",
+  "bass": "dub",
+  "comp": "soul",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "lofi",
+  "lead": "epiano",
+  "chords": "pad",
+  "bassI": "sub",
+  "pad": "strings",
+  "arpI": "kalimba",
+  "id": "downtempo",
+  "group": "Ambient"
+ },
+ {
+  "bpm": 76,
+  "meter": "4/4",
+  "swing": 0.2,
+  "scale": "major",
+  "progs": [
+   "1 4",
+   "1 5",
+   "1m b7",
+   "1 4 1 5",
+   "1m 4m",
+   "1 2m"
+  ],
+  "hr": 1,
+  "drums": "onedrop",
+  "bass": "reggae",
+  "comp": "skank",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "organ",
+  "chords": "muted",
+  "bassI": "finger",
+  "pad": "organ",
+  "arpI": "clean",
+  "id": "reggae",
+  "group": "Reggae"
+ },
+ {
+  "bpm": 72,
+  "meter": "4/4",
+  "swing": 0.16,
+  "scale": "minor",
+  "progs": [
+   "1m b7",
+   "1m 4m",
+   "1m 1m b7 b6",
+   "1 4"
+  ],
+  "hr": 2,
+  "drums": "steppers",
+  "bass": "dub",
+  "comp": "skank",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "organ",
+  "chords": "muted",
+  "bassI": "sub",
+  "pad": "organ",
+  "arpI": "clean",
+  "id": "dubreggae",
+  "group": "Reggae"
+ },
+ {
+  "bpm": 150,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 4",
+   "1 5",
+   "1m b7",
+   "1 4 1 5",
+   "1m 4m",
+   "1 2m"
+  ],
+  "hr": 1,
+  "drums": "ska",
+  "bass": "root4",
+  "comp": "skank",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "trumpet",
+  "chords": "clean",
+  "bassI": "finger",
+  "pad": "brass",
+  "arpI": "organ",
+  "id": "ska",
+  "group": "Reggae"
+ },
+ {
+  "bpm": 98,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b7",
+   "1m 4m",
+   "1m 1m b7 b6",
+   "1 4"
+  ],
+  "hr": 1,
+  "drums": "dancehall",
+  "bass": "dembow",
+  "comp": "tresillo",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "saw",
+  "chords": "polysynth",
+  "bassI": "sub",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "dancehall",
+  "group": "Reggae"
+ },
+ {
+  "bpm": 94,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b3 b7",
+   "1m b7 b6 b7",
+   "1m 4m b6 5",
+   "1m b3 b7 4m",
+   "1m b6 b7 1m"
+  ],
+  "hr": 1,
+  "drums": "dembow",
+  "bass": "dembow",
+  "comp": "tresillo",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "pluck",
+  "chords": "nylon",
+  "bassI": "sub",
+  "pad": "pad",
+  "arpI": "pluck",
+  "id": "reggaeton",
+  "group": "Latin"
+ },
+ {
+  "bpm": 96,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "dorian",
+  "progs": [
+   "1m7 4m7 57 1m7",
+   "2m7 57 1maj7 6m7",
+   "1 4 5 4",
+   "1m b7 b6 57"
+  ],
+  "hr": 1,
+  "drums": "salsa",
+  "bass": "tumbao",
+  "comp": "montuno",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "latin",
+  "lead": "trumpet",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "vibes",
+  "id": "salsa",
+  "group": "Latin"
+ },
+ {
+  "bpm": 132,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1maj7 1maj7 27 27 2m7 57 1maj7 57",
+   "1maj9 6m7 2m9 57",
+   "1m7 4m7 b7 b3maj7",
+   "2m7 57 1maj7 67"
+  ],
+  "hr": 1,
+  "drums": "bossa",
+  "bass": "bossa",
+  "comp": "bossa",
+  "arp": [
+   "broken",
+   2
+  ],
+  "kit": "brush",
+  "lead": "flute",
+  "chords": "nylon",
+  "bassI": "upright",
+  "pad": "strings",
+  "arpI": "nylon",
+  "id": "bossa",
+  "group": "Latin"
+ },
+ {
+  "bpm": 104,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1maj7 1maj7 27 27 2m7 57 1maj7 57",
+   "1maj9 6m7 2m9 57",
+   "1m7 4m7 b7 b3maj7",
+   "2m7 57 1maj7 67"
+  ],
+  "hr": 1,
+  "drums": "samba",
+  "bass": "samba",
+  "comp": "bossa",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "latin",
+  "lead": "nylon",
+  "chords": "nylon",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "nylon",
+  "id": "samba",
+  "group": "Latin"
+ },
+ {
+  "bpm": 92,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m 4m 57 1m",
+   "1 4 5 4",
+   "1m b7 b6 57",
+   "2m7 57 1maj7 1maj7",
+   "1 57 57 1"
+  ],
+  "hr": 1,
+  "drums": "cumbia",
+  "bass": "cumbia",
+  "comp": "skank",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "latin",
+  "lead": "accordion",
+  "chords": "nylon",
+  "bassI": "finger",
+  "pad": "brass",
+  "arpI": "nylon",
+  "id": "cumbia",
+  "group": "Latin"
+ },
+ {
+  "bpm": 126,
+  "meter": "3/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 1 57 57 57 57 1 1",
+   "1 4 57 1",
+   "1 1 4 4 57 57 1 1"
+  ],
+  "hr": 1,
+  "drums": "waltz",
+  "bass": "waltz",
+  "comp": "waltz",
+  "arp": [
+   "up",
+   4
+  ],
+  "kit": "acoustic",
+  "lead": "trumpet",
+  "chords": "nylon",
+  "bassI": "upright",
+  "pad": "violin",
+  "arpI": "nylon",
+  "id": "ranchera",
+  "group": "Latin"
+ },
+ {
+  "bpm": 122,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "harmonic minor",
+  "progs": [
+   "1m 1m 57 57 57 57 1m 1m",
+   "1m 4m 57 1m",
+   "1m b7 b6 57"
+  ],
+  "hr": 1,
+  "drums": "tango",
+  "bass": "tango",
+  "comp": "quarters",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "accordion",
+  "chords": "grand",
+  "bassI": "upright",
+  "pad": "strings",
+  "arpI": "violin",
+  "id": "tango",
+  "group": "Latin"
+ },
+ {
+  "bpm": 150,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "phrygian dominant",
+  "progs": [
+   "1 b2 b3 b2",
+   "4m b3 b2 1",
+   "1 b2 1 b7m",
+   "1 b2 b3 4m"
+  ],
+  "hr": 1,
+  "drums": "flamenco",
+  "bass": "afro68",
+  "comp": "flamenco",
+  "arp": [
+   "down",
+   1
+  ],
+  "kit": "latin",
+  "lead": "nylon",
+  "chords": "nylon",
+  "bassI": "upright",
+  "pad": "strings",
+  "arpI": "nylon",
+  "id": "flamenco",
+  "group": "Latin"
+ },
+ {
+  "bpm": 124,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 4 5 4",
+   "1 4 1 5",
+   "1 5 4 5",
+   "1 6m 4 5"
+  ],
+  "hr": 1,
+  "drums": "soca",
+  "bass": "root8",
+  "comp": "tresillo",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "latin",
+  "lead": "steeldrum",
+  "chords": "steeldrum",
+  "bassI": "finger",
+  "pad": "brass",
+  "arpI": "steeldrum",
+  "id": "soca",
+  "group": "Caribbean"
+ },
+ {
+  "bpm": 108,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "dorian",
+  "progs": [
+   "1m7",
+   "1m7 47",
+   "17 47",
+   "1m7 b7"
+  ],
+  "hr": 2,
+  "drums": "afrobeat",
+  "bass": "afro",
+  "comp": "funk",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "latin",
+  "lead": "sax",
+  "chords": "muted",
+  "bassI": "finger",
+  "pad": "brass",
+  "arpI": "organ",
+  "id": "afrobeat",
+  "group": "African"
+ },
+ {
+  "bpm": 104,
+  "meter": "4/4",
+  "swing": 0.1,
+  "scale": "minor",
+  "progs": [
+   "1m b7 b6 b7",
+   "6m 4 1 5",
+   "1m7 4m7 b7 b3maj7",
+   "1m b6 b3 b7",
+   "4maj7 5 6m7 6m7"
+  ],
+  "hr": 1,
+  "drums": "afrobeats",
+  "bass": "dembow",
+  "comp": "tresillo",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "pluck",
+  "chords": "epiano",
+  "bassI": "sub",
+  "pad": "pad",
+  "arpI": "marimba",
+  "id": "afrobeats",
+  "group": "African"
+ },
+ {
+  "bpm": 112,
+  "meter": "4/4",
+  "swing": 0.1,
+  "scale": "dorian",
+  "progs": [
+   "1m9 4m9",
+   "1m9 b6maj9 b3maj9 b7",
+   "2m9 59sus4 1maj9 1maj9",
+   "1m11 b3maj7 4m9 b6maj7"
+  ],
+  "hr": 2,
+  "drums": "amapiano",
+  "bass": "log",
+  "comp": "amapiano",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "808",
+  "lead": "epiano",
+  "chords": "epiano",
+  "bassI": "log",
+  "pad": "pad",
+  "arpI": "flute",
+  "id": "amapiano",
+  "group": "African"
+ },
+ {
+  "bpm": 118,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 4 5 4",
+   "1 4 1 5",
+   "1 5 4 5",
+   "1 6m 4 5"
+  ],
+  "hr": 1,
+  "drums": "highlife",
+  "bass": "highlife",
+  "comp": "montuno",
+  "arp": [
+   "broken",
+   1
+  ],
+  "kit": "latin",
+  "lead": "clean",
+  "chords": "clean",
+  "bassI": "finger",
+  "pad": "brass",
+  "arpI": "clean",
+  "id": "highlife",
+  "group": "African"
+ },
+ {
+  "bpm": 110,
+  "meter": "12/8",
+  "swing": 0,
+  "scale": "minor pentatonic",
+  "progs": [
+   "1m7",
+   "1m7 47",
+   "17 47",
+   "1m7 b7"
+  ],
+  "hr": 2,
+  "drums": "afro68",
+  "bass": "afro68",
+  "comp": "afro68",
+  "arp": [
+   "updown",
+   1
+  ],
+  "kit": "latin",
+  "lead": "kalimba",
+  "chords": "marimba",
+  "bassI": "finger",
+  "pad": "choir",
+  "arpI": "kalimba",
+  "id": "afro68",
+  "group": "African"
+ },
+ {
+  "bpm": 100,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "double harmonic major",
+  "progs": [
+   "1 b2 1 b7m",
+   "1 4m 1 b2",
+   "1 b2 b7m 1",
+   "1 1 4m 1"
+  ],
+  "hr": 2,
+  "drums": "arabic",
+  "bass": "rootfive",
+  "comp": "tresillo",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "latin",
+  "lead": "oud",
+  "chords": "oud",
+  "bassI": "fretless",
+  "pad": "strings",
+  "arpI": "oud",
+  "id": "arabic",
+  "group": "Middle East"
+ },
+ {
+  "bpm": 84,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "kafi raga",
+  "progs": [
+   "1sus4",
+   "15",
+   "1sus2"
+  ],
+  "hr": 4,
+  "drums": "bhangra",
+  "bass": "hold",
+  "comp": "pad",
+  "arp": [
+   "updown",
+   2
+  ],
+  "kit": "latin",
+  "lead": "sitar",
+  "chords": "harmonica",
+  "bassI": "fretless",
+  "pad": "slowstr",
+  "arpI": "sitar",
+  "id": "raga",
+  "group": "South Asia"
+ },
+ {
+  "bpm": 112,
+  "meter": "4/4",
+  "swing": 0.12,
+  "scale": "harmonic minor",
+  "progs": [
+   "1m b6 b3 b7",
+   "1m b7 b6 b7",
+   "1m 4m b6 5",
+   "1m b3 b7 4m",
+   "1m b6 b7 1m"
+  ],
+  "hr": 1,
+  "drums": "bhangra",
+  "bass": "root8",
+  "comp": "tresillo",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "latin",
+  "lead": "sitar",
+  "chords": "strings",
+  "bassI": "finger",
+  "pad": "strings",
+  "arpI": "bell",
+  "id": "bollywood",
+  "group": "South Asia"
+ },
+ {
+  "bpm": 84,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major pentatonic",
+  "progs": [
+   "1sus2 5sus4",
+   "15 45",
+   "1sus2 6m7 4add9 5sus4",
+   "1add9 4add9"
+  ],
+  "hr": 2,
+  "drums": "none",
+  "bass": "half",
+  "comp": "half",
+  "arp": [
+   "broken",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "koto",
+  "chords": "harp",
+  "bassI": "fretless",
+  "pad": "slowstr",
+  "arpI": "koto",
+  "id": "eastasia",
+  "group": "East Asia"
+ },
+ {
+  "bpm": 96,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "pelog",
+  "progs": [
+   "15",
+   "1sus4",
+   "15 15 15 45"
+  ],
+  "hr": 4,
+  "drums": "none",
+  "bass": "half",
+  "comp": "eighths",
+  "arp": [
+   "converge",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "bell",
+  "chords": "marimba",
+  "bassI": "sub",
+  "pad": "glass",
+  "arpI": "kalimba",
+  "id": "gamelan",
+  "group": "Southeast Asia"
+ },
+ {
+  "bpm": 104,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 4 5 1",
+   "1 6m 4 5",
+   "1 5 6m 3m 4 1 4 5",
+   "1 2m 57 1",
+   "1 4 2m 57"
+  ],
+  "hr": 1,
+  "drums": "none",
+  "bass": "half",
+  "comp": "half",
+  "arp": [
+   "alberti",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "grand",
+  "chords": "strings",
+  "bassI": "pizz",
+  "pad": "strings",
+  "arpI": "grand",
+  "id": "classical",
+  "group": "Classical"
+ },
+ {
+  "bpm": 96,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "harmonic minor",
+  "progs": [
+   "1m 4m 57 1m",
+   "1m b7 b6 57",
+   "1m 4m b7 b3 b6 2dim 57 1m",
+   "1 5 6m 3m 4 1 4 5"
+  ],
+  "hr": 1,
+  "drums": "none",
+  "bass": "root4",
+  "comp": "half",
+  "arp": [
+   "alberti",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "harpsi",
+  "chords": "harpsi",
+  "bassI": "pizz",
+  "pad": "church",
+  "arpI": "harpsi",
+  "id": "baroque",
+  "group": "Classical"
+ },
+ {
+  "bpm": 68,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 3m 4 4m",
+   "1maj7 6m 2m7 57",
+   "1m b6 4m 57",
+   "1 5 6m 4maj7 2m7 57 1 1"
+  ],
+  "hr": 1,
+  "drums": "none",
+  "bass": "hold",
+  "comp": "pad",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "grand",
+  "chords": "strings",
+  "bassI": "pizz",
+  "pad": "slowstr",
+  "arpI": "grand",
+  "id": "romantic",
+  "group": "Classical"
+ },
+ {
+  "bpm": 126,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "lydian",
+  "progs": [
+   "1maj7 4maj7",
+   "1sus2 6m7 4maj7 1sus2",
+   "1add9 1add9 4add9 4add9",
+   "1maj7 2",
+   "6m9 4maj9"
+  ],
+  "hr": 2,
+  "drums": "none",
+  "bass": "hold",
+  "comp": "eighths",
+  "arp": [
+   "updown",
+   1
+  ],
+  "kit": "acoustic",
+  "lead": "marimba",
+  "chords": "grand",
+  "bassI": "pizz",
+  "pad": "strings",
+  "arpI": "marimba",
+  "id": "minimalism",
+  "group": "Classical"
+ },
+ {
+  "bpm": 92,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "minor",
+  "progs": [
+   "1m b6 b3 b7",
+   "6m 4 1 5",
+   "1m 4 1m 4",
+   "1m b6 1m 57",
+   "1 3 4 4m"
+  ],
+  "hr": 1,
+  "drums": "march",
+  "bass": "root8",
+  "comp": "eighths",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "rock",
+  "lead": "brass",
+  "chords": "strings",
+  "bassI": "pizz",
+  "pad": "choir",
+  "arpI": "pizz",
+  "id": "cinematic",
+  "group": "Screen"
+ },
+ {
+  "bpm": 116,
+  "meter": "4/4",
+  "swing": 0,
+  "scale": "major",
+  "progs": [
+   "1 1 57 57 57 57 1 1",
+   "1 4 57 1",
+   "1 1 4 4 57 57 1 1"
+  ],
+  "hr": 1,
+  "drums": "march",
+  "bass": "march",
+  "comp": "backbeat",
+  "arp": [
+   "up",
+   2
+  ],
+  "kit": "acoustic",
+  "lead": "trumpet",
+  "chords": "brass",
+  "bassI": "upright",
+  "pad": "brass",
+  "arpI": "flute",
+  "id": "march",
+  "group": "Classical"
+ }
+]

@@ -1,0 +1,1034 @@
+{
+ "noteNames": [
+  "C",
+  "Db",
+  "D",
+  "Eb",
+  "E",
+  "F",
+  "F#",
+  "G",
+  "Ab",
+  "A",
+  "Bb",
+  "B"
+ ],
+ "scales": {
+  "major": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9,
+   11
+  ],
+  "mixolydian": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9,
+   10
+  ],
+  "minor": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   8,
+   10
+  ],
+  "lydian": [
+   0,
+   2,
+   4,
+   6,
+   7,
+   9,
+   11
+  ],
+  "major pentatonic": [
+   0,
+   2,
+   4,
+   7,
+   9
+  ],
+  "major blues": [
+   0,
+   2,
+   3,
+   4,
+   7,
+   9
+  ],
+  "harmonic minor": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   8,
+   11
+  ],
+  "dorian": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   9,
+   10
+  ],
+  "minor blues": [
+   0,
+   3,
+   5,
+   6,
+   7,
+   10
+  ],
+  "minor pentatonic": [
+   0,
+   3,
+   5,
+   7,
+   10
+  ],
+  "phrygian": [
+   0,
+   1,
+   3,
+   5,
+   7,
+   8,
+   10
+  ],
+  "phrygian dominant": [
+   0,
+   1,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "locrian": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   8,
+   10
+  ],
+  "bebop major": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   8,
+   9,
+   11
+  ],
+  "bebop": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9,
+   10,
+   11
+  ],
+  "chromatic": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "minor six pentatonic": [
+   0,
+   3,
+   5,
+   7,
+   9
+  ],
+  "double harmonic major": [
+   0,
+   1,
+   4,
+   5,
+   7,
+   8,
+   11
+  ],
+  "persian": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   8,
+   11
+  ],
+  "kafi raga": [
+   0,
+   3,
+   4,
+   5,
+   7,
+   9,
+   10,
+   11
+  ],
+  "todi raga": [
+   0,
+   1,
+   3,
+   6,
+   7,
+   8,
+   11
+  ],
+  "purvi raga": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11
+  ],
+  "malkos raga": [
+   0,
+   3,
+   5,
+   8,
+   10
+  ],
+  "hirajoshi": [
+   0,
+   2,
+   3,
+   7,
+   8
+  ],
+  "in-sen": [
+   0,
+   1,
+   5,
+   7,
+   10
+  ],
+  "iwato": [
+   0,
+   1,
+   5,
+   6,
+   10
+  ],
+  "kumoijoshi": [
+   0,
+   1,
+   5,
+   7,
+   8
+  ],
+  "ritusen": [
+   0,
+   2,
+   5,
+   7,
+   9
+  ],
+  "pelog": [
+   0,
+   1,
+   3,
+   7,
+   8
+  ],
+  "balinese": [
+   0,
+   1,
+   3,
+   5,
+   7,
+   8,
+   11
+  ],
+  "vietnamese 1": [
+   0,
+   3,
+   5,
+   7,
+   8
+  ],
+  "whole tone": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "half-whole diminished": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   7,
+   9,
+   10
+  ]
+ },
+ "chordTokens": {
+  "1": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "2": {
+   "degreeOffset": 2,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "3": {
+   "degreeOffset": 4,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "4": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "5": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "15": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "17": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "type": "7"
+  },
+  "19": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    14
+   ],
+   "type": "9"
+  },
+  "27": {
+   "degreeOffset": 2,
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "type": "7"
+  },
+  "37": {
+   "degreeOffset": 4,
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "type": "7"
+  },
+  "45": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "47": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "type": "7"
+  },
+  "49": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    14
+   ],
+   "type": "9"
+  },
+  "55": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "57": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "type": "7"
+  },
+  "67": {
+   "degreeOffset": 9,
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "type": "7"
+  },
+  "513": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    14,
+    21
+   ],
+   "type": "13"
+  },
+  "6m": {
+   "degreeOffset": 9,
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "type": "m"
+  },
+  "3m": {
+   "degreeOffset": 4,
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "type": "m"
+  },
+  "b7": {
+   "degreeOffset": 10,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "b3": {
+   "degreeOffset": 3,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "1maj7": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "type": "maj7"
+  },
+  "6m7": {
+   "degreeOffset": 9,
+   "intervals": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "type": "m7"
+  },
+  "4maj7": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "type": "maj7"
+  },
+  "3m7": {
+   "degreeOffset": 4,
+   "intervals": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "type": "m7"
+  },
+  "1add9": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7,
+    14
+   ],
+   "type": "add9"
+  },
+  "5sus4": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    5,
+    7
+   ],
+   "type": "sus4"
+  },
+  "2m7": {
+   "degreeOffset": 2,
+   "intervals": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "type": "m7"
+  },
+  "2m": {
+   "degreeOffset": 2,
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "type": "m"
+  },
+  "1m": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "type": "m"
+  },
+  "b6": {
+   "degreeOffset": 8,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "4m": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "type": "m"
+  },
+  "1m9": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    7,
+    10,
+    14
+   ],
+   "type": "m9"
+  },
+  "b6maj7": {
+   "degreeOffset": 8,
+   "intervals": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "type": "maj7"
+  },
+  "b3maj7": {
+   "degreeOffset": 3,
+   "intervals": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "type": "maj7"
+  },
+  "1m7": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "type": "m7"
+  },
+  "4m7": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "type": "m7"
+  },
+  "5m7": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "type": "m7"
+  },
+  "5m": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "type": "m"
+  },
+  "4add9": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    4,
+    7,
+    14
+   ],
+   "type": "add9"
+  },
+  "b75": {
+   "degreeOffset": 10,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "b35": {
+   "degreeOffset": 3,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "b65": {
+   "degreeOffset": 8,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "b2maj7": {
+   "degreeOffset": 1,
+   "intervals": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "type": "maj7"
+  },
+  "b2": {
+   "degreeOffset": 1,
+   "intervals": [
+    0,
+    4,
+    7
+   ],
+   "type": ""
+  },
+  "b25": {
+   "degreeOffset": 1,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "b55": {
+   "degreeOffset": 6,
+   "intervals": [
+    0,
+    7
+   ],
+   "type": "5"
+  },
+  "17#9": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    15
+   ],
+   "type": "7#9"
+  },
+  "2dim": {
+   "degreeOffset": 2,
+   "intervals": [
+    0,
+    3,
+    6
+   ],
+   "type": "dim"
+  },
+  "1sus4": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    5,
+    7
+   ],
+   "type": "sus4"
+  },
+  "b67": {
+   "degreeOffset": 8,
+   "intervals": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "type": "7"
+  },
+  "b7m": {
+   "degreeOffset": 10,
+   "intervals": [
+    0,
+    3,
+    7
+   ],
+   "type": "m"
+  },
+  "2m7b5": {
+   "degreeOffset": 2,
+   "intervals": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "type": "m7b5"
+  },
+  "57b9": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    13
+   ],
+   "type": "7b9"
+  },
+  "1m6": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    7,
+    9
+   ],
+   "type": "m6"
+  },
+  "4m9": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    3,
+    7,
+    10,
+    14
+   ],
+   "type": "m9"
+  },
+  "4m6": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    3,
+    7,
+    9
+   ],
+   "type": "m6"
+  },
+  "1m11": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    7,
+    10,
+    14,
+    17
+   ],
+   "type": "m11"
+  },
+  "1maj9": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7,
+    11,
+    14
+   ],
+   "type": "maj9"
+  },
+  "b7maj7": {
+   "degreeOffset": 10,
+   "intervals": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "type": "maj7"
+  },
+  "2m9": {
+   "degreeOffset": 2,
+   "intervals": [
+    0,
+    3,
+    7,
+    10,
+    14
+   ],
+   "type": "m9"
+  },
+  "59sus4": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    5,
+    7,
+    10,
+    14
+   ],
+   "type": "9sus4"
+  },
+  "6m9": {
+   "degreeOffset": 9,
+   "intervals": [
+    0,
+    3,
+    7,
+    10,
+    14
+   ],
+   "type": "m9"
+  },
+  "4maj9": {
+   "degreeOffset": 5,
+   "intervals": [
+    0,
+    4,
+    7,
+    11,
+    14
+   ],
+   "type": "maj9"
+  },
+  "57#9": {
+   "degreeOffset": 7,
+   "intervals": [
+    0,
+    4,
+    7,
+    10,
+    15
+   ],
+   "type": "7#9"
+  },
+  "1m7b5": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "type": "m7b5"
+  },
+  "1sus2": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    2,
+    7
+   ],
+   "type": "sus2"
+  },
+  "b6maj9": {
+   "degreeOffset": 8,
+   "intervals": [
+    0,
+    4,
+    7,
+    11,
+    14
+   ],
+   "type": "maj9"
+  },
+  "b3maj9": {
+   "degreeOffset": 3,
+   "intervals": [
+    0,
+    4,
+    7,
+    11,
+    14
+   ],
+   "type": "maj9"
+  },
+  "1aug": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    8
+   ],
+   "type": "aug"
+  },
+  "1maj7#11": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    4,
+    7,
+    11,
+    18
+   ],
+   "type": "maj7#11"
+  },
+  "1mMaj7": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    7,
+    11
+   ],
+   "type": "mMaj7"
+  },
+  "b2maj7#11": {
+   "degreeOffset": 1,
+   "intervals": [
+    0,
+    4,
+    7,
+    11,
+    18
+   ],
+   "type": "maj7#11"
+  },
+  "1dim7": {
+   "degreeOffset": 0,
+   "intervals": [
+    0,
+    3,
+    6,
+    9
+   ],
+   "type": "dim7"
+  },
+  "b5dim": {
+   "degreeOffset": 6,
+   "intervals": [
+    0,
+    3,
+    6
+   ],
+   "type": "dim"
+  }
+ }
+}
