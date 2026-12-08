@@ -1,0 +1,1899 @@
+{
+ "presets": [
+  {
+   "id": "grand",
+   "name": "Grand Piano",
+   "cat": "Keys",
+   "gm": 0,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.62,
+     0.36,
+     0.26,
+     0.14,
+     0.1,
+     0.06,
+     0.04
+    ]
+   },
+   "env": [
+    0.003,
+    2.2,
+    0,
+    0.5
+   ],
+   "filt": {
+    "base": 320,
+    "oct": 4.6,
+    "env": [
+     0.002,
+     1,
+     0.12,
+     0.5
+    ]
+   },
+   "rev": 0.22
+  },
+  {
+   "id": "bright",
+   "name": "Bright Piano",
+   "cat": "Keys",
+   "gm": 1,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.8,
+     0.55,
+     0.42,
+     0.3,
+     0.22,
+     0.15,
+     0.1,
+     0.07
+    ]
+   },
+   "env": [
+    0.002,
+    1.6,
+    0,
+    0.35
+   ],
+   "filt": {
+    "base": 600,
+    "oct": 4.8,
+    "env": [
+     0.001,
+     0.7,
+     0.15,
+     0.4
+    ]
+   },
+   "rev": 0.15
+  },
+  {
+   "id": "epiano",
+   "name": "Electric Piano",
+   "cat": "Keys",
+   "gm": 4,
+   "voice": "fm",
+   "harm": 1,
+   "index": 2.4,
+   "env": [
+    0.004,
+    1.8,
+    0.12,
+    0.6
+   ],
+   "modEnv": [
+    0.002,
+    0.5,
+    0.08,
+    0.4
+   ],
+   "tremolo": 0.25,
+   "chorus": true,
+   "rev": 0.2
+  },
+  {
+   "id": "wurli",
+   "name": "Reed Piano",
+   "cat": "Keys",
+   "gm": 5,
+   "voice": "fm",
+   "harm": 2,
+   "index": 1.8,
+   "env": [
+    0.003,
+    1.1,
+    0.1,
+    0.3
+   ],
+   "modEnv": [
+    0.002,
+    0.3,
+    0.2,
+    0.3
+   ],
+   "drive": 0.12,
+   "tremolo": 0.35,
+   "rev": 0.15
+  },
+  {
+   "id": "harpsi",
+   "name": "Harpsichord",
+   "cat": "Keys",
+   "gm": 6,
+   "voice": "mono",
+   "osc": {
+    "type": "pulse",
+    "width": 0.82
+   },
+   "env": [
+    0.001,
+    1,
+    0,
+    0.12
+   ],
+   "filt": {
+    "base": 1800,
+    "oct": 2.5,
+    "env": [
+     0.001,
+     0.5,
+     0.2,
+     0.2
+    ]
+   },
+   "gain": -5,
+   "rev": 0.25
+  },
+  {
+   "id": "clav",
+   "name": "Clavinet",
+   "cat": "Keys",
+   "gm": 7,
+   "voice": "mono",
+   "osc": {
+    "type": "pulse",
+    "width": 0.7
+   },
+   "env": [
+    0.001,
+    0.4,
+    0,
+    0.07
+   ],
+   "filt": {
+    "base": 500,
+    "oct": 3.6,
+    "env": [
+     0.001,
+     0.16,
+     0.1,
+     0.1
+    ],
+    "q": 3
+   },
+   "gain": -3,
+   "rev": 0.08
+  },
+  {
+   "id": "celesta",
+   "name": "Celesta",
+   "cat": "Keys",
+   "gm": 8,
+   "voice": "fm",
+   "harm": 4,
+   "index": 1.2,
+   "env": [
+    0.001,
+    1.1,
+    0,
+    0.9
+   ],
+   "modEnv": [
+    0.001,
+    0.25,
+    0,
+    0.3
+   ],
+   "rev": 0.35
+  },
+  {
+   "id": "musicbox",
+   "name": "Music Box",
+   "cat": "Keys",
+   "gm": 10,
+   "voice": "fm",
+   "harm": 7,
+   "index": 0.9,
+   "env": [
+    0.001,
+    1.5,
+    0,
+    1.3
+   ],
+   "modEnv": [
+    0.001,
+    0.2,
+    0,
+    0.2
+   ],
+   "gain": -2,
+   "rev": 0.4
+  },
+  {
+   "id": "vibes",
+   "name": "Vibraphone",
+   "cat": "Mallets",
+   "gm": 11,
+   "voice": "fm",
+   "harm": 4,
+   "index": 0.6,
+   "env": [
+    0.002,
+    2.4,
+    0,
+    1.6
+   ],
+   "modEnv": [
+    0.001,
+    0.4,
+    0,
+    0.4
+   ],
+   "tremolo": 0.45,
+   "rev": 0.35
+  },
+  {
+   "id": "marimba",
+   "name": "Marimba",
+   "cat": "Mallets",
+   "gm": 12,
+   "voice": "fm",
+   "harm": 4,
+   "index": 1.6,
+   "env": [
+    0.001,
+    0.5,
+    0,
+    0.3
+   ],
+   "modEnv": [
+    0.001,
+    0.07,
+    0,
+    0.1
+   ],
+   "rev": 0.2
+  },
+  {
+   "id": "kalimba",
+   "name": "Kalimba",
+   "cat": "Mallets",
+   "gm": 108,
+   "voice": "fm",
+   "harm": 8,
+   "index": 2,
+   "env": [
+    0.001,
+    0.7,
+    0,
+    0.45
+   ],
+   "modEnv": [
+    0.001,
+    0.05,
+    0,
+    0.1
+   ],
+   "rev": 0.3,
+   "dly": 0.12
+  },
+  {
+   "id": "steeldrum",
+   "name": "Steel Pan",
+   "cat": "Mallets",
+   "gm": 114,
+   "voice": "fm",
+   "harm": 2.01,
+   "index": 3.2,
+   "env": [
+    0.002,
+    0.9,
+    0.04,
+    0.5
+   ],
+   "modEnv": [
+    0.001,
+    0.3,
+    0.1,
+    0.3
+   ],
+   "rev": 0.25
+  },
+  {
+   "id": "bell",
+   "name": "Bell",
+   "cat": "Mallets",
+   "gm": 14,
+   "voice": "fm",
+   "harm": 3.5,
+   "index": 5,
+   "env": [
+    0.001,
+    2.6,
+    0,
+    2.2
+   ],
+   "modEnv": [
+    0.001,
+    1.2,
+    0.1,
+    1
+   ],
+   "gain": -6,
+   "rev": 0.45
+  },
+  {
+   "id": "organ",
+   "name": "Drawbar Organ",
+   "cat": "Organ",
+   "gm": 16,
+   "voice": "synth",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.9,
+     0.5,
+     0.55,
+     0,
+     0.25,
+     0,
+     0.3
+    ]
+   },
+   "env": [
+    0.008,
+    0.05,
+    1,
+    0.06
+   ],
+   "chorus": true,
+   "gain": -6,
+   "rev": 0.18
+  },
+  {
+   "id": "rockorgan",
+   "name": "Rock Organ",
+   "cat": "Organ",
+   "gm": 18,
+   "voice": "synth",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     1,
+     0.8,
+     0.6,
+     0.3,
+     0.4,
+     0.1,
+     0.4,
+     0.2
+    ]
+   },
+   "env": [
+    0.006,
+    0.05,
+    1,
+    0.07
+   ],
+   "chorus": true,
+   "drive": 0.25,
+   "gain": -9,
+   "rev": 0.15
+  },
+  {
+   "id": "church",
+   "name": "Pipe Organ",
+   "cat": "Organ",
+   "gm": 19,
+   "voice": "synth",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.7,
+     0.5,
+     0.42,
+     0.3,
+     0.25,
+     0.2,
+     0.16,
+     0.1
+    ]
+   },
+   "env": [
+    0.07,
+    0.1,
+    1,
+    0.55
+   ],
+   "gain": -8,
+   "rev": 0.6
+  },
+  {
+   "id": "accordion",
+   "name": "Accordion",
+   "cat": "Organ",
+   "gm": 21,
+   "voice": "mono",
+   "osc": {
+    "type": "fatsquare",
+    "count": 2,
+    "spread": 14
+   },
+   "env": [
+    0.04,
+    0.1,
+    0.9,
+    0.12
+   ],
+   "filt": {
+    "base": 900,
+    "oct": 1.6,
+    "env": [
+     0.05,
+     0.2,
+     0.8,
+     0.2
+    ]
+   },
+   "gain": -8,
+   "rev": 0.15
+  },
+  {
+   "id": "harmonica",
+   "name": "Harmonica",
+   "cat": "Organ",
+   "gm": 22,
+   "voice": "mono",
+   "osc": {
+    "type": "pulse",
+    "width": 0.62
+   },
+   "env": [
+    0.03,
+    0.1,
+    0.85,
+    0.1
+   ],
+   "filt": {
+    "base": 1100,
+    "oct": 1.4,
+    "env": [
+     0.04,
+     0.2,
+     0.7,
+     0.2
+    ],
+    "q": 2
+   },
+   "vibrato": 0.12,
+   "gain": -9,
+   "rev": 0.2
+  },
+  {
+   "id": "nylon",
+   "name": "Nylon Guitar",
+   "cat": "Guitar",
+   "gm": 24,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.5,
+     0.32,
+     0.16,
+     0.09,
+     0.05
+    ]
+   },
+   "env": [
+    0.002,
+    1.2,
+    0,
+    0.3
+   ],
+   "filt": {
+    "base": 420,
+    "oct": 3.2,
+    "env": [
+     0.001,
+     0.4,
+     0.1,
+     0.3
+    ]
+   },
+   "rev": 0.2
+  },
+  {
+   "id": "steel",
+   "name": "Steel Guitar",
+   "cat": "Guitar",
+   "gm": 25,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.002,
+    1.5,
+    0,
+    0.4
+   ],
+   "filt": {
+    "base": 700,
+    "oct": 3.8,
+    "env": [
+     0.001,
+     0.6,
+     0.1,
+     0.4
+    ]
+   },
+   "gain": -5,
+   "rev": 0.2
+  },
+  {
+   "id": "jazzgtr",
+   "name": "Jazz Guitar",
+   "cat": "Guitar",
+   "gm": 26,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.6,
+     0.25,
+     0.1,
+     0.05
+    ]
+   },
+   "env": [
+    0.003,
+    1.1,
+    0,
+    0.25
+   ],
+   "filt": {
+    "base": 320,
+    "oct": 2.2,
+    "env": [
+     0.001,
+     0.3,
+     0.2,
+     0.3
+    ]
+   },
+   "rev": 0.18
+  },
+  {
+   "id": "clean",
+   "name": "Clean Electric",
+   "cat": "Guitar",
+   "gm": 27,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.002,
+    1.6,
+    0.05,
+    0.35
+   ],
+   "filt": {
+    "base": 900,
+    "oct": 3,
+    "env": [
+     0.001,
+     0.5,
+     0.15,
+     0.4
+    ]
+   },
+   "chorus": true,
+   "gain": -6,
+   "rev": 0.25,
+   "dly": 0.08
+  },
+  {
+   "id": "muted",
+   "name": "Muted Guitar",
+   "cat": "Guitar",
+   "gm": 28,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.001,
+    0.15,
+    0,
+    0.06
+   ],
+   "filt": {
+    "base": 320,
+    "oct": 3,
+    "env": [
+     0.001,
+     0.08,
+     0,
+     0.08
+    ]
+   },
+   "gain": -3,
+   "rev": 0.1
+  },
+  {
+   "id": "overdrive",
+   "name": "Overdriven Guitar",
+   "cat": "Guitar",
+   "gm": 29,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.004,
+    0.4,
+    0.6,
+    0.2
+   ],
+   "filt": {
+    "base": 700,
+    "oct": 2.4,
+    "env": [
+     0.003,
+     0.4,
+     0.5,
+     0.3
+    ]
+   },
+   "drive": 0.4,
+   "lp": 3800,
+   "gain": -12,
+   "rev": 0.2
+  },
+  {
+   "id": "dist",
+   "name": "Distortion Guitar",
+   "cat": "Guitar",
+   "gm": 30,
+   "voice": "mono",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 2,
+    "spread": 10
+   },
+   "env": [
+    0.004,
+    0.3,
+    0.8,
+    0.18
+   ],
+   "filt": {
+    "base": 600,
+    "oct": 2.6,
+    "env": [
+     0.003,
+     0.4,
+     0.6,
+     0.3
+    ]
+   },
+   "drive": 0.8,
+   "lp": 3200,
+   "gain": -16,
+   "rev": 0.15
+  },
+  {
+   "id": "banjo",
+   "name": "Banjo",
+   "cat": "Guitar",
+   "gm": 105,
+   "voice": "mono",
+   "osc": {
+    "type": "pulse",
+    "width": 0.88
+   },
+   "env": [
+    0.001,
+    0.5,
+    0,
+    0.14
+   ],
+   "filt": {
+    "base": 1500,
+    "oct": 2.4,
+    "env": [
+     0.001,
+     0.2,
+     0.1,
+     0.2
+    ]
+   },
+   "gain": -6,
+   "rev": 0.12
+  },
+  {
+   "id": "harp",
+   "name": "Harp",
+   "cat": "Guitar",
+   "gm": 46,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.4,
+     0.2,
+     0.1,
+     0.04
+    ]
+   },
+   "env": [
+    0.002,
+    2,
+    0,
+    1.1
+   ],
+   "filt": {
+    "base": 500,
+    "oct": 3,
+    "env": [
+     0.001,
+     0.6,
+     0.1,
+     0.6
+    ]
+   },
+   "rev": 0.4
+  },
+  {
+   "id": "pizz",
+   "name": "Pizzicato",
+   "cat": "Strings",
+   "gm": 45,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.002,
+    0.28,
+    0,
+    0.16
+   ],
+   "filt": {
+    "base": 500,
+    "oct": 2.2,
+    "env": [
+     0.001,
+     0.12,
+     0,
+     0.12
+    ]
+   },
+   "gain": -3,
+   "rev": 0.3
+  },
+  {
+   "id": "sitar",
+   "name": "Sitar",
+   "cat": "World",
+   "gm": 104,
+   "voice": "fm",
+   "harm": 1.005,
+   "index": 9,
+   "env": [
+    0.002,
+    2,
+    0,
+    0.5
+   ],
+   "modEnv": [
+    0.001,
+    1.3,
+    0.1,
+    0.5
+   ],
+   "gain": -7,
+   "rev": 0.3
+  },
+  {
+   "id": "koto",
+   "name": "Koto",
+   "cat": "World",
+   "gm": 107,
+   "voice": "mono",
+   "osc": {
+    "type": "pulse",
+    "width": 0.8
+   },
+   "env": [
+    0.001,
+    1.1,
+    0,
+    0.4
+   ],
+   "filt": {
+    "base": 700,
+    "oct": 3.4,
+    "env": [
+     0.001,
+     0.25,
+     0.05,
+     0.3
+    ]
+   },
+   "gain": -5,
+   "rev": 0.35
+  },
+  {
+   "id": "shamisen",
+   "name": "Shamisen",
+   "cat": "World",
+   "gm": 106,
+   "voice": "mono",
+   "osc": {
+    "type": "pulse",
+    "width": 0.92
+   },
+   "env": [
+    0.001,
+    0.5,
+    0,
+    0.2
+   ],
+   "filt": {
+    "base": 900,
+    "oct": 3,
+    "env": [
+     0.001,
+     0.12,
+     0.05,
+     0.2
+    ],
+    "q": 2
+   },
+   "gain": -6,
+   "rev": 0.2
+  },
+  {
+   "id": "oud",
+   "name": "Oud",
+   "cat": "World",
+   "gm": 24,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.7,
+     0.45,
+     0.2,
+     0.15,
+     0.06
+    ]
+   },
+   "env": [
+    0.002,
+    0.9,
+    0,
+    0.25
+   ],
+   "filt": {
+    "base": 380,
+    "oct": 3,
+    "env": [
+     0.001,
+     0.3,
+     0.1,
+     0.3
+    ]
+   },
+   "rev": 0.25
+  },
+  {
+   "id": "panflute",
+   "name": "Pan Flute",
+   "cat": "World",
+   "gm": 75,
+   "voice": "synth",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.12,
+     0.3,
+     0.04
+    ]
+   },
+   "env": [
+    0.05,
+    0.15,
+    0.8,
+    0.22
+   ],
+   "vibrato": 0.08,
+   "rev": 0.4
+  },
+  {
+   "id": "shaku",
+   "name": "Shakuhachi",
+   "cat": "World",
+   "gm": 77,
+   "voice": "synth",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.45,
+     0.1,
+     0.15
+    ]
+   },
+   "env": [
+    0.1,
+    0.2,
+    0.8,
+    0.3
+   ],
+   "vibrato": 0.2,
+   "rev": 0.45
+  },
+  {
+   "id": "bagpipe",
+   "name": "Bagpipe",
+   "cat": "World",
+   "gm": 109,
+   "voice": "mono",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 2,
+    "spread": 6
+   },
+   "env": [
+    0.05,
+    0.1,
+    1,
+    0.1
+   ],
+   "filt": {
+    "base": 1400,
+    "oct": 1,
+    "env": [
+     0.05,
+     0.1,
+     1,
+     0.1
+    ],
+    "q": 3
+   },
+   "gain": -12,
+   "rev": 0.25
+  },
+  {
+   "id": "upright",
+   "name": "Upright Bass",
+   "cat": "Bass",
+   "gm": 32,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.5,
+     0.25,
+     0.12
+    ]
+   },
+   "env": [
+    0.01,
+    0.8,
+    0.12,
+    0.2
+   ],
+   "filt": {
+    "base": 160,
+    "oct": 2.6,
+    "env": [
+     0.004,
+     0.3,
+     0.2,
+     0.3
+    ]
+   },
+   "gain": 2,
+   "rev": 0.08
+  },
+  {
+   "id": "finger",
+   "name": "Finger Bass",
+   "cat": "Bass",
+   "gm": 33,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.7,
+     0.4,
+     0.3,
+     0.15
+    ]
+   },
+   "env": [
+    0.004,
+    0.9,
+    0.3,
+    0.12
+   ],
+   "filt": {
+    "base": 200,
+    "oct": 2.6,
+    "env": [
+     0.002,
+     0.25,
+     0.3,
+     0.2
+    ]
+   },
+   "gain": 1,
+   "rev": 0.04
+  },
+  {
+   "id": "pick",
+   "name": "Picked Bass",
+   "cat": "Bass",
+   "gm": 34,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.002,
+    0.8,
+    0.25,
+    0.1
+   ],
+   "filt": {
+    "base": 300,
+    "oct": 3.4,
+    "env": [
+     0.001,
+     0.2,
+     0.25,
+     0.2
+    ]
+   },
+   "gain": -3,
+   "rev": 0.04
+  },
+  {
+   "id": "slap",
+   "name": "Slap Bass",
+   "cat": "Bass",
+   "gm": 36,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.001,
+    0.4,
+    0.1,
+    0.08
+   ],
+   "filt": {
+    "base": 250,
+    "oct": 5,
+    "env": [
+     0.001,
+     0.12,
+     0.1,
+     0.1
+    ],
+    "q": 3
+   },
+   "gain": -3,
+   "rev": 0.05
+  },
+  {
+   "id": "fretless",
+   "name": "Fretless Bass",
+   "cat": "Bass",
+   "gm": 35,
+   "voice": "mono",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.6,
+     0.3,
+     0.1
+    ]
+   },
+   "env": [
+    0.03,
+    0.6,
+    0.6,
+    0.2
+   ],
+   "filt": {
+    "base": 250,
+    "oct": 2,
+    "env": [
+     0.03,
+     0.3,
+     0.5,
+     0.3
+    ]
+   },
+   "gain": 1,
+   "chorus": true,
+   "rev": 0.1
+  },
+  {
+   "id": "synthbass",
+   "name": "Synth Bass",
+   "cat": "Bass",
+   "gm": 38,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.003,
+    0.3,
+    0.5,
+    0.1
+   ],
+   "filt": {
+    "base": 120,
+    "oct": 4,
+    "env": [
+     0.002,
+     0.2,
+     0.3,
+     0.15
+    ],
+    "q": 2
+   },
+   "gain": -2
+  },
+  {
+   "id": "sub",
+   "name": "Sub Bass",
+   "cat": "Bass",
+   "gm": 39,
+   "voice": "synth",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.18,
+     0.05
+    ]
+   },
+   "env": [
+    0.006,
+    0.4,
+    0.85,
+    0.25
+   ],
+   "gain": 3
+  },
+  {
+   "id": "reese",
+   "name": "Reese Bass",
+   "cat": "Bass",
+   "gm": 39,
+   "voice": "mono",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 3,
+    "spread": 30
+   },
+   "env": [
+    0.01,
+    0.2,
+    1,
+    0.15
+   ],
+   "filt": {
+    "base": 160,
+    "oct": 2.5,
+    "env": [
+     0.01,
+     0.4,
+     0.5,
+     0.3
+    ],
+    "q": 1.5
+   },
+   "gain": -6
+  },
+  {
+   "id": "acid",
+   "name": "Acid Line",
+   "cat": "Bass",
+   "gm": 38,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.002,
+    0.2,
+    0.4,
+    0.08
+   ],
+   "filt": {
+    "base": 180,
+    "oct": 4.6,
+    "env": [
+     0.002,
+     0.15,
+     0.1,
+     0.1
+    ],
+    "q": 9
+   },
+   "gain": -8,
+   "dly": 0.15
+  },
+  {
+   "id": "log",
+   "name": "Log Drum Bass",
+   "cat": "Bass",
+   "gm": 117,
+   "voice": "fm",
+   "harm": 0.5,
+   "index": 5,
+   "env": [
+    0.001,
+    0.6,
+    0,
+    0.2
+   ],
+   "modEnv": [
+    0.001,
+    0.09,
+    0,
+    0.1
+   ],
+   "gain": 2
+  },
+  {
+   "id": "violin",
+   "name": "Violin",
+   "cat": "Strings",
+   "gm": 40,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.07,
+    0.2,
+    0.85,
+    0.2
+   ],
+   "filt": {
+    "base": 900,
+    "oct": 2,
+    "env": [
+     0.08,
+     0.3,
+     0.7,
+     0.3
+    ]
+   },
+   "vibrato": 0.12,
+   "gain": -9,
+   "rev": 0.35
+  },
+  {
+   "id": "fiddle",
+   "name": "Fiddle",
+   "cat": "Strings",
+   "gm": 110,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.03,
+    0.15,
+    0.85,
+    0.12
+   ],
+   "filt": {
+    "base": 1200,
+    "oct": 2,
+    "env": [
+     0.03,
+     0.2,
+     0.7,
+     0.2
+    ]
+   },
+   "vibrato": 0.08,
+   "gain": -10,
+   "rev": 0.25
+  },
+  {
+   "id": "strings",
+   "name": "String Section",
+   "cat": "Strings",
+   "gm": 48,
+   "voice": "synth",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 3,
+    "spread": 18
+   },
+   "env": [
+    0.12,
+    0.3,
+    0.9,
+    0.5
+   ],
+   "lp": 2600,
+   "gain": -12,
+   "rev": 0.4
+  },
+  {
+   "id": "slowstr",
+   "name": "Slow Strings",
+   "cat": "Strings",
+   "gm": 49,
+   "voice": "synth",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 3,
+    "spread": 22
+   },
+   "env": [
+    0.6,
+    0.4,
+    0.9,
+    1.4
+   ],
+   "lp": 2000,
+   "gain": -12,
+   "rev": 0.5
+  },
+  {
+   "id": "choir",
+   "name": "Choir",
+   "cat": "Strings",
+   "gm": 52,
+   "voice": "synth",
+   "osc": {
+    "type": "fatcustom",
+    "partials": [
+     1,
+     0.3,
+     0.5,
+     0.1,
+     0.2,
+     0.05
+    ],
+    "count": 3,
+    "spread": 20
+   },
+   "env": [
+    0.25,
+    0.3,
+    0.9,
+    0.9
+   ],
+   "chorus": true,
+   "lp": 2400,
+   "gain": -8,
+   "rev": 0.55
+  },
+  {
+   "id": "trumpet",
+   "name": "Trumpet",
+   "cat": "Brass",
+   "gm": 56,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.03,
+    0.15,
+    0.75,
+    0.1
+   ],
+   "filt": {
+    "base": 500,
+    "oct": 3,
+    "env": [
+     0.04,
+     0.25,
+     0.6,
+     0.2
+    ]
+   },
+   "vibrato": 0.05,
+   "gain": -8,
+   "rev": 0.25
+  },
+  {
+   "id": "brass",
+   "name": "Brass Section",
+   "cat": "Brass",
+   "gm": 61,
+   "voice": "mono",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 3,
+    "spread": 10
+   },
+   "env": [
+    0.04,
+    0.2,
+    0.8,
+    0.15
+   ],
+   "filt": {
+    "base": 450,
+    "oct": 3,
+    "env": [
+     0.05,
+     0.3,
+     0.6,
+     0.2
+    ]
+   },
+   "gain": -12,
+   "rev": 0.25
+  },
+  {
+   "id": "sax",
+   "name": "Saxophone",
+   "cat": "Brass",
+   "gm": 65,
+   "voice": "mono",
+   "osc": {
+    "type": "pulse",
+    "width": 0.66
+   },
+   "env": [
+    0.035,
+    0.15,
+    0.8,
+    0.12
+   ],
+   "filt": {
+    "base": 600,
+    "oct": 2.2,
+    "env": [
+     0.04,
+     0.3,
+     0.6,
+     0.2
+    ],
+    "q": 2
+   },
+   "vibrato": 0.1,
+   "gain": -8,
+   "rev": 0.25
+  },
+  {
+   "id": "flute",
+   "name": "Flute",
+   "cat": "Brass",
+   "gm": 73,
+   "voice": "synth",
+   "osc": {
+    "type": "custom",
+    "partials": [
+     1,
+     0.25,
+     0.1,
+     0.03
+    ]
+   },
+   "env": [
+    0.06,
+    0.1,
+    0.9,
+    0.15
+   ],
+   "vibrato": 0.1,
+   "rev": 0.35
+  },
+  {
+   "id": "square",
+   "name": "Square Lead",
+   "cat": "Synth",
+   "gm": 80,
+   "voice": "mono",
+   "osc": {
+    "type": "square"
+   },
+   "env": [
+    0.004,
+    0.1,
+    0.7,
+    0.1
+   ],
+   "filt": {
+    "base": 2000,
+    "oct": 2,
+    "env": [
+     0.004,
+     0.2,
+     0.6,
+     0.2
+    ]
+   },
+   "gain": -12,
+   "rev": 0.15,
+   "dly": 0.12
+  },
+  {
+   "id": "saw",
+   "name": "Saw Lead",
+   "cat": "Synth",
+   "gm": 81,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.005,
+    0.15,
+    0.7,
+    0.15
+   ],
+   "filt": {
+    "base": 1200,
+    "oct": 2.5,
+    "env": [
+     0.005,
+     0.3,
+     0.5,
+     0.2
+    ],
+    "q": 1.5
+   },
+   "gain": -11,
+   "rev": 0.2,
+   "dly": 0.15
+  },
+  {
+   "id": "supersaw",
+   "name": "Supersaw",
+   "cat": "Synth",
+   "gm": 81,
+   "voice": "synth",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 5,
+    "spread": 32
+   },
+   "env": [
+    0.01,
+    0.2,
+    0.8,
+    0.3
+   ],
+   "lp": 6000,
+   "gain": -14,
+   "rev": 0.3,
+   "dly": 0.12
+  },
+  {
+   "id": "pluck",
+   "name": "Synth Pluck",
+   "cat": "Synth",
+   "gm": 84,
+   "voice": "mono",
+   "osc": {
+    "type": "sawtooth"
+   },
+   "env": [
+    0.001,
+    0.32,
+    0,
+    0.2
+   ],
+   "filt": {
+    "base": 300,
+    "oct": 4.6,
+    "env": [
+     0.001,
+     0.18,
+     0,
+     0.2
+    ],
+    "q": 2
+   },
+   "gain": -4,
+   "rev": 0.25,
+   "dly": 0.2
+  },
+  {
+   "id": "pad",
+   "name": "Warm Pad",
+   "cat": "Synth",
+   "gm": 89,
+   "voice": "synth",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 3,
+    "spread": 22
+   },
+   "env": [
+    0.5,
+    0.5,
+    0.85,
+    1.4
+   ],
+   "lp": 1400,
+   "chorus": true,
+   "gain": -11,
+   "rev": 0.45
+  },
+  {
+   "id": "glass",
+   "name": "Glass Pad",
+   "cat": "Synth",
+   "gm": 88,
+   "voice": "fm",
+   "harm": 2,
+   "index": 1.5,
+   "env": [
+    0.3,
+    0.6,
+    0.7,
+    1.6
+   ],
+   "modEnv": [
+    0.4,
+    0.5,
+    0.4,
+    1
+   ],
+   "chorus": true,
+   "gain": -5,
+   "rev": 0.55,
+   "dly": 0.15
+  },
+  {
+   "id": "polysynth",
+   "name": "Poly Synth",
+   "cat": "Synth",
+   "gm": 90,
+   "voice": "mono",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 2,
+    "spread": 14
+   },
+   "env": [
+    0.012,
+    0.3,
+    0.6,
+    0.35
+   ],
+   "filt": {
+    "base": 700,
+    "oct": 3,
+    "env": [
+     0.01,
+     0.35,
+     0.3,
+     0.3
+    ]
+   },
+   "gain": -11,
+   "rev": 0.25
+  },
+  {
+   "id": "synthbrass",
+   "name": "Synth Brass",
+   "cat": "Synth",
+   "gm": 62,
+   "voice": "mono",
+   "osc": {
+    "type": "fatsawtooth",
+    "count": 3,
+    "spread": 14
+   },
+   "env": [
+    0.02,
+    0.2,
+    0.8,
+    0.2
+   ],
+   "filt": {
+    "base": 500,
+    "oct": 3.2,
+    "env": [
+     0.05,
+     0.25,
+     0.5,
+     0.2
+    ]
+   },
+   "gain": -12,
+   "rev": 0.2
+  },
+  {
+   "id": "chip",
+   "name": "Chip Pulse",
+   "cat": "Synth",
+   "gm": 80,
+   "voice": "synth",
+   "osc": {
+    "type": "pulse",
+    "width": 0.5
+   },
+   "env": [
+    0.001,
+    0.05,
+    0.9,
+    0.03
+   ],
+   "gain": -14
+  }
+ ],
+ "kits": [
+  {
+   "id": "acoustic",
+   "name": "Studio Kit",
+   "kick": {
+    "freq": 52,
+    "decay": 0.32,
+    "drop": 0.03,
+    "oct": 5
+   },
+   "snare": {
+    "decay": 0.2,
+    "tone": 190,
+    "gain": 0
+   },
+   "hat": 0.045,
+   "lp": 16000,
+   "gain": 0
+  },
+  {
+   "id": "brush",
+   "name": "Brush Kit",
+   "kick": {
+    "freq": 58,
+    "decay": 0.24,
+    "drop": 0.02,
+    "oct": 3
+   },
+   "snare": {
+    "decay": 0.26,
+    "tone": 210,
+    "gain": -8
+   },
+   "hat": 0.06,
+   "lp": 9000,
+   "gain": -4
+  },
+  {
+   "id": "rock",
+   "name": "Rock Kit",
+   "kick": {
+    "freq": 48,
+    "decay": 0.4,
+    "drop": 0.035,
+    "oct": 6
+   },
+   "snare": {
+    "decay": 0.28,
+    "tone": 170,
+    "gain": 2
+   },
+   "hat": 0.05,
+   "lp": 16000,
+   "gain": 1
+  },
+  {
+   "id": "808",
+   "name": "808",
+   "kick": {
+    "freq": 44,
+    "decay": 0.9,
+    "drop": 0.06,
+    "oct": 4
+   },
+   "snare": {
+    "decay": 0.16,
+    "tone": 230,
+    "gain": -2
+   },
+   "hat": 0.03,
+   "lp": 16000,
+   "gain": 0
+  },
+  {
+   "id": "909",
+   "name": "909",
+   "kick": {
+    "freq": 50,
+    "decay": 0.38,
+    "drop": 0.045,
+    "oct": 7
+   },
+   "snare": {
+    "decay": 0.2,
+    "tone": 200,
+    "gain": 0
+   },
+   "hat": 0.035,
+   "lp": 16000,
+   "gain": 0
+  },
+  {
+   "id": "lofi",
+   "name": "Dusty Kit",
+   "kick": {
+    "freq": 54,
+    "decay": 0.3,
+    "drop": 0.04,
+    "oct": 4
+   },
+   "snare": {
+    "decay": 0.17,
+    "tone": 180,
+    "gain": -3
+   },
+   "hat": 0.04,
+   "lp": 5200,
+   "gain": -1
+  },
+  {
+   "id": "latin",
+   "name": "Percussion",
+   "kick": {
+    "freq": 60,
+    "decay": 0.26,
+    "drop": 0.02,
+    "oct": 3
+   },
+   "snare": {
+    "decay": 0.14,
+    "tone": 260,
+    "gain": -4
+   },
+   "hat": 0.04,
+   "lp": 14000,
+   "gain": 0,
+   "latin": true
+  }
+ ]
+}

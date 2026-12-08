@@ -82,6 +82,10 @@ The engine emits plain note events to a list of sinks. The built-in synths,
 MIDI out, the capture buffer and the piano roll are all just sinks, which is
 why what you hear, what you see and what you export always agree.
 
+## Full spec for a rebuild
+
+[`docs/HAMFIST_FOR_LUNA.md`](docs/HAMFIST_FOR_LUNA.md) explains the whole app (algorithms with their constants, data, sound, MIDI, UI, tests) plus suggested new features, for rebuilding it on another platform. The genre, pattern, instrument and theory data is exported as JSON in [`docs/luna-data/`](docs/luna-data/).
+
 ## Built on
 
 Hamfist stands on these open source projects:
