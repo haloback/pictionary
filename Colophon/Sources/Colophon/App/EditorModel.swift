@@ -129,6 +129,10 @@ final class EditorModel {
     var isRemix = false
 
     var showShelfTest = false
+    /// True when the editor opens on the art director's review instead of the full hand editor.
+    var reviewMode: Bool = (UserDefaults.standard.object(forKey: "reviewMode") as? Bool) ?? true {
+        didSet { UserDefaults.standard.set(reviewMode, forKey: "reviewMode") }
+    }
     /// True while "Make it a 90" runs off the main thread.
     var isImproving = false
     /// The step just accepted and the best score so far, for the progress line.
@@ -955,6 +959,15 @@ final class EditorModel {
         critique = o.report
         snapshot(reason: "Make it a 90")
         toast = "Design score \(Int(o.start.score)) → \(Int(o.report.score)) (\(o.report.grade))"
+    }
+
+    /// Applies the fixes previewed in the review (undoable) and records them as a version.
+    func applyReviewProposal(_ doc: CoverDocument, report: CriticReport) {
+        let before = critique?.score
+        mutate { d in d = doc }
+        critique = report
+        snapshot(reason: "Art director's fixes")
+        if let before { toast = "Design score \(Int(before.rounded())) → \(Int(report.score.rounded()))" }
     }
 
     func reextractPalette() {

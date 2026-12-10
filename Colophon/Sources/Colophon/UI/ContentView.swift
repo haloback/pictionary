@@ -9,7 +9,8 @@ struct ContentView: View {
             switch model.screen {
             case .start: StartView()
             case .variations: VariationsView()
-            case .editor: EditorView()
+            case .editor:
+                if model.reviewMode { ReviewView() } else { EditorView() }
             }
             if let t = model.toast {
                 Toast(text: t)

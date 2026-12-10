@@ -48,6 +48,10 @@ struct EditorView: View {
             }
             .help(model.variations.isEmpty ? "Back to the brief" : "Back to the cover ideas")
         }
+        ToolbarItem(placement: .navigation) {
+            Button { model.reviewMode = true } label: { Label("Review", systemImage: "text.bubble") }
+                .help("Back to the art director's review: score, notes and one-press fixes")
+        }
         ToolbarItemGroup(placement: .principal) {
             Menu {
                 Button { model.chooseImages() } label: { Label("Photo or Artwork…", systemImage: "photo") }
