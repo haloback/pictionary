@@ -1,0 +1,82 @@
+[
+  {
+    "file" : "01-critic.png",
+    "name" : "The critic: measured legibility, collisions, trim and faces; then its repairs",
+    "family" : "Critic"
+  },
+  {
+    "family" : "Critic",
+    "name" : "Smart randomize: three directions sketched per roll, the best-scoring kept",
+    "file" : "02-randomize.png"
+  },
+  {
+    "family" : "Critic",
+    "file" : "03-recommended.png",
+    "name" : "Recommended for your book: templates judged with the author's own title and photo"
+  },
+  {
+    "name" : "Typesetting: measured breaks, block fit, hanging punctuation, small caps, optical tracking",
+    "file" : "04-typesetting.png",
+    "family" : "Typography"
+  },
+  {
+    "family" : "Image",
+    "file" : "05-grades.png",
+    "name" : "Color grades: lift, gamma, gain, split toning, vibrance, fade, grain and vignette as one-click looks"
+  },
+  {
+    "file" : "06-compositing.png",
+    "family" : "Blending",
+    "name" : "Compositing: knockout, gradient map, inner shadow, feather, linear-light blend, palette harmony"
+  },
+  {
+    "file" : "07-taste.png",
+    "family" : "Taste",
+    "name" : "Taste model (CLIP, local): what genre each cover reads as, how professional it looks, its mood"
+  },
+  {
+    "name" : "Search by description: “a quiet, foggy literary novel” across the Signature designs",
+    "file" : "08-describe.png",
+    "family" : "Taste"
+  },
+  {
+    "name" : "Type on a path and warped type: circle, wave, flag, bulge, pinch, rise, fall, perspective",
+    "file" : "09-type-paths.png",
+    "family" : "Typography"
+  },
+  {
+    "family" : "Image",
+    "name" : "Subjects, precise cutouts, edge refinement and object removal",
+    "file" : "10-cutouts.png"
+  },
+  {
+    "file" : "12-shelf.png",
+    "name" : "Shelf test: your cover among the genre's covers at Amazon thumbnail size, with a standout score",
+    "family" : "Critic"
+  },
+  {
+    "name" : "Make it a 90: repairs, then targeted edits kept only when the score rises",
+    "file" : "13-improve.png",
+    "family" : "Critic"
+  },
+  {
+    "name" : "Detail: clarity, texture, dehaze and recovery sliders, and the 4x enlarger for print",
+    "family" : "Image",
+    "file" : "16-detail.png"
+  },
+  {
+    "file" : "11-attention.png",
+    "family" : "Critic",
+    "name" : "Where readers look first: Apple's attention model over the finished cover, and the critic's note"
+  },
+  {
+    "name" : "The physical book: the full wrap with guides, and the paperback mockups front, back, flat and stacked",
+    "family" : "Print",
+    "file" : "14-physical.png"
+  },
+  {
+    "file" : "15-back-cover.png",
+    "family" : "Print",
+    "name" : "The back cover up close: classic, quote first and minimal layouts, with a real ISBN barcode, category, publisher and author photo"
+  }
+]
