@@ -51,6 +51,7 @@ struct StudioAdvice {
         let what: String
         switch kind {
         case .legibility: what = "make the \(part) easier to read"
+        case .patchy: what = "clean up the \(part) so it reads"
         case .busyGround: what = "lift the \(part) off its background"
         case .prominence: what = "make the title bigger"
         case .thumbnail: what = "make the \(part) hold up at small sizes"

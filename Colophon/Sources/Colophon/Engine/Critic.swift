@@ -4,7 +4,7 @@ import Foundation
 /// What the critic found wrong (or right) with one part of a cover.
 struct CriticIssue: Identifiable {
     enum Kind: String {
-        case legibility, busyGround, collision, margin, prominence, thumbnail, face, hierarchy, photoText, photo, attention
+        case legibility, patchy, busyGround, collision, margin, prominence, thumbnail, face, hierarchy, photoText, photo, attention
     }
     let id = UUID()
     let kind: Kind
@@ -85,6 +85,54 @@ enum Critic {
         return (max(ink, ground) + 0.05) / (min(ink, ground) + 0.05)
     }
 
+    /// Finishes that eat into the letters.
+    static func isWorn(_ t: TextContent) -> Bool {
+        guard t.style.hollow == 0 else { return false }
+        return t.style.wear != .none || t.style.photoTexture > 0 || t.style.photoErode > 0 || t.style.halftone > 0
+            || t.texture == .distressed || t.texture == .wornPrint || t.texture == .chalk
+    }
+
+    /// How much of each letter is really there: the share of the clean letter shapes that stand out from the
+    /// cover once the finish is on. Average contrast misses this, because the specks that survive are dark.
+    static func solidity(_ doc: CoverDocument, layer: Layer, base: CGImage) -> Double? {
+        guard let t = layer.textContent else { return nil }
+        let size = CGSize(width: CGFloat(base.width), height: CGFloat(base.height))
+        let others = Set(doc.layers.filter { $0.textContent != nil && $0.id != layer.id }.map(\.id))
+        var clean = layer
+        var plain = t
+        plain.style = TextStyle()
+        plain.texture = .none
+        plain.gradientTo = nil
+        plain.strokeColor = nil
+        plain.glowColor = nil
+        plain.behindSubject = false
+        plain.color = .white
+        clean.textContent = plain
+        clean.shadow = nil
+        clean.innerShadow = nil
+        clean.opacity = 1
+        clean.blend = .normal
+        clean.clipToBelow = false
+        clean.knockout = false
+        var shape = doc
+        shape.background = .black
+        shape.layers = [clean]
+        guard let withInk = CoverRenderer.shared.render(doc, size: size, quality: .preview, excluding: others),
+              let letters = CoverRenderer.shared.render(shape, size: size, quality: .preview) else { return nil }
+        let a = PixelSampler.pixels(base, maxSide: 512), b = PixelSampler.pixels(withInk, maxSide: 512), m = PixelSampler.pixels(letters, maxSide: 512)
+        guard a.w == b.w, a.h == b.h, a.w == m.w, a.h == m.h else { return nil }
+        func lum(_ d: [UInt8], _ i: Int) -> Double { RGBA(Double(d[i]) / 255, Double(d[i + 1]) / 255, Double(d[i + 2]) / 255).luminance }
+        var core = 0.0, shown = 0.0
+        for i in stride(from: 0, to: a.w * a.h * 4, by: 4) where m.data[i] > 200 {
+            core += 1
+            let la = lum(a.data, i), lb = lum(b.data, i)
+            if (max(la, lb) + 0.05) / (min(la, lb) + 0.05) >= 2 { shown += 1 }
+        }
+        return core > 40 ? shown / core : nil
+    }
+
+    static let minimumSolidity = 0.75
+
     static func review(_ doc: CoverDocument, background: CGImage? = nil) -> CriticReport {
         let bg = background ?? Polisher.backgroundSample(doc)
         let base = inkBase(doc)
@@ -123,6 +171,11 @@ enum Critic {
                     issues.append(CriticIssue(kind: .legibility, severity: short > 0.4 ? .fail : .warning, layerID: l.id,
                                               message: "\(role.label) reads at \(String(format: "%.1f", achieved)):1 against what's behind it; it needs \(String(format: "%.1f", need)):1.",
                                               penalty: min(weight, weight * (0.35 + short))))
+                }
+                if role == .title, isWorn(t), let base, let solid = solidity(doc, layer: l, base: base), solid < minimumSolidity {
+                    issues.append(CriticIssue(kind: .patchy, severity: solid < 0.5 ? .fail : .warning, layerID: l.id,
+                                              message: "The finish eats into the title: only \(Int(solid * 100))% of the letters shows clearly.",
+                                              penalty: min(26, 8 + (minimumSolidity - solid) * 45)))
                 }
                 if stats.busyness > 0.2 && !lifted && !hasBacking(doc, under: l) {
                     issues.append(CriticIssue(kind: .busyGround, severity: .warning, layerID: l.id,
@@ -174,6 +227,11 @@ enum Critic {
                 if inter / smaller > 0.06 {
                     issues.append(CriticIssue(kind: .collision, severity: .fail, layerID: texts[j].id,
                                               message: "\(texts[i].name) and \(texts[j].name) overlap.", penalty: 12))
+                } else if isTight(a, b), texts[i].textContent?.role == .title || texts[j].textContent?.role == .title {
+                    let titleFirst = texts[i].textContent?.role == .title
+                    let other = titleFirst ? texts[j] : texts[i]
+                    issues.append(CriticIssue(kind: .collision, severity: .warning, layerID: titleFirst ? texts[i].id : texts[j].id,
+                                              message: "The title is squeezed against \"\(other.textContent?.text.replacingOccurrences(of: "\n", with: " ") ?? other.name)\".", penalty: 6))
                 }
             }
         }
@@ -274,6 +332,38 @@ enum Critic {
             }
         }
         return out
+    }
+
+    /// Lines closer than this read as touching.
+    static let tightGap = 0.008
+    static let easyGap = 0.02
+
+    /// The space between two stacked boxes, or nil when they aren't one above the other.
+    static func stackGap(_ a: NRect, _ b: NRect) -> Double? {
+        guard min(a.maxX, b.maxX) - max(a.x, b.x) > 0.02 else { return nil }
+        return a.midY < b.midY ? b.y - a.maxY : a.y - b.maxY
+    }
+
+    static func isTight(_ a: NRect, _ b: NRect) -> Bool {
+        guard let g = stackGap(a, b) else { return false }
+        return g < tightGap && g > -0.03
+    }
+
+    /// Gives the title a little room from the lines right above and below it, by trimming its own box.
+    static func airOut(_ doc: inout CoverDocument) {
+        guard let title = doc.textLayer(role: .title), !title.isLocked, title.rotation == 0, let ti = doc.index(of: title.id) else { return }
+        var f = title.frame
+        for l in doc.layers where l.id != title.id && l.textContent != nil && l.isVisible && l.rotation == 0 {
+            guard isTight(title.frame, l.frame) else { continue }
+            if l.frame.midY > title.frame.midY {
+                f.h = min(f.maxY, l.frame.y - easyGap) - f.y
+            } else {
+                let top = max(f.y, l.frame.maxY + easyGap)
+                f.h = f.maxY - top
+                f.y = top
+            }
+        }
+        if f.h > title.frame.h * 0.6 { doc.layers[ti].frame = f }
     }
 
     // MARK: Repair

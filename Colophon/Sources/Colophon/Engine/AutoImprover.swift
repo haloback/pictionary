@@ -74,6 +74,15 @@ enum AutoImprover {
         if titleKinds.contains(.margin) || titleKinds.contains(.collision) || titleKinds.contains(.face) || titleKinds.contains(.legibility) {
             if let c = scaledTitle(doc, factor: 0.87) { out.append(c) }
         }
+        if titleKinds.contains(.patchy) {
+            if let c = calmedTitle(doc, keep: 0.35) { out.append(c) }
+            if let c = calmedTitle(doc, keep: 0) { out.append(c) }
+        }
+        if titleKinds.contains(.collision) {
+            var c = doc
+            Critic.airOut(&c)
+            out.append(c)
+        }
         // (b) Title in the quietest band of the photo.
         if hasPhoto && (legibilityTrouble || titleKinds.contains(.face) || titleKinds.contains(.photoText) || titleKinds.contains(.attention)) {
             if let c = titleInQuietBand(doc) { out.append(c) }
@@ -109,6 +118,22 @@ enum AutoImprover {
             if let ic = l.imageContent, ic.cutout == Cutout.none { return (i, ic.assetID) }
         }
         return nil
+    }
+
+    /// The title with its wear turned down, or gone.
+    static func calmedTitle(_ doc: CoverDocument, keep: Double) -> CoverDocument? {
+        guard let title = doc.textLayer(role: .title), let i = doc.index(of: title.id), var t = title.textContent, Critic.isWorn(t) else { return nil }
+        t.style.photoErode = 0
+        t.style.halftone *= keep
+        t.style.photoTexture *= keep
+        t.style.wearAmount *= keep
+        if keep == 0 {
+            t.style.wear = .none
+            if t.texture == .distressed || t.texture == .wornPrint || t.texture == .chalk { t.texture = .none }
+        }
+        var d = doc
+        d.layers[i].textContent = t
+        return d
     }
 
     /// The title's frame scaled about its center and kept inside the text margins.

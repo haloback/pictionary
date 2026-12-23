@@ -100,6 +100,42 @@ final class CoverRoundsTests: XCTestCase {
         XCTAssertTrue(a.headline.hasPrefix("The art director would "))
     }
 
+    /// A speckled title used to score 100 because the specks that survive are dark.
+    func testAPatchyTitleLosesPointsAndGetsCleanedUp() throws {
+        var d = brief()
+        d.palette = [RGBA(hex: "F1EBDD"), RGBA(hex: "C8553D"), RGBA(hex: "121212")]
+        d.background = RGBA(hex: "F1EBDD")
+        d.layers = [Layer.fill(.solid, colors: [RGBA(hex: "F1EBDD")]),
+                    Layer.text("The Salt\nOrchard", role: .title, frame: NRect(0.08, 0.2, 0.84, 0.3), font: "Didot-Bold", color: RGBA(hex: "121212")),
+                    Layer.text("Ines Valcourt", role: .author, frame: NRect(0.15, 0.85, 0.7, 0.04), font: "Didot", color: RGBA(hex: "121212"))]
+        let clean = Critic.review(d)
+        XCTAssertFalse(clean.issues.contains { $0.kind == .patchy })
+        d.layers[1].textContent?.style.wear = .grunge
+        d.layers[1].textContent?.style.wearAmount = 1
+        d.layers[1].textContent?.style.photoTexture = 1
+        let base = try XCTUnwrap(Critic.inkBase(d))
+        let solid = try XCTUnwrap(Critic.solidity(d, layer: d.layers[1], base: base))
+        XCTAssertLessThan(solid, Critic.minimumSolidity)
+        let worn = Critic.review(d)
+        XCTAssertTrue(worn.issues.contains { $0.kind == .patchy })
+        XCTAssertLessThan(worn.score, clean.score)
+        let fixed = AutoImprover.run(d, target: 100, maxSteps: 3)
+        XCTAssertFalse(fixed.report.issues.contains { $0.kind == .patchy })
+    }
+
+    func testASqueezedTitleGetsRoom() {
+        var d = brief()
+        d.layers = [Layer.text("The Salt", role: .title, frame: NRect(0.1, 0.3, 0.8, 0.2), font: "Didot", color: .ink),
+                    Layer.text("A Novel", role: .subtitle, frame: NRect(0.3, 0.5, 0.4, 0.03), font: "Didot", color: .ink)]
+        XCTAssertTrue(Critic.isTight(d.layers[0].frame, d.layers[1].frame))
+        Critic.airOut(&d)
+        XCTAssertFalse(Critic.isTight(d.layers[0].frame, d.layers[1].frame))
+        XCTAssertEqual(d.layers[1].frame.y - d.layers[0].frame.maxY, Critic.easyGap, accuracy: 0.0001)
+        let once = d.layers[0].frame
+        Critic.airOut(&d)
+        XCTAssertEqual(d.layers[0].frame, once)
+    }
+
     func testClicksPreferSmallPartsOverTheGround() {
         var d = brief()
         let ground = Layer.fill(.solid, colors: [.ink])
@@ -180,6 +216,11 @@ final class ScreenSampleRenderTests: XCTestCase {
         model.adopt(fav)
         try shoot(StudioView().environment(model), size: CGSize(width: 1440, height: 850), settle: 14, to: out.appendingPathComponent("ui-studio.png"))
         try shoot(StudioView().environment(model), size: CGSize(width: 1120, height: 690), settle: 8, to: out.appendingPathComponent("ui-studio-small.png"))
+        if var worn = model.document.textLayer(role: .title), let i = model.document.index(of: worn.id) {
+            worn.frame = StudioPlacement.resized(worn.frame, width: worn.frame.w * 0.4)
+            model.mutate { $0.layers[i] = worn }
+        }
+        try shoot(StudioView().environment(model), size: CGSize(width: 1440, height: 850), settle: 16, to: out.appendingPathComponent("ui-studio-advice.png"))
         model.selection = nil
         try shoot(StudioView().environment(model), size: CGSize(width: 1440, height: 850), settle: 8, to: out.appendingPathComponent("ui-studio-parts.png"))
     }

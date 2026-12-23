@@ -43,19 +43,30 @@ enum CoverRounds {
     /// Nine different ideas from the brief, strongest first. Slow (judges every candidate): call off the main thread.
     static func first(base: CoverDocument, only archetype: Archetype? = nil, seed: Int) -> [Cover] {
         var candidates = CoverComposer.variations(base: base, count: archetype == nil ? 14 : size, seed: seed, only: archetype)
+        for i in candidates.indices { Critic.airOut(&candidates[i]) }
+        var signatures: [CoverDocument] = []
         if archetype == nil {
             var rng = SeededRNG(seed: seed &+ 77)
             var designs = SignatureLibrary.all.filter { $0.genre == base.book.genre }
-            for _ in 0..<4 where !designs.isEmpty {
+            for _ in 0..<6 where !designs.isEmpty {
                 let d = designs.remove(at: rng.int(designs.count))
-                candidates.append(SignatureLibrary.build(d, palette: rng.int(d.palettes.count), base: base))
+                signatures.append(SignatureLibrary.build(d, palette: rng.int(d.palettes.count), base: base))
             }
         }
-        let ranked = candidates.map { ($0, Critic.review($0).score) }
-            .enumerated()
-            .sorted { $0.element.1 == $1.element.1 ? $0.offset < $1.offset : $0.element.1 > $1.element.1 }
-            .map { $0.element.0 }
-        return spread(ranked, count: size).map { Cover(document: $0, label: name($0)) }
+        // The hand-composed designs lead and hold four of the nine places; the rest are composed for this book.
+        let led = Array(ranked(signatures).prefix(4))
+        let rest = spread(ranked(candidates), count: size - led.count)
+        var mixed: [CoverDocument] = []
+        for i in 0..<max(led.count, rest.count) {
+            if i < led.count { mixed.append(led[i]) }
+            if i < rest.count { mixed.append(rest[i]) }
+        }
+        return mixed.map { Cover(document: $0, label: name($0)) }
+    }
+
+    private static func ranked(_ docs: [CoverDocument]) -> [CoverDocument] {
+        let judged = docs.enumerated().map { (index: $0.offset, doc: $0.element, score: Critic.review($0.element).score) }
+        return judged.sorted { $0.score == $1.score ? $0.index < $1.index : $0.score > $1.score }.map(\.doc)
     }
 
     /// The design's name without its collection.
@@ -126,7 +137,7 @@ enum CoverRounds {
             o.locks = locks
             var d = SmartRandomizer.randomize(favorite, options: o, recent: [], seed: rng.int(1_000_000))
             for a in RandomAspect.allCases where locks.contains(a) { carry(a, from: favorite, into: &d) }
-            if !locks.isEmpty { finish(&d) }
+            if locks.isEmpty { Critic.airOut(&d) } else { finish(&d) }
             return Cover(document: d, label: name(d))
         }
         // The favorite itself with one or two decisions changed, sometimes borrowed from a kept cover.
@@ -150,6 +161,7 @@ enum CoverRounds {
     private static func finish(_ d: inout CoverDocument) {
         // The recipe no longer describes this cover; the randomizer reads the design itself instead.
         d.recipe = nil
+        Critic.airOut(&d)
         Polisher.polish(&d)
     }
 

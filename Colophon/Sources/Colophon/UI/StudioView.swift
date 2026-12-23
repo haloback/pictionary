@@ -342,7 +342,7 @@ private struct StudioBar: View {
 
     private var titleVerdict: String {
         guard let c = model.critique, let id = model.document.textLayer(role: .title)?.id else { return "Checking the title" }
-        let bad = c.issues.contains { $0.layerID == id && ($0.kind == .legibility || $0.kind == .prominence) }
+        let bad = c.issues.contains { $0.layerID == id && ($0.kind == .legibility || $0.kind == .patchy || $0.kind == .prominence) }
         return bad ? "The title is hard to read" : "The title still reads"
     }
 
