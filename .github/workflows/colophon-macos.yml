@@ -13,6 +13,7 @@ on:
 jobs:
   build:
     runs-on: macos-15
+    timeout-minutes: 60
     permissions:
       contents: write
     defaults:
@@ -49,7 +50,23 @@ jobs:
           COLOPHON_SAMPLES: ${{ github.workspace }}/Colophon/build/samples
           COLOPHON_PHOTOS: ${{ github.workspace }}/Colophon/build/photos
           COLOPHON_TASTE: "1"
-        run: swift test --filter "SampleRenderTests|TasteEngineTests"
+        timeout-minutes: 30
+        run: |
+          # Normally about 9 minutes. If it stalls, record where before stopping it.
+          (
+            sleep 1080
+            for p in $(pgrep -x xctest); do
+              echo "::warning::Sample rendering stalled; stack of $p follows"
+              sample "$p" 5 -mayDie -file "$RUNNER_TEMP/stall.txt" >/dev/null 2>&1 || true
+              head -400 "$RUNNER_TEMP/stall.txt" || true
+              kill -9 "$p" || true
+            done
+          ) &
+          watchdog=$!
+          code=0
+          script -q /dev/null swift test --filter "SampleRenderTests|TasteEngineTests" || code=$?
+          kill "$watchdog" 2>/dev/null || true
+          exit $code
       - uses: actions/upload-artifact@v4
         with:
           name: Colophon-Style-Samples
