@@ -376,6 +376,7 @@ enum Critic {
         let p = palette ?? PaletteRoles(doc.palette)
         if geometry {
             fixGeometry(&doc, faces: faceRects(doc) + photoTextRects(doc))
+            airOut(&doc)
         }
         Polisher.polish(&doc, palette: p, background: bg)
         // A second look: anything still failing gets a soft backing behind the words.
