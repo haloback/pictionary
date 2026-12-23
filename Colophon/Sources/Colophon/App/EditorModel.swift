@@ -329,13 +329,25 @@ final class EditorModel {
         renderTask = Task.detached(priority: .userInitiated) { [weak self] in
             try? await Task.sleep(nanoseconds: 12_000_000)
             if Task.isCancelled { return }
-            let img = CoverRenderer.shared.render(doc, size: size, quality: .preview)
+            let img = await Heavy.run(.userInitiated, stoppable: { stop -> CGImage? in
+                stop() ? nil : CoverRenderer.shared.render(doc, size: size, quality: .preview)
+            })
             if Task.isCancelled { return }
             await self?.setPreview(img)
         }
     }
 
     private func setPreview(_ img: CGImage?) { preview = img }
+
+    /// Everything read off a cover in the background.
+    private struct Insights {
+        let issues: [PreflightIssue]
+        let ideas: [Suggestion]
+        let background: CGImage?
+        let verdict: CriticReport
+        let flavor: TasteReport?
+        let heat: CGImage?
+    }
 
     func scheduleInsights() {
         insightTask?.cancel()
@@ -346,15 +358,21 @@ final class EditorModel {
         insightTask = Task.detached(priority: .utility) { [weak self] in
             try? await Task.sleep(nanoseconds: 450_000_000)
             if Task.isCancelled { return }
-            let bg = Polisher.backgroundSample(doc)
-            let full = CoverRenderer.shared.render(doc, size: CGSize(width: 200, height: (200 * doc.canvas.aspect).rounded()), quality: .preview)
-            let issues = Preflight.run(doc, spec: spec, background: bg, full: full)
-            let ideas = SuggestionEngine.suggestions(for: doc, background: bg)
-            let verdict = Critic.review(doc, background: bg)
-            let flavor = TasteEngine.shared.isReady ? TasteEngine.shared.taste(of: doc) : nil
-            let heat: CGImage? = wantHeat ? Critic.renderedForAttention(doc).flatMap { VisionServices.attention(for: $0)?.heat } : nil
-            if Task.isCancelled { return }
-            await self?.setInsights(issues, ideas, bg, verdict, flavor, heat)
+            let found = await Heavy.run(.utility, stoppable: { stop -> Insights? in
+                let bg = Polisher.backgroundSample(doc)
+                if stop() { return nil }
+                let full = CoverRenderer.shared.render(doc, size: CGSize(width: 200, height: (200 * doc.canvas.aspect).rounded()), quality: .preview)
+                let issues = Preflight.run(doc, spec: spec, background: bg, full: full)
+                let ideas = SuggestionEngine.suggestions(for: doc, background: bg)
+                if stop() { return nil }
+                let verdict = Critic.review(doc, background: bg)
+                if stop() { return nil }
+                let flavor = TasteEngine.shared.isReady ? TasteEngine.shared.taste(of: doc) : nil
+                let heat: CGImage? = wantHeat ? Critic.renderedForAttention(doc).flatMap { VisionServices.attention(for: $0)?.heat } : nil
+                return Insights(issues: issues, ideas: ideas, background: bg, verdict: verdict, flavor: flavor, heat: heat)
+            })
+            guard let r = found, !Task.isCancelled else { return }
+            await self?.setInsights(r.issues, r.ideas, r.background, r.verdict, r.flavor, r.heat)
         }
     }
 
@@ -399,18 +417,19 @@ final class EditorModel {
               let data = document.assetData(ic.assetID) else { return }
         upscaleProgress = 0
         Task.detached(priority: .userInitiated) { [weak self] in
-            var encoded: Data?
-            var size: (w: Int, h: Int) = (0, 0)
-            if let small = AssetStore.decode(data, maxPixel: Upscaler.maxInputSide),
-               let big = Upscaler.shared.upscale(small, progress: { p in
-                   Task { @MainActor in self?.upscaleProgress = p }
-               }) {
-                size = (big.width, big.height)
-                encoded = AssetStore.encode(big, quality: 0.95)
+            let big = await Heavy.run(.userInitiated) { () -> (data: Data?, w: Int, h: Int) in
+                var encoded: Data?
+                var size: (w: Int, h: Int) = (0, 0)
+                if let small = AssetStore.decode(data, maxPixel: Upscaler.maxInputSide),
+                   let big = Upscaler.shared.upscale(small, progress: { p in
+                       Task { @MainActor in self?.upscaleProgress = p }
+                   }) {
+                    size = (big.width, big.height)
+                    encoded = AssetStore.encode(big, quality: 0.95)
+                }
+                return (encoded, size.w, size.h)
             }
-            let out = encoded
-            let s = size
-            await self?.finishEnlarge(id, data: out, width: s.w, height: s.h)
+            await self?.finishEnlarge(id, data: big.data, width: big.w, height: big.h)
         }
     }
 
@@ -431,7 +450,7 @@ final class EditorModel {
             newID = nid
         }
         if let newID {
-            Task.detached(priority: .utility) { AssetStore.shared.warm(newID, data: data) }
+            Heavy.start(.utility) { AssetStore.shared.warm(newID, data: data) }
         }
         toast = "Enlarged to \(width) × \(height)"
     }
@@ -451,17 +470,20 @@ final class EditorModel {
         let doc = document
         let target = effectTarget
         effectBaseTask = Task.detached(priority: .utility) { [weak self] in
-            let size = CGSize(width: 150, height: (150 * doc.canvas.aspect).rounded())
-            var img: CGImage?
-            if let t = target, var l = doc.layer(t) {
-                l.effects = []
-                l.frame = .full
-                l.clipShape = nil
-                l.fade = .none
-                img = CoverRenderer.shared.rasterize(l, doc: doc, canvas: size, quality: .preview)?.image
+            let base = await Heavy.run(.utility) { () -> CGImage? in
+                let size = CGSize(width: 150, height: (150 * doc.canvas.aspect).rounded())
+                var img: CGImage?
+                if let t = target, var l = doc.layer(t) {
+                    l.effects = []
+                    l.frame = .full
+                    l.clipShape = nil
+                    l.fade = .none
+                    img = CoverRenderer.shared.rasterize(l, doc: doc, canvas: size, quality: .preview)?.image
+                }
+                if img == nil { img = CoverRenderer.shared.render(doc, size: size) }
+                return img
             }
-            if img == nil { img = CoverRenderer.shared.render(doc, size: size) }
-            await self?.setEffectBase(img)
+            await self?.setEffectBase(base)
         }
     }
 
@@ -496,7 +518,7 @@ final class EditorModel {
         let id = document.addAsset(data)
         revision += 1
         let d = data
-        Task.detached(priority: .utility) { AssetStore.shared.warm(id, data: d) }
+        Heavy.start(.utility) { AssetStore.shared.warm(id, data: d) }
         if screen == .editor {
             mutate { doc in
                 var l = Layer.image(id)
@@ -574,11 +596,11 @@ final class EditorModel {
         screen = .variations
         let id = new.id
         Task.detached(priority: .userInitiated) { [weak self] in
-            let items = make().map { Variation(document: $0.document, thumbnail: nil, label: $0.label) }
+            let items = await Heavy.run(.userInitiated) { make().map { Variation(document: $0.document, thumbnail: nil, label: $0.label) } }
             await self?.fillRound(id, with: items)
             for item in items {
                 let doc = item.document
-                let img = CoverRenderer.shared.render(doc, size: CGSize(width: 360, height: (360 * doc.canvas.aspect).rounded()), quality: .preview)
+                let img = await Heavy.run(.userInitiated) { CoverRenderer.shared.render(doc, size: CGSize(width: 360, height: (360 * doc.canvas.aspect).rounded()), quality: .preview) }
                 await self?.setThumbnail(item.id, img)
             }
         }
@@ -612,7 +634,7 @@ final class EditorModel {
         let doc = document
         updateVariation(id) { $0.document = doc }
         Task.detached(priority: .userInitiated) { [weak self] in
-            let img = CoverRenderer.shared.render(doc, size: CGSize(width: 360, height: (360 * doc.canvas.aspect).rounded()), quality: .preview)
+            let img = await Heavy.run(.userInitiated) { CoverRenderer.shared.render(doc, size: CGSize(width: 360, height: (360 * doc.canvas.aspect).rounded()), quality: .preview) }
             await self?.setThumbnail(id, img)
         }
     }
@@ -1035,8 +1057,10 @@ final class EditorModel {
         isImproving = true
         improveProgress = nil
         Task.detached(priority: .userInitiated) { [weak self] in
-            let outcome = AutoImprover.run(doc, target: target) { step, score in
-                Task { @MainActor in self?.improveProgress = (step, score) }
+            let outcome = await Heavy.run(.userInitiated) {
+                AutoImprover.run(doc, target: target, progress: { step, score in
+                    Task { @MainActor in self?.improveProgress = (step, score) }
+                })
             }
             await self?.finishImprove(outcome, base: doc, target: target)
         }
@@ -1205,13 +1229,16 @@ final class EditorModel {
         let data = document.assetData(assetID)
         isRemoving = true
         Task.detached(priority: .userInitiated) { [weak self] in
-            var encoded: Data?
-            if let full = AssetStore.shared.image(assetID, data: data, resolution: .full),
-               let mask = Inpainter.strokeMask(strokes, width: full.width, height: full.height),
-               let out = Inpainter.remove(from: full, mask: mask) {
-                encoded = AssetStore.encode(out)
+            let filled = await Heavy.run(.userInitiated) { () -> Data? in
+                var encoded: Data?
+                if let full = AssetStore.shared.image(assetID, data: data, resolution: .full),
+                   let mask = Inpainter.strokeMask(strokes, width: full.width, height: full.height),
+                   let out = Inpainter.remove(from: full, mask: mask) {
+                    encoded = AssetStore.encode(out)
+                }
+                return encoded
             }
-            await self?.finishRemoval(id, data: encoded, what: "Removed from the photo")
+            await self?.finishRemoval(id, data: filled, what: "Removed from the photo")
         }
     }
 
@@ -1222,13 +1249,16 @@ final class EditorModel {
         let data = document.assetData(assetID)
         isRemoving = true
         Task.detached(priority: .userInitiated) { [weak self] in
-            var encoded: Data?
-            if let mask = AssetStore.shared.instanceMask(assetID, data: data, instances: IndexSet(integer: instance)),
-               let full = AssetStore.shared.image(assetID, data: data, resolution: .full),
-               let out = Inpainter.remove(from: full, mask: mask) {
-                encoded = AssetStore.encode(out)
+            let filled = await Heavy.run(.userInitiated) { () -> Data? in
+                var encoded: Data?
+                if let mask = AssetStore.shared.instanceMask(assetID, data: data, instances: IndexSet(integer: instance)),
+                   let full = AssetStore.shared.image(assetID, data: data, resolution: .full),
+                   let out = Inpainter.remove(from: full, mask: mask) {
+                    encoded = AssetStore.encode(out)
+                }
+                return encoded
             }
-            await self?.finishRemoval(id, data: encoded, what: "Subject removed from the photo")
+            await self?.finishRemoval(id, data: filled, what: "Subject removed from the photo")
         }
     }
 
@@ -1245,10 +1275,10 @@ final class EditorModel {
                 let raw = try await ComfyBridge.shared.process(data) { status in
                     Task { @MainActor in self?.comfyStatus = status }
                 }
-                let encoded: Data? = await Task.detached(priority: .userInitiated) {
+                let encoded: Data? = await Heavy.run(.userInitiated) {
                     guard let img = AssetStore.decode(raw, maxPixel: AssetStore.Resolution.full.rawValue) else { return nil }
                     return AssetStore.encode(img)
-                }.value
+                }
                 guard let self else { return }
                 self.comfyStatus = nil
                 guard let encoded else {
@@ -1265,7 +1295,7 @@ final class EditorModel {
                     newID = nid
                 }
                 if let newID {
-                    Task.detached(priority: .utility) { AssetStore.shared.warm(newID, data: encoded) }
+                    Heavy.start(.utility) { AssetStore.shared.warm(newID, data: encoded) }
                 }
                 self.toast = "Picture replaced with the ComfyUI result"
             } catch {
@@ -1292,7 +1322,7 @@ final class EditorModel {
             newID = nid
         }
         if let newID {
-            Task.detached(priority: .utility) { AssetStore.shared.warm(newID, data: data) }
+            Heavy.start(.utility) { AssetStore.shared.warm(newID, data: data) }
         }
         removalStrokes = []
         removalLayerID = nil
@@ -1532,7 +1562,7 @@ final class EditorModel {
             for data in doc.fonts.values { FontCatalog.register(data) }
             for id in doc.assetOrder {
                 let d = doc.assetData(id)
-                Task.detached(priority: .utility) { AssetStore.shared.warm(id, data: d) }
+                Heavy.start(.utility) { AssetStore.shared.warm(id, data: d) }
             }
             documentChanged()
             isDirty = false

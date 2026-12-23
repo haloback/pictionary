@@ -75,7 +75,7 @@ struct ShelfTestSheet: View {
         let doc = model.document
         let s = seed
         running = true
-        let r = await Task.detached(priority: .userInitiated) { ShelfTest.run(doc, seed: s) }.value
+        let r = await Heavy.run(.userInitiated) { ShelfTest.run(doc, seed: s) }
         if Task.isCancelled { return }
         result = r
         running = false

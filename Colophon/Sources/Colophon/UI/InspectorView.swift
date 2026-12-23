@@ -447,7 +447,7 @@ private struct ImageSection: View {
             let id = ic.wrappedValue.assetID
             let data = model.document.assetData(id)
             subjectsLoaded = false
-            let found = await Task.detached(priority: .utility) { AssetStore.shared.subjects(id, data: data) }.value
+            let found = await Heavy.run(.utility) { AssetStore.shared.subjects(id, data: data) }
             subjects = found
             subjectsLoaded = true
         }

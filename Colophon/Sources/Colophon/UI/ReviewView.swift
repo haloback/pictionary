@@ -93,21 +93,21 @@ struct ReviewView: View {
         thinking = true
         try? await Task.sleep(nanoseconds: 500_000_000)
         if Task.isCancelled { return }
-        let found = await Task.detached(priority: .userInitiated) { () -> (AutoImprover.Outcome, CGImage?) in
-            let outcome = AutoImprover.run(doc, target: target)
+        let found = await Heavy.run(.userInitiated, stoppable: { stop -> (AutoImprover.Outcome, CGImage?) in
+            let outcome = AutoImprover.run(doc, target: target, stop: stop)
             let gained = outcome.report.score - outcome.start.score >= AutoImprover.minimumGain
             let size = CGSize(width: (height / CGFloat(outcome.document.canvas.aspect)).rounded(), height: height)
             let image = gained ? CoverRenderer.shared.render(outcome.document, size: size, quality: .preview) : nil
             return (outcome, image)
-        }.value
+        })
         if Task.isCancelled { return }
         proposal = found.0
         proposalImage = found.1
         thinking = false
-        let shelfResult = await Task.detached(priority: .utility) { ShelfTest.run(doc, columns: 3, rows: 3) }.value
+        let shelfResult = await Heavy.run(.utility) { ShelfTest.run(doc, columns: 3, rows: 3) }
         if Task.isCancelled { return }
         shelf = shelfResult
-        let others = await Task.detached(priority: .utility) { ReviewAlternative.find(for: doc) }.value
+        let others = await Heavy.run(.utility) { ReviewAlternative.find(for: doc) }
         if Task.isCancelled { return }
         alternatives = others
     }

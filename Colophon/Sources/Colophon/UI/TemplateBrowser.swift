@@ -68,7 +68,7 @@ struct TemplateBrowserSheet: View {
     private func describeSearch(_ q: String) async {
         let words = q.trimmingCharacters(in: .whitespaces)
         guard TasteEngine.shared.isReady, words.split(separator: " ").count >= 2 else { described = []; describedFor = ""; return }
-        let hits = await Task.detached(priority: .userInitiated) { TasteEngine.shared.search(words, in: SignatureLibrary.all, limit: 12) }.value
+        let hits = await Heavy.run(.userInitiated) { TasteEngine.shared.search(words, in: SignatureLibrary.all, limit: 12) }
         let lib = TemplateLibrary.shared
         described = hits.compactMap { lib.template("sig.\($0.design.id).0") }
         describedFor = q
@@ -170,7 +170,7 @@ struct TemplateBrowserSheet: View {
                         let key = sig + "|" + base.book.genre.rawValue
                         if recommendedFor == key { return }
                         let snapshot = base
-                        let picks = await Task.detached(priority: .userInitiated) { TemplateRecommender.rank(for: snapshot) }.value
+                        let picks = await Heavy.run(.userInitiated) { TemplateRecommender.rank(for: snapshot) }
                         recommended = picks
                         recommendedFor = key
                     }

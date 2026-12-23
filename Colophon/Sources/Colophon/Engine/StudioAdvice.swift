@@ -18,8 +18,8 @@ struct StudioAdvice {
     var toScore: Int { Int(report.score.rounded()) }
 
     /// Slow (renders and judges several edits): call off the main thread. Nil when no edit helps enough.
-    static func find(for doc: CoverDocument) -> StudioAdvice? {
-        let o = AutoImprover.run(doc, target: 100, maxSteps: 1)
+    static func find(for doc: CoverDocument, stop: () -> Bool = { false }) -> StudioAdvice? {
+        let o = AutoImprover.run(doc, target: 100, maxSteps: 1, stop: stop)
         guard o.report.score - o.start.score >= AutoImprover.minimumGain else { return nil }
         let solved = topSolved(before: o.start.issues, after: o.report.issues)
         let changes = whatChanged(from: doc, to: o.document)

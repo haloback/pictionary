@@ -72,7 +72,7 @@ jobs:
           name: Colophon-Style-Samples
           path: Colophon/build/samples
       - name: Publish samples to the colophon-style-samples branch
-        if: github.event_name == 'push'
+        if: ${{ !cancelled() && github.event_name == 'push' && hashFiles('Colophon/build/samples/*.png') != '' }}
         working-directory: Colophon/build/samples
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}

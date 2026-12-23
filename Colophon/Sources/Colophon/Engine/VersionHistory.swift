@@ -93,7 +93,7 @@ final class VersionHistory {
         let h = VersionHistory.thumbnailHeight
         let size = CGSize(width: (h / CGFloat(doc.canvas.aspect)).rounded(), height: h)
         Task.detached(priority: .utility) { [weak self] in
-            let img = CoverRenderer.shared.render(doc, size: size, quality: .preview)
+            let img = await Heavy.run(.utility) { CoverRenderer.shared.render(doc, size: size, quality: .preview) }
             await self?.setThumbnail(id, img)
         }
     }

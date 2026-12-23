@@ -77,9 +77,9 @@ struct PaperbackSheet: View {
             let guides = showGuides
             try? await Task.sleep(nanoseconds: 150_000_000)
             if Task.isCancelled { return }
-            let result = await Task.detached(priority: .userInitiated) { () -> (CGImage?, [String]) in
+            let result = await Heavy.run(.userInitiated) { () -> (CGImage?, [String]) in
                 (PrintWrap.render(doc, dpi: 72, guides: guides), PrintWrap.printChecks(doc))
-            }.value
+            }
             if !Task.isCancelled {
                 preview = result.0
                 checks = result.1
@@ -279,9 +279,9 @@ struct PaperbackSheet: View {
         guard panel.runModal() == .OK, let url = panel.url else { return }
         let doc = model.document
         exporting = true
-        Task.detached(priority: .userInitiated) {
+        Heavy.start(.userInitiated) {
             let ok = pdf ? PrintWrap.exportPDF(doc, to: url) : PrintWrap.exportPNG(doc, to: url)
-            await MainActor.run {
+            Task { @MainActor in
                 exporting = false
                 exported = ok ? url : nil
                 model.toast = ok ? (pdf ? "Saved print-ready PDF" : "Saved 300 dpi PNG") : "Couldn't write the file"

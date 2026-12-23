@@ -200,9 +200,9 @@ private struct StyleTile: View {
             let bg = model.insightBackground
             let region = layer.frame
             let p = preset, f = useFont, key = renderKey
-            image = await Task.detached(priority: .utility) {
+            image = await Heavy.run(.utility) {
                 StyleTiles.render(p, text: t, palette: palette, background: bg, region: region, useFont: f, key: key)
-            }.value
+            }
         }
     }
 

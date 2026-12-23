@@ -294,7 +294,7 @@ private struct AssetTile: View {
         .onHover { hover = $0 }
         .task(id: id) {
             let data = model.document.assetData(id)
-            image = await Task.detached(priority: .userInitiated) { AssetStore.shared.image(id, data: data, resolution: .thumbnail) }.value
+            image = await Heavy.run(.userInitiated) { AssetStore.shared.image(id, data: data, resolution: .thumbnail) }
         }
     }
 }

@@ -242,10 +242,10 @@ private struct AdvicePanel: View {
         thinking = true
         try? await Task.sleep(nanoseconds: 700_000_000)
         if Task.isCancelled { return }
-        let found = await Task.detached(priority: .utility) { () -> (StudioAdvice, CGImage?, CGImage?)? in
-            guard let a = StudioAdvice.find(for: doc) else { return nil }
+        let found = await Heavy.run(.utility, stoppable: { stop -> (StudioAdvice, CGImage?, CGImage?)? in
+            guard let a = StudioAdvice.find(for: doc, stop: stop), !stop() else { return nil }
             return (a, AdvicePanel.picture(doc, a.focus), AdvicePanel.picture(a.document, a.focus))
-        }.value
+        })
         if Task.isCancelled { return }
         advice = found?.0
         before = found?.1

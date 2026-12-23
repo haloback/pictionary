@@ -143,7 +143,7 @@ private struct EffectTile: View {
             guard let base = model.effectBase else { return }
             let version = model.effectBaseVersion
             let p = preset
-            thumb = await Task.detached(priority: .utility) { EffectThumbCache.shared.image(p, base: base, version: version) }.value
+            thumb = await Heavy.run(.utility) { EffectThumbCache.shared.image(p, base: base, version: version) }
         }
     }
 }
@@ -770,7 +770,7 @@ struct ExportSheet: View {
         running = true
         progress = 0
         written = []
-        Task.detached(priority: .userInitiated) {
+        Heavy.start(.userInitiated) {
             let access = folder.startAccessingSecurityScopedResource()
             var urls = Exporter.export(doc, specs: specs, format: fmt, quality: q, folder: folder) { n in
                 Task { @MainActor in progress = n }
@@ -793,7 +793,7 @@ struct ExportSheet: View {
             }
             let finished = urls
             if access { folder.stopAccessingSecurityScopedResource() }
-            await MainActor.run {
+            Task { @MainActor in
                 written = finished
                 running = false
             }
@@ -870,9 +870,9 @@ struct SeriesSheet: View {
 
     private func makePreview() {
         let list = docs()
-        Task.detached(priority: .userInitiated) {
+        Heavy.start(.userInitiated) {
             let img = SeriesKit.lineup(list, coverHeight: 320)
-            await MainActor.run { preview = img }
+            Task { @MainActor in preview = img }
         }
     }
 
@@ -888,7 +888,7 @@ struct SeriesSheet: View {
         running = true
         progress = 0
         written = []
-        Task.detached(priority: .userInitiated) {
+        Heavy.start(.userInitiated) {
             var urls: [URL] = []
             for (i, d) in list.enumerated() {
                 let name = Exporter.safeFileName("\(i + 1) - \(d.book.title)")
@@ -899,14 +899,14 @@ struct SeriesSheet: View {
                     if Exporter.write(img, to: url, format: .jpeg, quality: 0.92) { urls.append(url) }
                 }
                 let done = i + 1
-                await MainActor.run { progress = done }
+                Task { @MainActor in progress = done }
             }
             if let lineup = SeriesKit.lineup(list) {
                 let url = folder.appendingPathComponent("Series Lineup.png")
                 if Exporter.write(lineup, to: url, format: .png, quality: 1) { urls.append(url) }
             }
             let finished = urls
-            await MainActor.run {
+            Task { @MainActor in
                 written = finished
                 running = false
                 progress = list.count + 1

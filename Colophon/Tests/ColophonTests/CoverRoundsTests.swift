@@ -100,6 +100,34 @@ final class CoverRoundsTests: XCTestCase {
         XCTAssertTrue(a.headline.hasPrefix("The art director would "))
     }
 
+    /// Many checks at once used to block every thread Vision was waiting for, and nothing ever finished.
+    func testManyChecksAtOnceAllFinish() {
+        let d = CoverComposer.variations(base: brief(), count: 1, seed: 3)[0]
+        let done = expectation(description: "all checks finish")
+        done.expectedFulfillmentCount = 24
+        for i in 0..<24 {
+            Task.detached {
+                let score = await Heavy.run(i % 2 == 0 ? .utility : .userInitiated) { Critic.review(d).score }
+                XCTAssertGreaterThan(score, 0)
+                done.fulfill()
+            }
+        }
+        wait(for: [done], timeout: 180)
+    }
+
+    func testACancelledCheckStopsEarly() async {
+        let d = CoverComposer.variations(base: brief(), count: 1, seed: 3)[0]
+        XCTAssertEqual(AutoImprover.run(d, target: 101, stop: { true }).steps, 0)
+        let t = Task { await Heavy.run(.utility, stoppable: { stop -> Bool in
+            let end = Date().addingTimeInterval(30)
+            while !stop() && Date() < end { usleep(5_000) }
+            return stop()
+        }) }
+        t.cancel()
+        let stopped = await t.value
+        XCTAssertTrue(stopped)
+    }
+
     /// A speckled title used to score 100 because the specks that survive are dark.
     func testAPatchyTitleLosesPointsAndGetsCleanedUp() throws {
         var d = brief()

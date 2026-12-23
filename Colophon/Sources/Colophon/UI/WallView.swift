@@ -251,9 +251,9 @@ private struct FavoriteCover: View {
     private func sharpen() async {
         guard let v = variation else { return }
         let doc = v.document
-        let img = await Task.detached(priority: .userInitiated) {
+        let img = await Heavy.run(.userInitiated) {
             CoverRenderer.shared.render(doc, size: CGSize(width: 960, height: (960 * doc.canvas.aspect).rounded()), quality: .preview)
-        }.value
+        }
         if Task.isCancelled { return }
         sharp = img
         sharpID = v.id

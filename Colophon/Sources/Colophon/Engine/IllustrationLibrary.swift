@@ -205,9 +205,9 @@ final class IllustrationLibrary {
             try? fm.removeItem(at: zip)
             states[pack.id] = .downloading("Indexing \(pack.name)…")
             let packID: String = pack.id
-            let found: [Item] = await Task.detached(priority: .userInitiated) {
+            let found: [Item] = await Heavy.run(.userInitiated) {
                 IllustrationLibrary.indexPack(packID, at: dir)
-            }.value
+            }
             if let data = try? JSONEncoder().encode(found) {
                 try? data.write(to: indexURL(pack.id), options: .atomic)
             }

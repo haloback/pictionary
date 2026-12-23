@@ -24,10 +24,10 @@ enum AutoImprover {
         return (o.document, o.report)
     }
 
-    static func run(_ doc: CoverDocument, target: Double = 90, maxSteps: Int = 12, seed: Int = 7,
+    static func run(_ doc: CoverDocument, target: Double = 90, maxSteps: Int = 12, seed: Int = 7, stop: () -> Bool = { false },
                     progress: ((Int, Double) -> Void)? = nil) -> Outcome {
         let start = Critic.review(doc)
-        guard start.score < target else { return Outcome(document: doc, report: start, start: start, steps: 0) }
+        guard start.score < target, !stop() else { return Outcome(document: doc, report: start, start: start, steps: 0) }
         var rng = SeededRNG(seed: seed)
         var best = doc
         var bestReport = start
@@ -38,10 +38,11 @@ enum AutoImprover {
         if rr.score > bestReport.score { best = repaired; bestReport = rr }
 
         var steps = 0
-        while bestReport.score < target && steps < max(0, maxSteps) {
+        while bestReport.score < target && steps < max(0, maxSteps) && !stop() {
             let pool = candidates(for: best, report: bestReport, rng: &rng)
             var winner: (CoverDocument, CriticReport)?
             for var c in pool {
+                if stop() { break }
                 let r = Critic.repair(&c, geometry: false)
                 if winner == nil || r.score > winner!.1.score { winner = (c, r) }
             }
