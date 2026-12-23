@@ -11,8 +11,20 @@ struct Variation: Identifiable {
     let id = UUID()
     var document: CoverDocument
     var thumbnail: CGImage?
+    /// Kept: the next round draws on it.
     var favorite = false
+    /// What to call it on the wall.
+    var label = ""
+
+    init(document: CoverDocument, thumbnail: CGImage?, label: String = "") {
+        self.document = document
+        self.thumbnail = thumbnail
+        self.label = label
+    }
 }
+
+/// The three ways to work on one cover: the dark studio, the art director's notes, and every tool by hand.
+enum EditorFace { case studio, notes, hand }
 
 enum InspectorTab: String, CaseIterable, Identifiable {
     case layer = "Layer", effects = "Effects", color = "Color", ideas = "Ideas", check = "Check", book = "Book"
@@ -93,9 +105,13 @@ final class EditorModel {
     var showThumbnailPreview = true
     var activeSnapLines: (x: [Double], y: [Double]) = ([], [])
 
-    var variations: [Variation] = []
-    var isGenerating = false
-    var variationCount = 24
+    /// Every round on the wall, oldest first, and the one being looked at.
+    var rounds: [CoverRound] = []
+    var roundIndex = 0
+    /// What the next round must take from the favorite unchanged.
+    var wallLocks: Set<RandomAspect> = []
+    /// The cover on the wall that the studio is refining.
+    @ObservationIgnored private var refiningID: UUID?
 
     var targetStoreID = "kdp"
     var preflight: [PreflightIssue] = []
@@ -114,7 +130,6 @@ final class EditorModel {
     var effectBaseVersion = 0
     var toast: String?
 
-    var showFavoritesOnly = false
     var showPaperback = false
     var tool: CanvasTool = .select
     /// Brush diameter as a fraction of the cover's width.
@@ -126,13 +141,10 @@ final class EditorModel {
     var isRemoving = false
     /// Tile progress (0...1) while "Enlarge for print" runs; nil when idle.
     var upscaleProgress: Double?
-    var isRemix = false
 
     var showShelfTest = false
-    /// True when the editor opens on the art director's review instead of the full hand editor.
-    var reviewMode: Bool = (UserDefaults.standard.object(forKey: "reviewMode") as? Bool) ?? true {
-        didSet { UserDefaults.standard.set(reviewMode, forKey: "reviewMode") }
-    }
+    /// How the cover being edited is shown.
+    var editorFace: EditorFace = .studio
     /// True while "Make it a 90" runs off the main thread.
     var isImproving = false
     /// The step just accepted and the best score so far, for the progress line.
@@ -141,13 +153,21 @@ final class EditorModel {
     var showShortcuts = false
     var compareRefs: [CompareRef] = []
     var recentFiles: [URL] = (UserDefaults.standard.stringArray(forKey: "recentFiles") ?? []).compactMap { URL(string: $0) }
-    var appearance: AppAppearance = AppAppearance(rawValue: UserDefaults.standard.string(forKey: "appearance") ?? "") ?? .system
+    var appearance: AppAppearance = AppAppearance(rawValue: UserDefaults.standard.string(forKey: "appearance") ?? "") ?? .dark
 
     func setAppearance(_ a: AppAppearance) {
         appearance = a
         UserDefaults.standard.set(a.rawValue, forKey: "appearance")
-        NSApp.appearance = a.nsAppearance
+        applyAppearance()
     }
+
+    /// The wall, the studio and the notes are always dark, so the cover is the brightest thing in the room.
+    /// The brief and the full editor follow the Appearance menu.
+    func applyAppearance() {
+        let darkRoom = screen == .variations || (screen == .editor && editorFace != .hand)
+        NSApp.appearance = darkRoom ? NSAppearance(named: .darkAqua) : appearance.nsAppearance
+    }
+
     /// A recovered cover from a session that ended without saving.
     var recoveryAvailable = FileManager.default.fileExists(atPath: EditorModel.recoveryURL.path)
     @ObservationIgnored private var autosaveTask: Task<Void, Never>?
@@ -494,66 +514,143 @@ final class EditorModel {
         revision += 1
     }
 
+    // MARK: The wall
+
+    var round: CoverRound? { rounds.indices.contains(roundIndex) ? rounds[roundIndex] : nil }
+    /// The covers in the round being looked at. `favorite` marks the ones to keep.
+    var variations: [Variation] { round?.covers ?? [] }
+    var isGenerating: Bool { rounds.contains(where: \.isFilling) }
+
+    /// Nine new ideas from the brief, as a new round. Earlier rounds stay on the rail.
     func generateVariations(only archetype: Archetype? = nil) {
-        isGenerating = true
-        isRemix = false
-        screen = .variations
-        variations = []
         var base = document
         base.layers = []
-        let count = archetype == nil ? variationCount : 8
         let seed = Int.random(in: 1...999_999)
-        Task.detached(priority: .userInitiated) { [weak self, base] in
-            let docs = CoverComposer.variations(base: base, count: count, seed: seed, only: archetype)
-            let items = docs.map { Variation(document: $0, thumbnail: nil) }
-            await self?.setVariations(items)
-            for item in items {
-                let doc = item.document
-                let img = CoverRenderer.shared.render(doc, size: CGSize(width: 360, height: (360 * doc.canvas.aspect).rounded()), quality: .preview)
-                await self?.setThumbnail(item.id, img)
-            }
-            await self?.finishGenerating()
-        }
+        wallLocks = []
+        addRound(carrying: nil) { CoverRounds.first(base: base, only: archetype, seed: seed) }
     }
 
-    private func setVariations(_ v: [Variation]) { variations = v }
-    private func finishGenerating() { isGenerating = false }
-    private func setThumbnail(_ id: UUID, _ img: CGImage?) {
-        if let i = variations.firstIndex(where: { $0.id == id }) { variations[i].thumbnail = img }
-    }
-
-    /// Variations of the cover being edited: same layout and edits, new decisions.
+    /// A round around the cover being edited: same layout and edits, new decisions.
     func remixCurrent() {
         guard !document.layers.isEmpty else { return }
-        isGenerating = true
-        isRemix = true
-        screen = .variations
+        syncRefinedCover()
         let base = document
         let seed = Int.random(in: 1...999_999)
-        variations = [Variation(document: { var d = base; d.archetypeName = "Your current cover"; return d }(), thumbnail: preview)]
+        wallLocks = [.layout]
+        let mine = Variation(document: base, thumbnail: preview, label: "Your current cover")
+        refiningID = mine.id
+        addRound(carrying: mine) { CoverRounds.next(favorite: base, kept: [], locks: [.layout], seed: seed) }
+    }
+
+    /// The next round, drawn from the favorite and the kept covers.
+    func makeNextRound() {
+        guard !isGenerating, let r = round, let fav = r.favorite else { return }
+        let kept = r.kept.map(\.document)
+        let locks = wallLocks
+        let seed = Int.random(in: 1...999_999)
+        let carried = Variation(document: fav.document, thumbnail: fav.thumbnail, label: fav.label)
+        addRound(carrying: carried) { CoverRounds.next(favorite: carried.document, kept: kept, locks: locks, seed: seed) }
+    }
+
+    func showRound(_ index: Int) {
+        guard rounds.indices.contains(index), index != roundIndex else { return }
+        roundIndex = index
+        wallLocks = []
+    }
+
+    /// Puts a cover in the large spot. The locks were about the old favorite, so they come off.
+    func setFavorite(_ id: UUID) {
+        guard rounds.indices.contains(roundIndex), rounds[roundIndex].favorite?.id != id else { return }
+        rounds[roundIndex].favoriteID = id
+        wallLocks = []
+    }
+
+    private func addRound(carrying: Variation?, _ make: @escaping @Sendable () -> [CoverRounds.Cover]) {
+        // A round still being designed is replaced, not left half empty.
+        rounds.removeAll(where: \.isFilling)
+        let new = CoverRound(covers: carrying.map { [$0] } ?? [], favoriteID: carrying?.id, isFilling: true)
+        rounds.append(new)
+        roundIndex = rounds.count - 1
+        screen = .variations
+        let id = new.id
         Task.detached(priority: .userInitiated) { [weak self] in
-            let docs = Remixer.remix(base, count: 11, seed: seed)
-            let items = docs.map { Variation(document: $0, thumbnail: nil) }
-            await self?.appendVariations(items)
+            let items = make().map { Variation(document: $0.document, thumbnail: nil, label: $0.label) }
+            await self?.fillRound(id, with: items)
             for item in items {
                 let doc = item.document
                 let img = CoverRenderer.shared.render(doc, size: CGSize(width: 360, height: (360 * doc.canvas.aspect).rounded()), quality: .preview)
                 await self?.setThumbnail(item.id, img)
             }
-            await self?.finishGenerating()
         }
     }
 
-    private func appendVariations(_ v: [Variation]) { variations.append(contentsOf: v) }
+    private func fillRound(_ id: UUID, with items: [Variation]) {
+        guard let i = rounds.firstIndex(where: { $0.id == id }) else { return }
+        guard !items.isEmpty else {
+            rounds.remove(at: i)
+            roundIndex = max(0, rounds.count - 1)
+            toast = "No new covers came out of that. Unlock something and try again."
+            return
+        }
+        rounds[i].covers += items
+        rounds[i].isFilling = false
+        if rounds[i].favoriteID == nil { rounds[i].favoriteID = items.first?.id }
+    }
 
-    func adopt(_ v: Variation) {
+    private func updateVariation(_ id: UUID, _ change: (inout Variation) -> Void) {
+        for r in rounds.indices {
+            if let i = rounds[r].covers.firstIndex(where: { $0.id == id }) { change(&rounds[r].covers[i]) }
+        }
+    }
+
+    private func setThumbnail(_ id: UUID, _ img: CGImage?) { updateVariation(id) { $0.thumbnail = img } }
+
+    /// Work done in the studio shows on the wall, on the cover it started from.
+    private func syncRefinedCover() {
+        guard let id = refiningID, let v = rounds.flatMap(\.covers).first(where: { $0.id == id }),
+              !VersionHistory.sameDesign(v.document, document) else { return }
+        let doc = document
+        updateVariation(id) { $0.document = doc }
+        Task.detached(priority: .userInitiated) { [weak self] in
+            let img = CoverRenderer.shared.render(doc, size: CGSize(width: 360, height: (360 * doc.canvas.aspect).rounded()), quality: .preview)
+            await self?.setThumbnail(id, img)
+        }
+    }
+
+    /// From the studio back to the wall. A cover that never came from the wall gets a round of its own.
+    func backToWall() {
+        guard let id = refiningID, let i = rounds.firstIndex(where: { $0.covers.contains { $0.id == id } }) else {
+            remixCurrent()
+            return
+        }
+        syncRefinedCover()
+        roundIndex = i
+        rounds[i].favoriteID = id
+        screen = .variations
+    }
+
+    /// Makes a cover from the wall the one being refined.
+    func adopt(_ v: Variation, face: EditorFace = .studio) {
         if screen == .editor || !document.layers.isEmpty { undoStack.append(document) }
-        document = v.document
+        var doc = v.document
+        // The brief may have changed since this round was made; the cover follows it.
+        if doc.book != document.book { BookSync.apply(document.book, old: doc.book, to: &doc) }
+        document = doc
+        refiningID = v.id
         selection = document.textLayer(role: .title)?.id
+        editorFace = face
         screen = .editor
+        critique = nil
         documentChanged()
         refreshEffectBase()
         snapshot(reason: "Started")
+    }
+
+    private func clearWall() {
+        rounds = []
+        roundIndex = 0
+        wallLocks = []
+        refiningID = nil
     }
 
     func startBlank() {
@@ -577,6 +674,8 @@ final class EditorModel {
             d.layers.append(author)
             d.background = p.dark
         }
+        refiningID = nil
+        editorFace = .studio
         screen = .editor
         selection = document.textLayer(role: .title)?.id
         snapshot(reason: "Started")
@@ -587,7 +686,7 @@ final class EditorModel {
         document = CoverDocument()
         fileURL = nil
         selection = nil
-        variations = []
+        clearWall()
         undoStack = []
         redoStack = []
         isDirty = false
@@ -1204,7 +1303,7 @@ final class EditorModel {
     // MARK: Workflow tools
 
     func toggleFavorite(_ id: UUID) {
-        if let i = variations.firstIndex(where: { $0.id == id }) { variations[i].favorite.toggle() }
+        updateVariation(id) { $0.favorite.toggle() }
     }
 
     func copyTextStyle() {
@@ -1348,7 +1447,7 @@ final class EditorModel {
     /// otherwise to a recovery file offered on the next launch.
     func startAutosave() {
         autosaveTask?.cancel()
-        NSApp.appearance = appearance.nsAppearance
+        applyAppearance()
         autosaveTask = Task { [weak self] in
             while !Task.isCancelled {
                 try? await Task.sleep(nanoseconds: 45_000_000_000)
@@ -1377,6 +1476,8 @@ final class EditorModel {
             return
         }
         document = doc
+        clearWall()
+        editorFace = .studio
         fileURL = nil
         for f in doc.fonts.values { FontCatalog.register(f) }
         screen = doc.layers.isEmpty ? .start : .editor
@@ -1419,6 +1520,8 @@ final class EditorModel {
             let data = try Data(contentsOf: url)
             let doc = try JSONDecoder().decode(CoverDocument.self, from: data)
             document = doc
+            clearWall()
+            editorFace = .studio
             fileURL = url
             noteRecent(url)
             undoStack = []

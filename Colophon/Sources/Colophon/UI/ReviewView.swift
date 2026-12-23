@@ -51,13 +51,13 @@ struct ReviewView: View {
         }
         .toolbar {
             ToolbarItem(placement: .navigation) {
-                Button { model.screen = model.variations.isEmpty ? .start : .variations } label: {
-                    Label("Ideas", systemImage: "square.grid.2x2")
+                Button { model.editorFace = .studio } label: {
+                    Label("Back to the Cover", systemImage: "chevron.left")
                 }
-                .help(model.variations.isEmpty ? "Back to the brief" : "Back to the cover ideas")
+                .help("Back to the studio")
             }
             ToolbarItemGroup(placement: .primaryAction) {
-                Button { model.reviewMode = false } label: { Label("Edit by Hand", systemImage: "pencil") }
+                Button { model.editorFace = .hand } label: { Label("Edit by Hand", systemImage: "pencil") }
                     .help("Open the full editor: layers, type, color and every tool")
                 Button { model.showExport = true } label: { Label("Export", systemImage: "square.and.arrow.up") }
                     .help("Export store-ready files for Kindle, Google Play, Apple Books and more")
@@ -391,7 +391,7 @@ struct ReviewView: View {
             if let id = issue.layerID {
                 Button("Fix by Hand") {
                     model.selection = id
-                    model.reviewMode = false
+                    model.editorFace = .hand
                 }
                 .controlSize(.small)
                 .help("Open the editor with this line selected")

@@ -43,14 +43,12 @@ struct EditorView: View {
     @ToolbarContentBuilder
     private var toolbar: some ToolbarContent {
         ToolbarItem(placement: .navigation) {
-            Button { model.screen = model.variations.isEmpty ? .start : .variations } label: {
-                Label("Ideas", systemImage: "square.grid.2x2")
-            }
-            .help(model.variations.isEmpty ? "Back to the brief" : "Back to the cover ideas")
+            Button { model.editorFace = .studio } label: { Label("Studio", systemImage: "chevron.left") }
+                .help("Back to the studio")
         }
         ToolbarItem(placement: .navigation) {
-            Button { model.reviewMode = true } label: { Label("Review", systemImage: "text.bubble") }
-                .help("Back to the art director's review: score, notes and one-press fixes")
+            Button { model.backToWall() } label: { Label("The Wall", systemImage: "square.grid.2x2") }
+                .help("Back to the wall of covers")
         }
         ToolbarItemGroup(placement: .principal) {
             Menu {

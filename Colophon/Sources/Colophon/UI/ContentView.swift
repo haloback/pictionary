@@ -8,9 +8,13 @@ struct ContentView: View {
         ZStack(alignment: .bottom) {
             switch model.screen {
             case .start: StartView()
-            case .variations: VariationsView()
+            case .variations: WallView()
             case .editor:
-                if model.reviewMode { ReviewView() } else { EditorView() }
+                switch model.editorFace {
+                case .studio: StudioView()
+                case .notes: ReviewView()
+                case .hand: EditorView()
+                }
             }
             if let t = model.toast {
                 Toast(text: t)
@@ -24,6 +28,9 @@ struct ContentView: View {
         }
         .animation(.spring(response: 0.35, dampingFraction: 0.85), value: model.toast)
         .tint(Theme.accent)
+        .onAppear { model.applyAppearance() }
+        .onChange(of: model.screen) { _, _ in self.model.applyAppearance() }
+        .onChange(of: model.editorFace) { _, _ in self.model.applyAppearance() }
         .sheet(isPresented: $model.showExport) { ExportSheet().environment(model) }
         .sheet(isPresented: $model.showSeries) { SeriesSheet().environment(model) }
         .sheet(isPresented: $model.showPaperback) { PaperbackSheet().environment(model) }

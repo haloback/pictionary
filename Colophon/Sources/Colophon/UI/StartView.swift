@@ -117,9 +117,6 @@ struct StartView: View {
                 Button("Start Blank") { model.startBlank() }
                     .help("Open the editor with a simple starting layout")
                 Spacer()
-                Stepper("\(model.variationCount) ideas", value: Binding(get: { model.variationCount }, set: { model.variationCount = $0 }), in: 8...48, step: 8)
-                    .font(.system(size: 12))
-                    .fixedSize()
                 Button { model.generateVariations() } label: {
                     Label("Design Covers", systemImage: "sparkles").padding(.horizontal, 4)
                 }

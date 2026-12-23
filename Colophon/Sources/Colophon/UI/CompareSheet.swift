@@ -20,8 +20,8 @@ struct CompareSheet: View {
     private var items: [Item] {
         var out: [Item] = []
         if let p = model.preview { out.append(Item(id: "yours", name: "Your cover", image: p, isYours: true)) }
-        for v in model.variations where v.favorite {
-            if let t = v.thumbnail { out.append(Item(id: v.id.uuidString, name: v.document.archetypeName, image: t, isYours: false)) }
+        for v in model.variations where v.favorite || v.id == model.round?.favorite?.id {
+            if let t = v.thumbnail { out.append(Item(id: v.id.uuidString, name: v.label, image: t, isYours: false)) }
         }
         for r in model.compareRefs {
             out.append(Item(id: r.id.uuidString, name: r.name, image: r.image, isYours: false, refID: r.id))
