@@ -376,7 +376,6 @@ enum Critic {
         let p = palette ?? PaletteRoles(doc.palette)
         if geometry {
             fixGeometry(&doc, faces: faceRects(doc) + photoTextRects(doc))
-            airOut(&doc)
         }
         Polisher.polish(&doc, palette: p, background: bg)
         // A second look: anything still failing gets a soft backing behind the words.
@@ -426,6 +425,7 @@ enum Critic {
             return ra < rb
         }
         var placed: [NRect] = []
+        var titleFrame: NRect?
         for id in ordered {
             guard let i = doc.index(of: id) else { continue }
             let role = doc.layers[i].textContent?.role ?? .custom
@@ -433,6 +433,7 @@ enum Critic {
             let behind = doc.layers[i].textContent?.behindSubject ?? false
             func clear(_ r: NRect) -> Bool {
                 for o in placed where o.intersectionArea(r) / max(1e-6, min(o.w * o.h, r.w * r.h)) > 0.06 { return false }
+                if role != .title, let t = titleFrame, isTight(t, r) { return false }
                 if !behind { for face in faces where r.intersectionArea(face) / max(1e-6, face.w * face.h) > 0.3 { return false } }
                 return true
             }
@@ -453,6 +454,7 @@ enum Critic {
                 }
                 doc.layers[i].frame = f
             }
+            if role == .title { titleFrame = f }
             placed.append(f)
         }
     }
