@@ -363,8 +363,11 @@ private struct StudioBar: View {
             }
             .buttonStyle(StudioTextButton())
             .help(showVersions ? "Hide the versions" : "Everything you've tried on this cover")
+            Button { model.showColors.toggle() } label: { Label("Colors", systemImage: "paintpalette") }
+                .buttonStyle(StudioTextButton())
+                .help("Change the mood of the whole cover with one color")
             Spacer(minLength: 0)
-            if model.selection == nil {
+            if model.selection == nil && !model.showColors {
                 Text("Click any part of the cover to change it").font(.system(size: 12)).foregroundStyle(StudioTheme.ink2).lineLimit(1)
             }
             Spacer(minLength: 0)

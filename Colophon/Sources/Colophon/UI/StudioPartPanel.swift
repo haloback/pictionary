@@ -17,6 +17,8 @@ struct PartPanel: View {
         VStack(alignment: .leading, spacing: 18) {
             if let l = model.selectedLayer {
                 LayerControls(layer: model.layerBinding(l.id)).id(l.id)
+            } else if model.showColors {
+                ColorMoodPanel()
             } else {
                 PartsList()
             }
@@ -49,6 +51,77 @@ private struct PartsList: View {
                 .buttonStyle(.plain)
             }
         }
+    }
+}
+
+/// Pick one color and the whole cover follows; then choose how strongly.
+private struct ColorMoodPanel: View {
+    @Environment(EditorModel.self) private var model
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text("Colors").font(.system(size: 20))
+            Spacer()
+            Button { model.showColors = false } label: { Image(systemName: "xmark").font(.system(size: 11, weight: .semibold)).frame(width: 24, height: 24) }
+                .buttonStyle(StudioTextButton())
+                .help("Show every part of the cover")
+                .accessibilityLabel("Close")
+        }
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Pick one color. The whole cover follows.").font(.system(size: 13)).foregroundStyle(StudioTheme.ink2)
+            HStack(spacing: 8) {
+                ForEach(starters, id: \.self) { swatch($0) }
+                ColorPicker("Any color", selection: Binding(get: { (model.vibeColor ?? starters.first ?? .ink).color },
+                                                            set: { model.matchCover(to: RGBA(color: $0)) }), supportsOpacity: false)
+                    .labelsHidden()
+                    .help("Pick any color")
+            }
+        }
+        if model.vibeColor != nil, model.vibesFit {
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
+                if model.vibeLooks.isEmpty {
+                    ForEach(ColorVibe.allCases) { v in tile(v.rawValue, nil, on: false) }
+                } else {
+                    ForEach(model.vibeLooks) { look in
+                        let on = model.currentVibe == look.vibe
+                        Button { model.chooseVibe(look) } label: { tile(look.vibe.rawValue, look.image, on: on) }
+                            .buttonStyle(.plain)
+                            .accessibilityAddTraits(on ? .isSelected : [])
+                    }
+                }
+            }
+            .opacity(model.isFindingVibes && !model.vibeLooks.isEmpty ? 0.5 : 1)
+            if model.currentVibe != nil {
+                Button("Go back to the first colors") { model.dropVibe() }.buttonStyle(StudioTextButton())
+            }
+        }
+    }
+
+    /// The choices stay put while a mood is on, instead of following the new colors around.
+    private var starters: [RGBA] { model.vibeStarters }
+
+    private func swatch(_ c: RGBA) -> some View {
+        let on = c == model.vibeColor && model.vibesFit
+        return Button { model.matchCover(to: c) } label: {
+            RoundedRectangle(cornerRadius: 4).fill(c.color)
+                .overlay(RoundedRectangle(cornerRadius: 4).strokeBorder(StudioTheme.rule2))
+                .frame(maxWidth: .infinity, minHeight: 30, maxHeight: 30)
+                .overlay { if on { RoundedRectangle(cornerRadius: 6).strokeBorder(StudioTheme.lime, lineWidth: 1.5).padding(-3) } }
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel("Color \(c.hex)")
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    private func tile(_ name: String, _ image: CGImage?, on: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            CoverImage(image: image, width: 112, aspect: CGFloat(model.document.canvas.aspect))
+                .overlay { if on { Rectangle().strokeBorder(StudioTheme.lime, lineWidth: 2).padding(-4) } }
+            Text(name).font(.system(size: 12, weight: on ? .semibold : .regular)).foregroundStyle(on ? StudioTheme.ink : StudioTheme.ink2)
+        }
+        .padding(4)
+        .contentShape(Rectangle())
     }
 }
 

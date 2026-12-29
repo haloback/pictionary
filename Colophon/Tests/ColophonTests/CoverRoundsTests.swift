@@ -249,6 +249,13 @@ final class ScreenSampleRenderTests: XCTestCase {
             model.mutate { $0.layers[i] = worn }
         }
         try shoot(StudioView().environment(model), size: CGSize(width: 1440, height: 850), settle: 16, to: out.appendingPathComponent("ui-studio-advice.png"))
+        model.undo()
+        model.showColors = true
+        model.matchCover(to: RGBA(hex: "1F6F8B"))
+        try shoot(StudioView().environment(model), size: CGSize(width: 1440, height: 850), settle: 16, to: out.appendingPathComponent("ui-studio-colors.png"))
+        try shoot(StudioView().environment(model), size: CGSize(width: 1120, height: 690), settle: 6, to: out.appendingPathComponent("ui-studio-colors-small.png"))
+        model.dropVibe()
+        model.showColors = false
         model.selection = nil
         try shoot(StudioView().environment(model), size: CGSize(width: 1440, height: 850), settle: 8, to: out.appendingPathComponent("ui-studio-parts.png"))
     }

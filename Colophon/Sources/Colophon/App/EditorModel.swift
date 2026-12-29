@@ -91,7 +91,9 @@ final class EditorModel {
 
     var screen: Screen = .start
     var document = CoverDocument()
-    var selection: UUID?
+    var selection: UUID? {
+        didSet { if selection != nil && showColors { showColors = false } }
+    }
     var fileURL: URL?
     var isDirty = false
 
@@ -224,6 +226,103 @@ final class EditorModel {
         change(&document)
         documentChanged()
         if now.timeIntervalSince(lastSnapshotTime) > EditorModel.editSnapshotInterval { snapshot(reason: "Edit") }
+    }
+
+    // MARK: One color, a whole mood
+
+    /// The Colors panel in the studio.
+    var showColors = false {
+        didSet { if showColors { selection = nil } }
+    }
+    /// The color the moods below were made from.
+    private(set) var vibeColor: RGBA?
+    private(set) var vibeLooks: [VibeLook] = []
+    private(set) var isFindingVibes = false
+    /// The cover before any mood, so trying ten colors never piles ten changes on top of each other.
+    private var vibeBase: CoverDocument?
+    /// The mood picked by hand; it stays when the color changes.
+    private var vibeChoice: ColorVibe?
+    @ObservationIgnored private var vibeTask: Task<Void, Never>?
+
+    private static func sameColors(_ a: CoverDocument, _ b: CoverDocument) -> Bool {
+        a.layers == b.layers && a.background == b.background && a.palette == b.palette
+    }
+
+    /// The mood the cover is wearing now, or nil once anything else about it changed.
+    var currentVibe: ColorVibe? { vibeLooks.first { EditorModel.sameColors($0.document, document) }?.vibe }
+
+    /// True while the moods shown still belong to this cover.
+    var vibesFit: Bool {
+        guard let b = vibeBase else { return false }
+        return EditorModel.sameColors(b, document) || currentVibe != nil
+    }
+
+    /// Re-colors the whole cover around one color, in the mood that suits the book.
+    func matchCover(to color: RGBA) {
+        vibeTask?.cancel()
+        let base: CoverDocument
+        if let b = vibeBase, vibesFit { base = b } else {
+            base = document
+            vibeLooks = []
+            vibeChoice = nil
+        }
+        vibeBase = base
+        vibeColor = color
+        isFindingVibes = true
+        vibeTask = Task { @MainActor [weak self] in
+            // The color picker sends a stream of colors while it is dragged.
+            try? await Task.sleep(nanoseconds: 180_000_000)
+            if Task.isCancelled { return }
+            let looks = await Heavy.run(.userInitiated, stoppable: { stop in VibeFinder.looks(color, for: base, stop: stop) })
+            guard let self, !Task.isCancelled else { return }
+            self.isFindingVibes = false
+            // The cover moved on while the moods were being made.
+            guard self.vibesFit else { return }
+            let pick = looks.first { $0.vibe == self.vibeChoice } ?? VibeFinder.best(looks, for: base.book)
+            self.vibeLooks = looks
+            if let pick { self.wear(pick) }
+        }
+    }
+
+    /// Colors to start from, taken from the cover as it was before any mood.
+    var vibeStarters: [RGBA] { VibeFinder.starters(for: vibesFit ? vibeBase ?? document : document) }
+
+    func chooseVibe(_ look: VibeLook) {
+        vibeChoice = look.vibe
+        wear(look)
+    }
+
+    private func wear(_ look: VibeLook) {
+        guard !EditorModel.sameColors(look.document, document) else { return }
+        // Only the colors come over: words and settings may have changed since.
+        mutate(undoKey: "vibe") { d in
+            d.layers = look.document.layers
+            d.background = look.document.background
+            d.palette = look.document.palette
+        }
+    }
+
+    /// Back to the colors from before the first mood.
+    func dropVibe() {
+        guard let b = vibeBase, currentVibe != nil else { return }
+        mutate { d in
+            d.layers = b.layers
+            d.background = b.background
+            d.palette = b.palette
+        }
+        vibeColor = nil
+        vibeLooks = []
+        vibeChoice = nil
+    }
+
+    private func clearVibes() {
+        vibeTask?.cancel()
+        isFindingVibes = false
+        vibeColor = nil
+        vibeLooks = []
+        vibeChoice = nil
+        vibeBase = nil
+        showColors = false
     }
 
     // MARK: Versions
@@ -657,6 +756,7 @@ final class EditorModel {
         var doc = v.document
         // The brief may have changed since this round was made; the cover follows it.
         if doc.book != document.book { BookSync.apply(document.book, old: doc.book, to: &doc) }
+        clearVibes()
         document = doc
         refiningID = v.id
         selection = document.textLayer(role: .title)?.id
