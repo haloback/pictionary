@@ -103,9 +103,10 @@ enum ColorVibe: String, CaseIterable, Identifiable {
             return Scheme(ground: OKLCH(0.19, min(s.c * 0.45, 0.05), deepHue), ink: pale,
                           accent: OKLCH(max(s.l, 0.64), s.c, s.h), second: OKLCH(0.4, s.c * 0.6, deepHue))
         case .bold:
-            let deep = OKLCH(0.17, min(s.c * 0.4, 0.04), deepHue)
-            let light = pale.rgba().contrast(with: color) >= deep.rgba().contrast(with: color)
-            return Scheme(ground: s, ink: light ? pale : deep,
+            // The chosen color stays exactly as picked, so on a mid-tone the type goes as far from it as it can.
+            let deep = OKLCH(0.12, min(s.c * 0.3, 0.02), deepHue), bright = OKLCH(0.99, gray ? 0 : 0.005, s.h)
+            let light = bright.rgba().contrast(with: color) >= deep.rgba().contrast(with: color)
+            return Scheme(ground: s, ink: light ? bright : deep,
                           accent: OKLCH(light ? 0.88 : 0.34, 0.075, opposite), second: OKLCH(s.l + (s.l > 0.55 ? -0.14 : 0.14), s.c, s.h))
         case .soft:
             return Scheme(ground: OKLCH(0.94, min(s.c * 0.25, 0.035), s.h), ink: OKLCH(0.27, min(s.c * 0.5, 0.07), deepHue),

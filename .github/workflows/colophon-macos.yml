@@ -34,6 +34,8 @@ jobs:
       - name: Test
         run: swift test
       - name: Fetch public-domain test photos
+        id: photos
+        if: ${{ !cancelled() }}
         continue-on-error: true
         run: |
           mkdir -p build/photos
@@ -46,6 +48,7 @@ jobs:
           curl -fsSL -A "$ua" -m 60 -o build/photos/sig/landscape.jpg "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=1000" || true
           ls -la build/photos build/photos/sig
       - name: Render style samples
+        if: ${{ !cancelled() && steps.photos.outcome != 'skipped' }}
         env:
           COLOPHON_SAMPLES: ${{ github.workspace }}/Colophon/build/samples
           COLOPHON_PHOTOS: ${{ github.workspace }}/Colophon/build/photos
