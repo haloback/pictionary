@@ -149,6 +149,17 @@ enum ColorVibe: String, CaseIterable, Identifiable {
         var report = Critic.repair(&d, geometry: false, palette: PaletteRoles(s.palette))
         // Repair works on type; anything the author locked goes back exactly as it was.
         var restored = false
+        // A shadow helps type on a picture; on flat color it only looks cheap.
+        if let bg = Polisher.backgroundSample(d) {
+            for i in d.layers.indices {
+                guard let t = d.layers[i].textContent, d.layers[i].shadow != nil, let was = doc.layer(d.layers[i].id), was.shadow == nil else { continue }
+                let stats = PixelSampler.stats(bg, region: d.layers[i].frame)
+                if stats.busyness < 0.06 && t.color.contrast(with: stats.mean) >= t.role.minimumContrast {
+                    d.layers[i].shadow = nil
+                    restored = true
+                }
+            }
+        }
         for l in doc.layers where l.isLocked {
             if let i = d.index(of: l.id), d.layers[i] != l {
                 d.layers[i] = l
@@ -247,8 +258,9 @@ struct ColorMap {
 
     private static func isAccent(_ c: OKLCH, _ g: OKLCH, _ k: OKLCH) -> Bool {
         guard c.c > 0.06 else { return false }
-        for end in [g, k] where end.c > 0.04 && abs(OKLCH.turn(end.h, c.h)) < 25 { return false }
-        return true
+        func sameHue(_ e: OKLCH) -> Bool { e.c > 0.04 && abs(OKLCH.turn(e.h, c.h)) < 25 }
+        // A shade of the ground is still ground; gold beside cream type is an accent all the same.
+        return !sameHue(g) && !(sameHue(k) && abs(k.l - c.l) < 0.1)
     }
 
     private static func colors(_ doc: CoverDocument) -> [RGBA] {
@@ -269,7 +281,7 @@ struct ColorMap {
     func scrim(_ color: RGBA) -> RGBA {
         let o = OKLCH(color)
         let follows = abs(o.l - ground.old.l) < 0.4
-        return OKLCH(follows ? ground.new.l : o.l, min(ground.new.c, 0.05), ground.new.h).rgba(color.a)
+        return OKLCH(follows ? ground.new.l : o.l, follows ? ground.new.c : min(ground.new.c, 0.05), ground.new.h).rgba(color.a)
     }
 
     func callAsFunction(_ color: RGBA) -> RGBA {

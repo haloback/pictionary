@@ -63,6 +63,23 @@ final class ColorVibeTests: XCTestCase {
         }
     }
 
+    /// Fades used to be nearly gray, which turned a red cover brown.
+    func testFadesCarryTheChosenColor() {
+        let red = RGBA(hex: "C8322B")
+        var d = cover(dark: true)
+        d.layers.insert(Layer.fill(.scrim, colors: [d.background], frame: NRect(0, 0, 1, 0.5)), at: 1)
+        let r = ColorVibe.bold.apply(red, to: d).document
+        XCTAssertLessThan(r.layers[1].fillContent!.colors[0].distance(to: red), 2)
+    }
+
+    func testGoldBesideCreamTypeTakesTheNewAccent() {
+        var d = cover(dark: true)
+        d.layers[2].textContent?.color = RGBA(hex: "F3E3B8")
+        d.layers[1].shapeContent?.fill = RGBA(hex: "C9A24A")
+        let r = ColorVibe.moody.apply(RGBA(hex: "E27396"), to: d).document
+        XCTAssertLessThan(r.layers[1].shapeContent!.fill!.distance(to: RGBA(hex: "E27396")), 12)
+    }
+
     func testOnlyColorsChangeAndLockedPartsKeepTheirs() {
         var d = cover(dark: true)
         d.layers[1].isLocked = true

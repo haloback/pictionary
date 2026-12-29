@@ -18,7 +18,7 @@ struct PartPanel: View {
             if let l = model.selectedLayer {
                 LayerControls(layer: model.layerBinding(l.id)).id(l.id)
             } else if model.showColors {
-                ColorMoodPanel()
+                ColorMoodPanel(tileWidth: maxHeight < 620 ? 84 : 112)
             } else {
                 PartsList()
             }
@@ -57,6 +57,7 @@ private struct PartsList: View {
 /// Pick one color and the whole cover follows; then choose how strongly.
 private struct ColorMoodPanel: View {
     @Environment(EditorModel.self) private var model
+    let tileWidth: CGFloat
 
     var body: some View {
         HStack(alignment: .firstTextBaseline) {
@@ -78,18 +79,11 @@ private struct ColorMoodPanel: View {
             }
         }
         if model.vibeColor != nil, model.vibesFit {
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
-                if model.vibeLooks.isEmpty {
-                    ForEach(ColorVibe.allCases) { v in tile(v.rawValue, nil, on: false) }
-                } else {
-                    ForEach(model.vibeLooks) { look in
-                        let on = model.currentVibe == look.vibe
-                        Button { model.chooseVibe(look) } label: { tile(look.vibe.rawValue, look.image, on: on) }
-                            .buttonStyle(.plain)
-                            .accessibilityAddTraits(on ? .isSelected : [])
-                    }
-                }
+            Grid(horizontalSpacing: 12, verticalSpacing: 14) {
+                GridRow { mood(.moody); mood(.bold) }
+                GridRow { mood(.soft); mood(.contrast) }
             }
+            .frame(maxWidth: .infinity)
             .opacity(model.isFindingVibes && !model.vibeLooks.isEmpty ? 0.5 : 1)
             if model.currentVibe != nil {
                 Button("Go back to the first colors") { model.dropVibe() }.buttonStyle(StudioTextButton())
@@ -114,9 +108,18 @@ private struct ColorMoodPanel: View {
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 
+    private func mood(_ v: ColorVibe) -> some View {
+        let look = model.vibeLooks.first { $0.vibe == v }
+        let on = look != nil && model.currentVibe == v
+        return Button { if let look { model.chooseVibe(look) } } label: { tile(v.rawValue, look?.image, on: on) }
+            .buttonStyle(.plain)
+            .disabled(look == nil)
+            .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
     private func tile(_ name: String, _ image: CGImage?, on: Bool) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            CoverImage(image: image, width: 112, aspect: CGFloat(model.document.canvas.aspect))
+            CoverImage(image: image, width: tileWidth, aspect: CGFloat(model.document.canvas.aspect))
                 .overlay { if on { Rectangle().strokeBorder(StudioTheme.lime, lineWidth: 2).padding(-4) } }
             Text(name).font(.system(size: 12, weight: on ? .semibold : .regular)).foregroundStyle(on ? StudioTheme.ink : StudioTheme.ink2)
         }
