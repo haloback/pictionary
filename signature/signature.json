@@ -1,0 +1,2450 @@
+[
+  {
+    "files" : [
+      "000-literary-the-grid.jpg",
+      "000-literary-the-grid-p1.jpg",
+      "000-literary-the-grid-p2.jpg"
+    ],
+    "tags" : [
+      "typographic",
+      "minimal",
+      "light",
+      "modern"
+    ],
+    "palettes" : [
+      "Paper & Vermilion",
+      "Night & Gold",
+      "Sage & Plum"
+    ],
+    "id" : "literary-the-grid",
+    "genre" : "Literary Fiction",
+    "name" : "The Grid",
+    "idea" : "A massive, tightly stacked serif carries the cover; one orange sun is the only image."
+  },
+  {
+    "idea" : "The author's name is the biggest thing on the cover, like an established bestseller; hard black-and-white photo.",
+    "genre" : "Thriller",
+    "palettes" : [
+      "Black & Signal Red",
+      "Black & Acid"
+    ],
+    "name" : "Brand Name",
+    "tags" : [
+      "photo",
+      "dark",
+      "condensed",
+      "bold type"
+    ],
+    "id" : "thriller-brand-name",
+    "files" : [
+      "001-thriller-brand-name.jpg",
+      "001-thriller-brand-name-p1.jpg",
+      "001-thriller-brand-name-nophoto.jpg"
+    ]
+  },
+  {
+    "tags" : [
+      "photo",
+      "light",
+      "minimal",
+      "elegant",
+      "atmospheric"
+    ],
+    "palettes" : [
+      "Fog & Slate",
+      "Dusk",
+      "Sea Glass"
+    ],
+    "id" : "literary-horizon-band",
+    "name" : "Horizon Band",
+    "genre" : "Literary Fiction",
+    "idea" : "The photo is cropped to a thin horizon strip across the middle; the rest is quiet paper and a calm serif.",
+    "files" : [
+      "002-literary-horizon-band.jpg",
+      "002-literary-horizon-band-p1.jpg",
+      "002-literary-horizon-band-p2.jpg",
+      "002-literary-horizon-band-nophoto.jpg"
+    ]
+  },
+  {
+    "id" : "literary-up-the-spine",
+    "idea" : "The title runs vertically up the left edge in towering condensed caps; a narrow right column holds a red square and the author.",
+    "palettes" : [
+      "Ink & Ember",
+      "Cobalt & Saffron",
+      "Bone & Black"
+    ],
+    "name" : "Up the Spine",
+    "tags" : [
+      "typographic",
+      "dark",
+      "bold type",
+      "modern",
+      "minimal"
+    ],
+    "files" : [
+      "003-literary-up-the-spine.jpg",
+      "003-literary-up-the-spine-p1.jpg",
+      "003-literary-up-the-spine-p2.jpg"
+    ],
+    "genre" : "Literary Fiction"
+  },
+  {
+    "genre" : "Literary Fiction",
+    "files" : [
+      "004-literary-arch-window.jpg",
+      "004-literary-arch-window-p1.jpg",
+      "004-literary-arch-window-p2.jpg",
+      "004-literary-arch-window-nophoto.jpg"
+    ],
+    "idea" : "A duotone portrait seen through a chapel-window arch with a hairline frame; an italic serif title sits below like a caption.",
+    "palettes" : [
+      "Plaster",
+      "Oxblood",
+      "Chapel Blue"
+    ],
+    "tags" : [
+      "photo",
+      "light",
+      "elegant",
+      "classic",
+      "romantic"
+    ],
+    "name" : "Arch Window",
+    "id" : "literary-arch-window"
+  },
+  {
+    "palettes" : [
+      "Rust & Plum",
+      "Ochre & Teal",
+      "Rose & Slate"
+    ],
+    "idea" : "Two soft-edged painted fields stack like an abstract canvas; the title is set small and wide on the bare margin below.",
+    "genre" : "Literary Fiction",
+    "name" : "Color Field",
+    "tags" : [
+      "painted",
+      "light",
+      "minimal",
+      "artful",
+      "modern"
+    ],
+    "id" : "literary-color-field",
+    "files" : [
+      "005-literary-color-field.jpg",
+      "005-literary-color-field-p1.jpg",
+      "005-literary-color-field-p2.jpg"
+    ]
+  },
+  {
+    "idea" : "A solid band of deep color slices across a toned landscape and carries the title in reversed Bodoni.",
+    "id" : "literary-the-band",
+    "name" : "The Band",
+    "palettes" : [
+      "Prussian",
+      "Oxide",
+      "Moss"
+    ],
+    "tags" : [
+      "photo",
+      "dark",
+      "bold type",
+      "modern",
+      "moody"
+    ],
+    "files" : [
+      "006-literary-the-band.jpg",
+      "006-literary-the-band-p1.jpg",
+      "006-literary-the-band-p2.jpg",
+      "006-literary-the-band-nophoto.jpg"
+    ],
+    "genre" : "Literary Fiction"
+  },
+  {
+    "files" : [
+      "007-literary-the-thread.jpg",
+      "007-literary-the-thread-p1.jpg",
+      "007-literary-the-thread-p2.jpg"
+    ],
+    "tags" : [
+      "graphic",
+      "light",
+      "minimal",
+      "elegant",
+      "quiet"
+    ],
+    "id" : "literary-the-thread",
+    "genre" : "Literary Fiction",
+    "name" : "The Thread",
+    "palettes" : [
+      "Linen & Red Thread",
+      "Midnight & Gold",
+      "Celadon"
+    ],
+    "idea" : "A single red thread drops from the top edge to a tiny knot, and the title hangs from it in open space."
+  },
+  {
+    "name" : "Echo",
+    "idea" : "The title is struck once in full ink, then repeats down the cover in ever fainter impressions, like a sound dying away.",
+    "tags" : [
+      "typographic",
+      "light",
+      "modern",
+      "bold type",
+      "pattern"
+    ],
+    "genre" : "Literary Fiction",
+    "palettes" : [
+      "Chalk & Blue",
+      "Deep Water",
+      "Blush & Wine"
+    ],
+    "files" : [
+      "008-literary-echo.jpg",
+      "008-literary-echo-p1.jpg",
+      "008-literary-echo-p2.jpg"
+    ],
+    "id" : "literary-echo"
+  },
+  {
+    "name" : "Sliver",
+    "palettes" : [
+      "Gallery White",
+      "Graphite",
+      "Pale Ochre"
+    ],
+    "idea" : "The portrait survives only as a narrow vertical slice; a tall stacked Caslon title holds the open left side.",
+    "id" : "literary-sliver",
+    "tags" : [
+      "photo",
+      "light",
+      "minimal",
+      "elegant",
+      "modern"
+    ],
+    "files" : [
+      "009-literary-sliver.jpg",
+      "009-literary-sliver-p1.jpg",
+      "009-literary-sliver-p2.jpg",
+      "009-literary-sliver-nophoto.jpg"
+    ],
+    "genre" : "Literary Fiction"
+  },
+  {
+    "genre" : "Memoir",
+    "id" : "memoir-snapshot",
+    "palettes" : [
+      "Kitchen Table",
+      "Blue Hour",
+      "Mint Linen"
+    ],
+    "name" : "Snapshot",
+    "files" : [
+      "010-memoir-snapshot.jpg",
+      "010-memoir-snapshot-p1.jpg",
+      "010-memoir-snapshot-p2.jpg",
+      "010-memoir-snapshot-nophoto.jpg"
+    ],
+    "tags" : [
+      "photo",
+      "light",
+      "intimate",
+      "nostalgic",
+      "elegant"
+    ],
+    "idea" : "A small bordered family print lies on linen like a photo found in a drawer; a long italic title reads as its caption."
+  },
+  {
+    "idea" : "A full-bleed black-and-white face fills the cover; the title is one quiet serif line at its foot, with a single spot of color above it.",
+    "genre" : "Memoir",
+    "palettes" : [
+      "Silver Print",
+      "Rose Print",
+      "Cold Blue"
+    ],
+    "name" : "Close",
+    "id" : "memoir-close",
+    "files" : [
+      "011-memoir-close.jpg",
+      "011-memoir-close-p1.jpg",
+      "011-memoir-close-p2.jpg",
+      "011-memoir-close-nophoto.jpg"
+    ],
+    "tags" : [
+      "photo",
+      "dark",
+      "intimate",
+      "elegant",
+      "moody"
+    ]
+  },
+  {
+    "genre" : "Memoir",
+    "tags" : [
+      "photo",
+      "light",
+      "nostalgic",
+      "classic",
+      "warm"
+    ],
+    "palettes" : [
+      "Cream & Rust",
+      "Graphite",
+      "Seafoam"
+    ],
+    "id" : "memoir-top-half",
+    "name" : "Top Half",
+    "files" : [
+      "012-memoir-top-half.jpg",
+      "012-memoir-top-half-p1.jpg",
+      "012-memoir-top-half-p2.jpg",
+      "012-memoir-top-half-nophoto.jpg"
+    ],
+    "idea" : "A sepia photograph fills the top half and a clean page the bottom, split by a single line of color, like an album leaf."
+  },
+  {
+    "id" : "memoir-eyes",
+    "tags" : [
+      "photo",
+      "light",
+      "intimate",
+      "modern",
+      "striking"
+    ],
+    "palettes" : [
+      "Cream & Black",
+      "Indigo",
+      "Blush"
+    ],
+    "files" : [
+      "013-memoir-eyes.jpg",
+      "013-memoir-eyes-p1.jpg",
+      "013-memoir-eyes-p2.jpg",
+      "013-memoir-eyes-nophoto.jpg"
+    ],
+    "genre" : "Memoir",
+    "name" : "Eyes",
+    "idea" : "The portrait is cropped to a letterbox of the eyes alone, a gaze held between title and author."
+  },
+  {
+    "name" : "Quiet",
+    "palettes" : [
+      "Warm Paper",
+      "Night Garden",
+      "Dove"
+    ],
+    "genre" : "Memoir",
+    "tags" : [
+      "typographic",
+      "light",
+      "minimal",
+      "quiet",
+      "elegant"
+    ],
+    "id" : "memoir-quiet",
+    "files" : [
+      "014-memoir-quiet.jpg",
+      "014-memoir-quiet-p1.jpg",
+      "014-memoir-quiet-p2.jpg"
+    ],
+    "idea" : "A lowercase italic title rests at the optical center of warm paper, with one short hairline and nothing else: a whisper of a cover."
+  },
+  {
+    "tags" : [
+      "typographic",
+      "light",
+      "quiet",
+      "vintage",
+      "intimate"
+    ],
+    "id" : "memoir-typewritten",
+    "idea" : "The cover is a typed manuscript page with a red margin line; the title sits where the first lines would be.",
+    "name" : "Typewritten",
+    "palettes" : [
+      "Legal Pad",
+      "Carbon Copy",
+      "Night Shift"
+    ],
+    "files" : [
+      "015-memoir-typewritten.jpg",
+      "015-memoir-typewritten-p1.jpg",
+      "015-memoir-typewritten-p2.jpg"
+    ],
+    "genre" : "Memoir"
+  },
+  {
+    "tags" : [
+      "photo",
+      "dark",
+      "elegant",
+      "intimate",
+      "vintage"
+    ],
+    "idea" : "A small oval portrait ringed in a gold hairline sits high on a deep ground, kept like a locket; classical capitals below.",
+    "palettes" : [
+      "Velvet Green",
+      "Mourning Black",
+      "Oxblood"
+    ],
+    "files" : [
+      "016-memoir-locket.jpg",
+      "016-memoir-locket-p1.jpg",
+      "016-memoir-locket-p2.jpg",
+      "016-memoir-locket-nophoto.jpg"
+    ],
+    "id" : "memoir-locket",
+    "name" : "Locket",
+    "genre" : "Memoir"
+  },
+  {
+    "id" : "memoir-say-it-loud",
+    "palettes" : [
+      "Marigold",
+      "Hot Pink",
+      "Cobalt"
+    ],
+    "tags" : [
+      "typographic",
+      "bold type",
+      "playful",
+      "modern",
+      "light"
+    ],
+    "name" : "Say It Loud",
+    "genre" : "Memoir",
+    "files" : [
+      "017-memoir-say-it-loud.jpg",
+      "017-memoir-say-it-loud-p1.jpg",
+      "017-memoir-say-it-loud-p2.jpg"
+    ],
+    "idea" : "A voice-driven memoir: the heavy serif title shouts across a saturated ground, and the author's name is stamped in a black band."
+  },
+  {
+    "idea" : "A big-idea book sold on one word: the title runs edge to edge in condensed black caps on a loud, flat ground.",
+    "tags" : [
+      "typographic",
+      "light",
+      "bold type",
+      "modern",
+      "business"
+    ],
+    "genre" : "Nonfiction",
+    "files" : [
+      "018-nonfiction-one-word.jpg",
+      "018-nonfiction-one-word-p1.jpg",
+      "018-nonfiction-one-word-p2.jpg"
+    ],
+    "id" : "nonfiction-one-word",
+    "name" : "One Word",
+    "palettes" : [
+      "Safety Yellow",
+      "Black & Signal",
+      "Ice & Blue"
+    ]
+  },
+  {
+    "palettes" : [
+      "White & Orange",
+      "Navy & Lime",
+      "Cream & Green"
+    ],
+    "idea" : "One bold band of color climbs across the cover like a growth chart; heavy sans title stacked hard to the top left.",
+    "name" : "Rising Line",
+    "tags" : [
+      "graphic",
+      "light",
+      "bold type",
+      "modern",
+      "business"
+    ],
+    "genre" : "Nonfiction",
+    "files" : [
+      "019-nonfiction-rising-line.jpg",
+      "019-nonfiction-rising-line-p1.jpg",
+      "019-nonfiction-rising-line-p2.jpg"
+    ],
+    "id" : "nonfiction-rising-line"
+  },
+  {
+    "genre" : "Nonfiction",
+    "files" : [
+      "020-nonfiction-divided-mind.jpg",
+      "020-nonfiction-divided-mind-p1.jpg",
+      "020-nonfiction-divided-mind-p2.jpg",
+      "020-nonfiction-divided-mind-nophoto.jpg"
+    ],
+    "id" : "nonfiction-divided-mind",
+    "name" : "Divided Mind",
+    "idea" : "A hard black-and-white face is split down the middle by a solid column of color that carries the title: two selves, one cover.",
+    "tags" : [
+      "photo",
+      "dark",
+      "bold type",
+      "modern",
+      "psychology"
+    ],
+    "palettes" : [
+      "Red Room",
+      "Black Lab",
+      "Cobalt"
+    ]
+  },
+  {
+    "name" : "Deep Field",
+    "genre" : "Nonfiction",
+    "files" : [
+      "021-nonfiction-deep-field.jpg",
+      "021-nonfiction-deep-field-p1.jpg",
+      "021-nonfiction-deep-field-p2.jpg",
+      "021-nonfiction-deep-field-nophoto.jpg"
+    ],
+    "tags" : [
+      "photo",
+      "dark",
+      "epic",
+      "modern",
+      "science"
+    ],
+    "idea" : "The universe runs full bleed and a wide display title floats in its darkest sky, like a narrative science bestseller.",
+    "palettes" : [
+      "Deep Field",
+      "Ice Blue",
+      "Signal Red"
+    ],
+    "id" : "nonfiction-deep-field"
+  },
+  {
+    "tags" : [
+      "photo",
+      "light",
+      "classic",
+      "vintage",
+      "history"
+    ],
+    "name" : "Museum Plate",
+    "genre" : "Nonfiction",
+    "palettes" : [
+      "Parchment",
+      "Archive Green",
+      "Admiralty"
+    ],
+    "idea" : "The image hangs in a hairline frame like an archive print, with engraved capitals above and an italic caption below.",
+    "files" : [
+      "022-nonfiction-museum-plate.jpg",
+      "022-nonfiction-museum-plate-p1.jpg",
+      "022-nonfiction-museum-plate-p2.jpg",
+      "022-nonfiction-museum-plate-nophoto.jpg"
+    ],
+    "id" : "nonfiction-museum-plate"
+  },
+  {
+    "idea" : "A field of survey contour lines with one small summit marker; the title is cut into a solid block like an expedition stamp.",
+    "tags" : [
+      "graphic",
+      "light",
+      "bold type",
+      "adventure",
+      "science"
+    ],
+    "genre" : "Nonfiction",
+    "id" : "nonfiction-contour",
+    "files" : [
+      "023-nonfiction-contour.jpg",
+      "023-nonfiction-contour-p1.jpg",
+      "023-nonfiction-contour-p2.jpg"
+    ],
+    "name" : "Contour",
+    "palettes" : [
+      "Glacier",
+      "Desert Survey",
+      "Moss"
+    ]
+  },
+  {
+    "id" : "nonfiction-the-card",
+    "name" : "The Card",
+    "genre" : "Nonfiction",
+    "idea" : "A self-help promise set huge and stacked on a white card, laid on a cheerful flat ground like a note to yourself.",
+    "files" : [
+      "024-nonfiction-the-card.jpg",
+      "024-nonfiction-the-card-p1.jpg",
+      "024-nonfiction-the-card-p2.jpg"
+    ],
+    "palettes" : [
+      "Coral",
+      "Sky",
+      "Lilac"
+    ],
+    "tags" : [
+      "typographic",
+      "light",
+      "bold type",
+      "playful",
+      "self-help"
+    ]
+  },
+  {
+    "idea" : "A half sun rises from the bottom edge into a soft morning gradient, beneath a calm lowercase serif title.",
+    "genre" : "Nonfiction",
+    "palettes" : [
+      "Peach Dawn",
+      "Sage Morning",
+      "Lavender Dusk"
+    ],
+    "tags" : [
+      "graphic",
+      "light",
+      "calm",
+      "minimal",
+      "self-help"
+    ],
+    "name" : "Dawn",
+    "files" : [
+      "025-nonfiction-dawn.jpg",
+      "025-nonfiction-dawn-p1.jpg",
+      "025-nonfiction-dawn-p2.jpg"
+    ],
+    "id" : "nonfiction-dawn"
+  },
+  {
+    "idea" : "A calm landscape runs full bleed and the title sits on a plain paper card pinned to its lower left, like a note left on the view.",
+    "tags" : [
+      "photo",
+      "light",
+      "calm",
+      "elegant",
+      "self-help"
+    ],
+    "files" : [
+      "026-nonfiction-field-note.jpg",
+      "026-nonfiction-field-note-p1.jpg",
+      "026-nonfiction-field-note-p2.jpg",
+      "026-nonfiction-field-note-nophoto.jpg"
+    ],
+    "genre" : "Nonfiction",
+    "palettes" : [
+      "Oat",
+      "Fog",
+      "Clay"
+    ],
+    "name" : "Field Note",
+    "id" : "nonfiction-field-note"
+  },
+  {
+    "idea" : "A classified page where every line is blacked out except the title, with a red stamp struck across the bars.",
+    "name" : "Redacted",
+    "id" : "thriller-redacted",
+    "genre" : "Thriller",
+    "files" : [
+      "027-thriller-redacted.jpg",
+      "027-thriller-redacted-p1.jpg",
+      "027-thriller-redacted-p2.jpg"
+    ],
+    "tags" : [
+      "typographic",
+      "light",
+      "minimal",
+      "modern",
+      "bold type",
+      "graphic"
+    ],
+    "palettes" : [
+      "Dossier & Stamp Red",
+      "Manila Folder",
+      "Carbon & White-Out"
+    ]
+  },
+  {
+    "idea" : "The city glows through the mullions of a high-rise window; the title sits on the dark sill beneath.",
+    "name" : "Window Grid",
+    "palettes" : [
+      "Amber City",
+      "Blue Hour",
+      "Daylight Cobalt"
+    ],
+    "genre" : "Thriller",
+    "id" : "thriller-window-grid",
+    "tags" : [
+      "photo",
+      "dark",
+      "modern",
+      "urban",
+      "bold type",
+      "atmospheric"
+    ],
+    "files" : [
+      "028-thriller-window-grid.jpg",
+      "028-thriller-window-grid-p1.jpg",
+      "028-thriller-window-grid-p2.jpg",
+      "028-thriller-window-grid-nophoto.jpg"
+    ]
+  },
+  {
+    "id" : "thriller-the-slit",
+    "genre" : "Thriller",
+    "idea" : "The photo is cut down to a single letterbox band across a dark field, like a view through a mail slot.",
+    "name" : "The Slit",
+    "files" : [
+      "029-thriller-the-slit.jpg",
+      "029-thriller-the-slit-p1.jpg",
+      "029-thriller-the-slit-p2.jpg",
+      "029-thriller-the-slit-nophoto.jpg"
+    ],
+    "tags" : [
+      "photo",
+      "dark",
+      "minimal",
+      "condensed",
+      "atmospheric",
+      "moody"
+    ],
+    "palettes" : [
+      "Ink & Cold Steel",
+      "Black & Sodium",
+      "Bone & Black"
+    ]
+  },
+  {
+    "id" : "thriller-spine-line",
+    "idea" : "The title is set vertically up the left edge like a spine; the photo fills the rest behind one hard accent cut.",
+    "genre" : "Thriller",
+    "name" : "Spine Line",
+    "palettes" : [
+      "Gunmetal & Blaze",
+      "Navy & Signal Yellow",
+      "Bone & Black"
+    ],
+    "tags" : [
+      "photo",
+      "dark",
+      "vertical",
+      "condensed",
+      "bold type",
+      "modern"
+    ],
+    "files" : [
+      "030-thriller-spine-line.jpg",
+      "030-thriller-spine-line-p1.jpg",
+      "030-thriller-spine-line-p2.jpg",
+      "030-thriller-spine-line-nophoto.jpg"
+    ]
+  },
+  {
+    "idea" : "The title repeats down the cover like an echo, fading in and out; only the middle line burns in full color.",
+    "name" : "Echo",
+    "palettes" : [
+      "Black & Alarm Red",
+      "Midnight & Cyan",
+      "Paper & Cobalt"
+    ],
+    "files" : [
+      "031-thriller-echo.jpg",
+      "031-thriller-echo-p1.jpg",
+      "031-thriller-echo-p2.jpg"
+    ],
+    "tags" : [
+      "typographic",
+      "dark",
+      "pattern",
+      "condensed",
+      "bold type",
+      "modern"
+    ],
+    "genre" : "Thriller",
+    "id" : "thriller-echo"
+  },
+  {
+    "genre" : "Thriller",
+    "tags" : [
+      "photo",
+      "dark",
+      "bold type",
+      "condensed",
+      "energetic",
+      "modern"
+    ],
+    "files" : [
+      "032-thriller-the-cut.jpg",
+      "032-thriller-the-cut-p1.jpg",
+      "032-thriller-the-cut-p2.jpg",
+      "032-thriller-the-cut-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Hazard Yellow",
+      "Signal Orange",
+      "Ice Blue"
+    ],
+    "idea" : "A slab of hazard color slices diagonally across a black-and-white photo; the title rides the cut.",
+    "id" : "thriller-the-cut",
+    "name" : "The Cut"
+  },
+  {
+    "id" : "thriller-hard-border",
+    "files" : [
+      "033-thriller-hard-border.jpg",
+      "033-thriller-hard-border-p1.jpg",
+      "033-thriller-hard-border-p2.jpg"
+    ],
+    "name" : "Hard Border",
+    "genre" : "Thriller",
+    "idea" : "The stacked title is set so big it bleeds off the right edge of the cover; one accent bar is the only other mark.",
+    "tags" : [
+      "typographic",
+      "light",
+      "bold type",
+      "condensed",
+      "minimal",
+      "modern"
+    ],
+    "palettes" : [
+      "Concrete & Red",
+      "Black & Bone",
+      "Olive Drab & Brass"
+    ]
+  },
+  {
+    "palettes" : [
+      "CCTV Red",
+      "Night Vision",
+      "Infrared Amber"
+    ],
+    "genre" : "Thriller",
+    "tags" : [
+      "photo",
+      "dark",
+      "modern",
+      "tech",
+      "bold type",
+      "moody"
+    ],
+    "files" : [
+      "034-thriller-surveillance.jpg",
+      "034-thriller-surveillance-p1.jpg",
+      "034-thriller-surveillance-p2.jpg",
+      "034-thriller-surveillance-nophoto.jpg"
+    ],
+    "id" : "thriller-surveillance",
+    "idea" : "The photo is framed as a CCTV feed: viewfinder brackets, a red recording dot, and the title as the evidence beneath.",
+    "name" : "Surveillance"
+  },
+  {
+    "name" : "Keyhole",
+    "genre" : "Mystery & Crime",
+    "tags" : [
+      "graphic",
+      "dark",
+      "classic",
+      "vintage",
+      "elegant",
+      "minimal"
+    ],
+    "files" : [
+      "035-mystery-keyhole.jpg",
+      "035-mystery-keyhole-p1.jpg",
+      "035-mystery-keyhole-p2.jpg"
+    ],
+    "idea" : "A golden-age detective cover: warm light pours through a single keyhole in a dark lacquered door.",
+    "palettes" : [
+      "Crime Club Green",
+      "Oxblood Lacquer",
+      "Midnight Study"
+    ],
+    "id" : "mystery-keyhole"
+  },
+  {
+    "name" : "Deco Arch",
+    "id" : "mystery-deco-arch",
+    "idea" : "A 1930s travel-poster arch frames a sepia photograph, as if the murder happened on holiday.",
+    "palettes" : [
+      "Riviera Cream",
+      "Seafoam & Rust",
+      "Deco Night"
+    ],
+    "files" : [
+      "036-mystery-deco-arch.jpg",
+      "036-mystery-deco-arch-p1.jpg",
+      "036-mystery-deco-arch-p2.jpg",
+      "036-mystery-deco-arch-nophoto.jpg"
+    ],
+    "genre" : "Mystery & Crime",
+    "tags" : [
+      "photo",
+      "light",
+      "vintage",
+      "art deco",
+      "elegant",
+      "classic"
+    ]
+  },
+  {
+    "genre" : "Mystery & Crime",
+    "idea" : "Domestic suspense: a black house against a dusk sky, and only one window is awake.",
+    "id" : "mystery-one-lit-window",
+    "palettes" : [
+      "Dusk",
+      "Ember Night",
+      "Winter Pine"
+    ],
+    "tags" : [
+      "graphic",
+      "dark",
+      "domestic",
+      "suspense",
+      "moody",
+      "atmospheric",
+      "minimal"
+    ],
+    "files" : [
+      "037-mystery-one-lit-window.jpg",
+      "037-mystery-one-lit-window-p1.jpg",
+      "037-mystery-one-lit-window-p2.jpg"
+    ],
+    "name" : "One Lit Window"
+  },
+  {
+    "genre" : "Mystery & Crime",
+    "tags" : [
+      "photo",
+      "light",
+      "domestic",
+      "suspense",
+      "elegant",
+      "modern"
+    ],
+    "id" : "mystery-pale-portrait",
+    "name" : "Pale Portrait",
+    "files" : [
+      "038-mystery-pale-portrait.jpg",
+      "038-mystery-pale-portrait-p1.jpg",
+      "038-mystery-pale-portrait-p2.jpg",
+      "038-mystery-pale-portrait-nophoto.jpg"
+    ],
+    "idea" : "Domestic suspense: a washed-out portrait and a calm serif title, with one red underline as the only wrong note.",
+    "palettes" : [
+      "Linen & Red",
+      "Sage & Garnet",
+      "Powder & Vermilion"
+    ]
+  },
+  {
+    "name" : "Venetian Blinds",
+    "files" : [
+      "039-mystery-venetian-blinds.jpg",
+      "039-mystery-venetian-blinds-p1.jpg",
+      "039-mystery-venetian-blinds-p2.jpg",
+      "039-mystery-venetian-blinds-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Black & Lipstick",
+      "Brass Bar",
+      "Absinthe"
+    ],
+    "idea" : "Noir: hard light falls through venetian blinds across a black-and-white photo; one lipstick-red name.",
+    "tags" : [
+      "photo",
+      "dark",
+      "noir",
+      "vintage",
+      "moody",
+      "atmospheric"
+    ],
+    "id" : "mystery-venetian-blinds",
+    "genre" : "Mystery & Crime"
+  },
+  {
+    "palettes" : [
+      "Sodium Night",
+      "Cold Moon",
+      "Neon Red"
+    ],
+    "files" : [
+      "040-mystery-under-the-lamp.jpg",
+      "040-mystery-under-the-lamp-p1.jpg",
+      "040-mystery-under-the-lamp-p2.jpg"
+    ],
+    "name" : "Under the Lamp",
+    "id" : "mystery-under-the-lamp",
+    "genre" : "Mystery & Crime",
+    "tags" : [
+      "graphic",
+      "dark",
+      "noir",
+      "minimal",
+      "moody",
+      "bold type"
+    ],
+    "idea" : "Noir: a single streetlamp throws a cone of light into the dark, and the title stands inside it."
+  },
+  {
+    "idea" : "A golden-age country-house mystery: a fine-line floor plan of the rooms, and a red X where the body lies.",
+    "genre" : "Mystery & Crime",
+    "name" : "Floor Plan",
+    "palettes" : [
+      "Foolscap",
+      "Blueprint",
+      "Racing Green"
+    ],
+    "files" : [
+      "041-mystery-floor-plan.jpg",
+      "041-mystery-floor-plan-p1.jpg",
+      "041-mystery-floor-plan-p2.jpg"
+    ],
+    "id" : "mystery-floor-plan",
+    "tags" : [
+      "graphic",
+      "light",
+      "classic",
+      "vintage",
+      "minimal",
+      "puzzle"
+    ]
+  },
+  {
+    "palettes" : [
+      "Snowfield",
+      "Peat & Moss",
+      "Ash & Cobalt"
+    ],
+    "name" : "White Horizon",
+    "files" : [
+      "042-mystery-white-horizon.jpg",
+      "042-mystery-white-horizon-p1.jpg",
+      "042-mystery-white-horizon-p2.jpg",
+      "042-mystery-white-horizon-nophoto.jpg"
+    ],
+    "genre" : "Mystery & Crime",
+    "id" : "mystery-white-horizon",
+    "tags" : [
+      "photo",
+      "light",
+      "nordic",
+      "minimal",
+      "modern",
+      "atmospheric"
+    ],
+    "idea" : "Nordic mystery: a cold photo whose highlights melt into a snow-white field, with one tiny red figure on the horizon."
+  },
+  {
+    "genre" : "Horror",
+    "name" : "Ajar",
+    "palettes" : [
+      "Lamp Black",
+      "Cold Hall",
+      "The Red Room"
+    ],
+    "idea" : "A door stands open a crack in total darkness; the photo shows only through that sliver of light.",
+    "id" : "horror-ajar",
+    "tags" : [
+      "photo",
+      "dark",
+      "literary",
+      "minimal",
+      "atmospheric",
+      "quiet"
+    ],
+    "files" : [
+      "043-horror-ajar.jpg",
+      "043-horror-ajar-p1.jpg",
+      "043-horror-ajar-p2.jpg",
+      "043-horror-ajar-nophoto.jpg"
+    ]
+  },
+  {
+    "genre" : "Horror",
+    "files" : [
+      "044-horror-unblinking.jpg",
+      "044-horror-unblinking-p1.jpg",
+      "044-horror-unblinking-p2.jpg"
+    ],
+    "palettes" : [
+      "Pitch & Sulphur",
+      "Wolf Light",
+      "Ember"
+    ],
+    "name" : "Unblinking",
+    "idea" : "Two small eyes open in a vast, empty black; the restraint is the scare.",
+    "id" : "horror-unblinking",
+    "tags" : [
+      "graphic",
+      "dark",
+      "minimal",
+      "literary",
+      "quiet",
+      "moody"
+    ]
+  },
+  {
+    "tags" : [
+      "graphic",
+      "light",
+      "folk",
+      "literary",
+      "minimal",
+      "elegant"
+    ],
+    "idea" : "Folk horror: a midsummer eclipse, one black disc ringed in red on a bone-pale ground.",
+    "name" : "Black Sun",
+    "genre" : "Horror",
+    "palettes" : [
+      "Bone & Black",
+      "Hayfield",
+      "Ash Rose"
+    ],
+    "files" : [
+      "045-horror-black-sun.jpg",
+      "045-horror-black-sun-p1.jpg",
+      "045-horror-black-sun-p2.jpg"
+    ],
+    "id" : "horror-black-sun"
+  },
+  {
+    "palettes" : [
+      "Oxblood",
+      "Bruise",
+      "Verdigris"
+    ],
+    "files" : [
+      "046-horror-her-likeness.jpg",
+      "046-horror-her-likeness-p1.jpg",
+      "046-horror-her-likeness-p2.jpg",
+      "046-horror-her-likeness-nophoto.jpg"
+    ],
+    "genre" : "Horror",
+    "name" : "Her Likeness",
+    "id" : "horror-her-likeness",
+    "tags" : [
+      "photo",
+      "dark",
+      "literary",
+      "gothic",
+      "elegant",
+      "moody"
+    ],
+    "idea" : "A haunted portrait drowned in a single color; the title is a small italic whisper beneath it."
+  },
+  {
+    "genre" : "Horror",
+    "name" : "The Drip",
+    "tags" : [
+      "typographic",
+      "light",
+      "minimal",
+      "visceral",
+      "bold type",
+      "modern"
+    ],
+    "idea" : "Visceral with restraint: one thin red drip runs from the black title down an otherwise clean white cover.",
+    "palettes" : [
+      "Clinic White",
+      "Black Gloss",
+      "Old Bone"
+    ],
+    "files" : [
+      "047-horror-the-drip.jpg",
+      "047-horror-the-drip-p1.jpg",
+      "047-horror-the-drip-p2.jpg"
+    ],
+    "id" : "horror-the-drip"
+  },
+  {
+    "id" : "horror-still-lake",
+    "genre" : "Horror",
+    "idea" : "The title sits on a black waterline, and its reflection hangs upside down beneath it, wrong in a way you notice slowly.",
+    "files" : [
+      "048-horror-still-lake.jpg",
+      "048-horror-still-lake-p1.jpg",
+      "048-horror-still-lake-p2.jpg",
+      "048-horror-still-lake-nophoto.jpg"
+    ],
+    "name" : "The Still Lake",
+    "palettes" : [
+      "Black Water",
+      "Peat Bog",
+      "Blood Moon"
+    ],
+    "tags" : [
+      "photo",
+      "dark",
+      "literary",
+      "atmospheric",
+      "minimal",
+      "quiet"
+    ]
+  },
+  {
+    "idea" : "Three clean cuts tear diagonally through a huge title like claw marks; violence implied, never shown.",
+    "palettes" : [
+      "Black & Bone",
+      "Night Forest",
+      "Bone Ground"
+    ],
+    "files" : [
+      "049-horror-claw-marks.jpg",
+      "049-horror-claw-marks-p1.jpg",
+      "049-horror-claw-marks-p2.jpg"
+    ],
+    "name" : "Claw Marks",
+    "genre" : "Horror",
+    "id" : "horror-claw-marks",
+    "tags" : [
+      "typographic",
+      "dark",
+      "visceral",
+      "bold type",
+      "condensed",
+      "minimal"
+    ]
+  },
+  {
+    "id" : "horror-found-photograph",
+    "tags" : [
+      "photo",
+      "dark",
+      "vintage",
+      "found",
+      "atmospheric",
+      "moody"
+    ],
+    "palettes" : [
+      "Basement",
+      "Darkroom",
+      "Mildew"
+    ],
+    "genre" : "Horror",
+    "idea" : "One old snapshot hangs alone on a stained wall, with a handwritten caption no one should have written.",
+    "files" : [
+      "050-horror-found-photograph.jpg",
+      "050-horror-found-photograph-p1.jpg",
+      "050-horror-found-photograph-p2.jpg",
+      "050-horror-found-photograph-nophoto.jpg"
+    ],
+    "name" : "Found Photograph"
+  },
+  {
+    "id" : "romance-blade-and-ring",
+    "idea" : "A slender blade pierces a thin gold ring: love and violence in one romantasy emblem, floating in smoke.",
+    "tags" : [
+      "graphic",
+      "dark",
+      "romantasy",
+      "elegant",
+      "epic",
+      "minimal"
+    ],
+    "palettes" : [
+      "Obsidian & Gilt",
+      "Wine & Brass",
+      "Midnight & Frost"
+    ],
+    "genre" : "Romance",
+    "name" : "Blade & Ring",
+    "files" : [
+      "051-romance-blade-and-ring.jpg",
+      "051-romance-blade-and-ring-p1.jpg",
+      "051-romance-blade-and-ring-p2.jpg"
+    ]
+  },
+  {
+    "tags" : [
+      "photo",
+      "dark",
+      "romantasy",
+      "elegant",
+      "atmospheric",
+      "romantic"
+    ],
+    "palettes" : [
+      "Ember & Ash",
+      "Fae Teal",
+      "Rose Night"
+    ],
+    "id" : "romance-ember-arch",
+    "idea" : "A duotone portrait glows through a tall arch window, its edge echoed by a hairline of gold, like a fae court's doorway.",
+    "genre" : "Romance",
+    "files" : [
+      "052-romance-ember-arch.jpg",
+      "052-romance-ember-arch-p1.jpg",
+      "052-romance-ember-arch-p2.jpg",
+      "052-romance-ember-arch-nophoto.jpg"
+    ],
+    "name" : "Ember Arch"
+  },
+  {
+    "palettes" : [
+      "Bubblegum & Tomato",
+      "Mint & Coral",
+      "Butter & Cobalt"
+    ],
+    "name" : "Venn",
+    "genre" : "Romance",
+    "id" : "romance-venn",
+    "idea" : "Two flat circles drift into each other; where they overlap a third color appears, which is the whole rom-com in one diagram.",
+    "tags" : [
+      "graphic",
+      "light",
+      "rom-com",
+      "playful",
+      "modern",
+      "romantic"
+    ],
+    "files" : [
+      "053-romance-venn.jpg",
+      "053-romance-venn-p1.jpg",
+      "053-romance-venn-p2.jpg"
+    ]
+  },
+  {
+    "name" : "Postcard",
+    "id" : "romance-postcard",
+    "idea" : "The photo is a holiday postcard with rounded corners and a stamped postmark ring; a chunky soft serif title sits above like handwriting on the back.",
+    "tags" : [
+      "photo",
+      "light",
+      "rom-com",
+      "summer",
+      "playful",
+      "bold type"
+    ],
+    "palettes" : [
+      "Riviera",
+      "Lemon Grove",
+      "Coral Night"
+    ],
+    "genre" : "Romance",
+    "files" : [
+      "054-romance-postcard.jpg",
+      "054-romance-postcard-p1.jpg",
+      "054-romance-postcard-p2.jpg",
+      "054-romance-postcard-nophoto.jpg"
+    ]
+  },
+  {
+    "name" : "Cameo",
+    "genre" : "Romance",
+    "tags" : [
+      "photo",
+      "light",
+      "regency",
+      "historical",
+      "elegant",
+      "vintage",
+      "romantic"
+    ],
+    "files" : [
+      "055-romance-cameo.jpg",
+      "055-romance-cameo-p1.jpg",
+      "055-romance-cameo-p2.jpg",
+      "055-romance-cameo-nophoto.jpg"
+    ],
+    "id" : "romance-cameo",
+    "idea" : "A portrait set like a Regency cameo: an oval crop in a hairline gold ring, with a swooning italic title beneath.",
+    "palettes" : [
+      "Duck Egg & Gilt",
+      "Blush & Claret",
+      "Ivory & Ink"
+    ]
+  },
+  {
+    "name" : "Silk Hem",
+    "genre" : "Romance",
+    "tags" : [
+      "photo",
+      "dark",
+      "historical",
+      "elegant",
+      "romantic",
+      "classic"
+    ],
+    "id" : "romance-silk-hem",
+    "idea" : "A painted portrait fills the top two-thirds; a solid band of jewel-toned silk, edged with a gold trim line, carries the type like a gown's hem.",
+    "palettes" : [
+      "Sapphire Silk",
+      "Emerald",
+      "Claret"
+    ],
+    "files" : [
+      "056-romance-silk-hem.jpg",
+      "056-romance-silk-hem-p1.jpg",
+      "056-romance-silk-hem-p2.jpg",
+      "056-romance-silk-hem-nophoto.jpg"
+    ]
+  },
+  {
+    "palettes" : [
+      "Black & Blood",
+      "Black & Absinthe",
+      "Bone & Black"
+    ],
+    "genre" : "Romance",
+    "name" : "Slash",
+    "idea" : "A single blood-red hairline slices diagonally across a stacked high-contrast serif title on near-black; nothing else.",
+    "tags" : [
+      "typographic",
+      "dark",
+      "dark romance",
+      "minimal",
+      "moody",
+      "bold type"
+    ],
+    "id" : "romance-slash",
+    "files" : [
+      "057-romance-slash.jpg",
+      "057-romance-slash-p1.jpg",
+      "057-romance-slash-p2.jpg"
+    ]
+  },
+  {
+    "idea" : "The photo is only glimpsed through a narrow vertical slit in black, like a door left ajar; the title is laid across it in white.",
+    "tags" : [
+      "photo",
+      "dark",
+      "dark romance",
+      "minimal",
+      "moody",
+      "cinematic"
+    ],
+    "genre" : "Romance",
+    "id" : "romance-slit",
+    "name" : "Slit",
+    "palettes" : [
+      "Noir & Crimson",
+      "Noir & Violet",
+      "Smoke & Gold"
+    ],
+    "files" : [
+      "058-romance-slit.jpg",
+      "058-romance-slit-p1.jpg",
+      "058-romance-slit-p2.jpg",
+      "058-romance-slit-nophoto.jpg"
+    ]
+  },
+  {
+    "name" : "Wildflower Wash",
+    "files" : [
+      "059-romance-wildflower-wash.jpg",
+      "059-romance-wildflower-wash-p1.jpg",
+      "059-romance-wildflower-wash-p2.jpg"
+    ],
+    "idea" : "A loose wet-in-wet wash of field colors blooms over the top half and fades into cream paper, where a soft serif title waits.",
+    "palettes" : [
+      "Lavender Field",
+      "Peach Orchard",
+      "Seaglass"
+    ],
+    "tags" : [
+      "painted",
+      "light",
+      "sweet",
+      "soft",
+      "romantic",
+      "gentle"
+    ],
+    "id" : "romance-wildflower-wash",
+    "genre" : "Romance"
+  },
+  {
+    "files" : [
+      "060-cozy-awning.jpg",
+      "060-cozy-awning-p1.jpg",
+      "060-cozy-awning-p2.jpg"
+    ],
+    "palettes" : [
+      "Mint Parlour",
+      "Raspberry",
+      "Butterscotch"
+    ],
+    "tags" : [
+      "graphic",
+      "light",
+      "cozy mystery",
+      "charming",
+      "playful",
+      "vintage"
+    ],
+    "genre" : "Cozy & Women's Fiction",
+    "idea" : "A striped shop awning with a scalloped edge crowns the cover, so the whole book becomes the shopfront; a warm soft serif title stacks below.",
+    "name" : "Awning",
+    "id" : "cozy-awning"
+  },
+  {
+    "genre" : "Cozy & Women's Fiction",
+    "tags" : [
+      "photo",
+      "light",
+      "cozy mystery",
+      "charming",
+      "classic",
+      "playful"
+    ],
+    "name" : "Magnifier",
+    "id" : "cozy-magnifier",
+    "idea" : "A round lens and a stout handle turn the photo into a view through a detective's magnifying glass, set on a quiet flat ground.",
+    "files" : [
+      "061-cozy-magnifier.jpg",
+      "061-cozy-magnifier-p1.jpg",
+      "061-cozy-magnifier-p2.jpg",
+      "061-cozy-magnifier-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Hedgerow",
+      "Duck Blue",
+      "Plum Jam"
+    ]
+  },
+  {
+    "idea" : "The cover is a jar of preserves: a cream oval label with a fine inner line sits on gingham, and the title is lettered on it like a homemade label.",
+    "palettes" : [
+      "Strawberry Gingham",
+      "Blueberry",
+      "Greengage"
+    ],
+    "id" : "cozy-jam-label",
+    "tags" : [
+      "graphic",
+      "light",
+      "cozy mystery",
+      "charming",
+      "vintage",
+      "playful"
+    ],
+    "files" : [
+      "062-cozy-jam-label.jpg",
+      "062-cozy-jam-label-p1.jpg",
+      "062-cozy-jam-label-p2.jpg"
+    ],
+    "name" : "Jam Label",
+    "genre" : "Cozy & Women's Fiction"
+  },
+  {
+    "id" : "cozy-garden-panel",
+    "genre" : "Cozy & Women's Fiction",
+    "palettes" : [
+      "Potting Shed",
+      "Foxglove",
+      "Night Garden"
+    ],
+    "idea" : "Split like a seed packet: a tall rounded panel of garden painting on the right, the title stacked down a quiet cream column on the left.",
+    "tags" : [
+      "photo",
+      "light",
+      "cozy mystery",
+      "botanical",
+      "elegant",
+      "asymmetric"
+    ],
+    "files" : [
+      "063-cozy-garden-panel.jpg",
+      "063-cozy-garden-panel-p1.jpg",
+      "063-cozy-garden-panel-p2.jpg",
+      "063-cozy-garden-panel-nophoto.jpg"
+    ],
+    "name" : "Garden Panel"
+  },
+  {
+    "files" : [
+      "064-cozy-hearth.jpg",
+      "064-cozy-hearth-p1.jpg",
+      "064-cozy-hearth-p2.jpg"
+    ],
+    "genre" : "Cozy & Women's Fiction",
+    "palettes" : [
+      "Hearthlight",
+      "Mossy Den",
+      "Dusk Plum"
+    ],
+    "id" : "cozy-hearth",
+    "name" : "Hearth",
+    "idea" : "A hearth arch drawn in one warm line holds a tiny two-tone flame, its glow and a few drifting sparks the only light on a dark ground.",
+    "tags" : [
+      "graphic",
+      "dark",
+      "cozy fantasy",
+      "warm",
+      "charming",
+      "minimal"
+    ]
+  },
+  {
+    "id" : "cozy-framed-print",
+    "genre" : "Cozy & Women's Fiction",
+    "tags" : [
+      "photo",
+      "light",
+      "cozy fantasy",
+      "gentle",
+      "elegant",
+      "vintage"
+    ],
+    "palettes" : [
+      "Moss & Cream",
+      "Fog & Heather",
+      "Honey & Pine"
+    ],
+    "files" : [
+      "065-cozy-framed-print.jpg",
+      "065-cozy-framed-print-p1.jpg",
+      "065-cozy-framed-print-p2.jpg",
+      "065-cozy-framed-print-nophoto.jpg"
+    ],
+    "name" : "Framed Print",
+    "idea" : "A landscape in a soft two-color duotone is matted and hairline-framed like a print hung in a cottage, the title lettered on the mat above."
+  },
+  {
+    "genre" : "Cozy & Women's Fiction",
+    "files" : [
+      "066-cozy-crescent.jpg",
+      "066-cozy-crescent-p1.jpg",
+      "066-cozy-crescent-p2.jpg"
+    ],
+    "name" : "Crescent",
+    "palettes" : [
+      "Plum Night",
+      "Teal Night",
+      "Rose Dusk"
+    ],
+    "idea" : "A crescent moon is cut from two overlapping circles above a soft, lowercase title, like a witch's shop sign at dusk.",
+    "tags" : [
+      "graphic",
+      "dark",
+      "cozy fantasy",
+      "whimsical",
+      "charming",
+      "celestial"
+    ],
+    "id" : "cozy-crescent"
+  },
+  {
+    "palettes" : [
+      "Walnut & Ivory",
+      "Painted Teal",
+      "Blackboard"
+    ],
+    "tags" : [
+      "graphic",
+      "dark",
+      "cozy mystery",
+      "charming",
+      "vintage",
+      "warm"
+    ],
+    "id" : "cozy-hanging-sign",
+    "idea" : "The title is painted on a cream shop sign hung by two chains against dark wood, with the author on a smaller sign swinging beneath it.",
+    "name" : "Hanging Sign",
+    "genre" : "Cozy & Women's Fiction",
+    "files" : [
+      "067-cozy-hanging-sign.jpg",
+      "067-cozy-hanging-sign-p1.jpg",
+      "067-cozy-hanging-sign-p2.jpg"
+    ]
+  },
+  {
+    "genre" : "Young Adult",
+    "files" : [
+      "068-youngadult-bleed.jpg",
+      "068-youngadult-bleed-p1.jpg",
+      "068-youngadult-bleed-p2.jpg",
+      "068-youngadult-bleed-nophoto.jpg"
+    ],
+    "id" : "youngadult-bleed",
+    "tags" : [
+      "photo",
+      "dark",
+      "bold type",
+      "neon",
+      "modern",
+      "condensed"
+    ],
+    "palettes" : [
+      "Ultraviolet",
+      "Acid",
+      "Arcade Blue"
+    ],
+    "idea" : "A photo flooded with one neon duotone; the title is set so large it bleeds off both edges of the cover.",
+    "name" : "Bleed"
+  },
+  {
+    "palettes" : [
+      "Tangerine",
+      "Lilac",
+      "Lime"
+    ],
+    "name" : "Orbit",
+    "idea" : "A huge circle of deep space is punched out of a loud flat color and circled by a single tilted orbit line; lowercase title below.",
+    "id" : "youngadult-orbit",
+    "tags" : [
+      "photo",
+      "light",
+      "bold type",
+      "modern",
+      "cosmic",
+      "graphic"
+    ],
+    "files" : [
+      "069-youngadult-orbit.jpg",
+      "069-youngadult-orbit-p1.jpg",
+      "069-youngadult-orbit-p2.jpg",
+      "069-youngadult-orbit-nophoto.jpg"
+    ],
+    "genre" : "Young Adult"
+  },
+  {
+    "palettes" : [
+      "Hot Pink",
+      "Electric",
+      "Mono Lime"
+    ],
+    "files" : [
+      "070-youngadult-echo.jpg",
+      "070-youngadult-echo-p1.jpg",
+      "070-youngadult-echo-p2.jpg"
+    ],
+    "name" : "Echo",
+    "idea" : "The title is set three times down the cover, fading up from a whisper to full volume, a typographic crescendo.",
+    "id" : "youngadult-echo",
+    "genre" : "Young Adult",
+    "tags" : [
+      "typographic",
+      "light",
+      "bold type",
+      "modern",
+      "loud",
+      "pattern"
+    ]
+  },
+  {
+    "tags" : [
+      "photo",
+      "dark",
+      "bold type",
+      "modern",
+      "dynamic",
+      "condensed"
+    ],
+    "idea" : "A tilted slab of flat color slices across a duotone photo, and the title rides its eight-degree angle, off balance and urgent.",
+    "name" : "Tilt",
+    "id" : "youngadult-tilt",
+    "files" : [
+      "071-youngadult-tilt.jpg",
+      "071-youngadult-tilt-p1.jpg",
+      "071-youngadult-tilt-p2.jpg",
+      "071-youngadult-tilt-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Signal Yellow",
+      "Ink Blue",
+      "Mint"
+    ],
+    "genre" : "Young Adult"
+  },
+  {
+    "name" : "Polaroid",
+    "idea" : "One instant photo taped to a flat color wall, with the title scrawled in marker across its bottom edge as if someone wrote on it.",
+    "tags" : [
+      "photo",
+      "light",
+      "contemporary",
+      "handwritten",
+      "playful",
+      "nostalgic"
+    ],
+    "palettes" : [
+      "Bubblegum",
+      "Sky",
+      "Tangerine"
+    ],
+    "genre" : "Young Adult",
+    "files" : [
+      "072-youngadult-polaroid.jpg",
+      "072-youngadult-polaroid-p1.jpg",
+      "072-youngadult-polaroid-p2.jpg",
+      "072-youngadult-polaroid-nophoto.jpg"
+    ],
+    "id" : "youngadult-polaroid"
+  },
+  {
+    "files" : [
+      "073-youngadult-blood-moon.jpg",
+      "073-youngadult-blood-moon-p1.jpg",
+      "073-youngadult-blood-moon-p2.jpg"
+    ],
+    "palettes" : [
+      "Blood Moon",
+      "Ice Moon",
+      "Gold Eclipse"
+    ],
+    "genre" : "Young Adult",
+    "idea" : "A flat red moon rises behind one razor-sharp mountain silhouette; vast dark space, and a carved title on the ground below.",
+    "tags" : [
+      "graphic",
+      "dark",
+      "ya fantasy",
+      "epic",
+      "minimal",
+      "bold type"
+    ],
+    "id" : "youngadult-blood-moon",
+    "name" : "Blood Moon"
+  },
+  {
+    "palettes" : [
+      "Red Alert",
+      "Toxic",
+      "Cold Case"
+    ],
+    "files" : [
+      "074-youngadult-sliver.jpg",
+      "074-youngadult-sliver-p1.jpg",
+      "074-youngadult-sliver-p2.jpg",
+      "074-youngadult-sliver-nophoto.jpg"
+    ],
+    "name" : "Sliver",
+    "idea" : "The photo is cut down to a thin eye-line band across black, like a redacted file, with a towering condensed title below.",
+    "tags" : [
+      "photo",
+      "dark",
+      "ya thriller",
+      "bold type",
+      "minimal",
+      "condensed"
+    ],
+    "id" : "youngadult-sliver",
+    "genre" : "Young Adult"
+  },
+  {
+    "id" : "youngadult-horizon",
+    "palettes" : [
+      "Golden Hour",
+      "Blue Hour",
+      "Citrus"
+    ],
+    "genre" : "Young Adult",
+    "tags" : [
+      "graphic",
+      "light",
+      "contemporary",
+      "summer",
+      "romantic",
+      "modern"
+    ],
+    "idea" : "A sunset gradient, a flat sun half-sunk below a hard horizon line, and three fading reflections on the water; the title hangs in the sky.",
+    "name" : "Horizon",
+    "files" : [
+      "075-youngadult-horizon.jpg",
+      "075-youngadult-horizon-p1.jpg",
+      "075-youngadult-horizon-p2.jpg"
+    ]
+  },
+  {
+    "genre" : "Fantasy",
+    "idea" : "A single gold emblem, a blade driven through a ring, glows in the dark like a sigil stamped on a war banner.",
+    "palettes" : [
+      "Midnight & Gilt",
+      "Oxblood & Brass",
+      "Forest & Silver"
+    ],
+    "name" : "Sword in the Ring",
+    "tags" : [
+      "graphic",
+      "dark",
+      "epic",
+      "emblem",
+      "serif",
+      "minimal"
+    ],
+    "id" : "fantasy-sword-in-the-ring",
+    "files" : [
+      "076-fantasy-sword-in-the-ring.jpg",
+      "076-fantasy-sword-in-the-ring-p1.jpg",
+      "076-fantasy-sword-in-the-ring-p2.jpg"
+    ]
+  },
+  {
+    "tags" : [
+      "photo",
+      "light",
+      "epic",
+      "serif",
+      "classic",
+      "elegant"
+    ],
+    "palettes" : [
+      "Vellum & Lapis",
+      "Slate & Ember",
+      "Bone & Moss"
+    ],
+    "name" : "Atlas Plate",
+    "id" : "fantasy-atlas-plate",
+    "idea" : "A vellum band sits over the painted land like the title plate of an old atlas, split from the world by one hard line.",
+    "files" : [
+      "077-fantasy-atlas-plate.jpg",
+      "077-fantasy-atlas-plate-p1.jpg",
+      "077-fantasy-atlas-plate-p2.jpg",
+      "077-fantasy-atlas-plate-nophoto.jpg"
+    ],
+    "genre" : "Fantasy"
+  },
+  {
+    "tags" : [
+      "photo",
+      "dark",
+      "epic",
+      "serif",
+      "arch",
+      "atmospheric"
+    ],
+    "name" : "The Gate",
+    "genre" : "Fantasy",
+    "idea" : "The world is glimpsed through a single gold-lined arch, a doorway the reader is invited to step through.",
+    "files" : [
+      "078-fantasy-the-gate.jpg",
+      "078-fantasy-the-gate-p1.jpg",
+      "078-fantasy-the-gate-p2.jpg",
+      "078-fantasy-the-gate-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Basalt & Gold",
+      "Lapis Night",
+      "Ivory & Oxide"
+    ],
+    "id" : "fantasy-the-gate"
+  },
+  {
+    "palettes" : [
+      "Cream & Garnet",
+      "Frost & Silver",
+      "Night Glass"
+    ],
+    "files" : [
+      "079-fantasy-hand-mirror.jpg",
+      "079-fantasy-hand-mirror-p1.jpg",
+      "079-fantasy-hand-mirror-p2.jpg",
+      "079-fantasy-hand-mirror-nophoto.jpg"
+    ],
+    "id" : "fantasy-hand-mirror",
+    "idea" : "The heroine looks out of an enchanted hand mirror, the whole cover drawn as a single object on a pale ground.",
+    "tags" : [
+      "photo",
+      "light",
+      "fairytale",
+      "romantic",
+      "elegant",
+      "italic"
+    ],
+    "genre" : "Fantasy",
+    "name" : "Hand Mirror"
+  },
+  {
+    "tags" : [
+      "graphic",
+      "light",
+      "fairytale",
+      "playful",
+      "folk",
+      "modern"
+    ],
+    "files" : [
+      "080-fantasy-cut-paper-wood.jpg",
+      "080-fantasy-cut-paper-wood-p1.jpg",
+      "080-fantasy-cut-paper-wood-p2.jpg"
+    ],
+    "name" : "Cut-Paper Wood",
+    "idea" : "A fairytale forest cut from two layers of paper triangles, with one red moon caught in the branches.",
+    "palettes" : [
+      "Cream & Pine",
+      "Snow & Ink",
+      "Dusk Rose"
+    ],
+    "id" : "fantasy-cut-paper-wood",
+    "genre" : "Fantasy"
+  },
+  {
+    "files" : [
+      "081-fantasy-library-binding.jpg",
+      "081-fantasy-library-binding-p1.jpg",
+      "081-fantasy-library-binding-p2.jpg"
+    ],
+    "tags" : [
+      "graphic",
+      "dark",
+      "literary",
+      "elegant",
+      "vintage",
+      "minimal"
+    ],
+    "idea" : "A cloth-bound book with a tiny gilt key at its center: the smallest object promising the largest secret.",
+    "id" : "fantasy-library-binding",
+    "name" : "Library Binding",
+    "genre" : "Fantasy",
+    "palettes" : [
+      "Bottle Green & Gilt",
+      "Oxblood Cloth",
+      "Navy Buckram"
+    ]
+  },
+  {
+    "files" : [
+      "082-fantasy-the-slit.jpg",
+      "082-fantasy-the-slit-p1.jpg",
+      "082-fantasy-the-slit-p2.jpg",
+      "082-fantasy-the-slit-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Bone & Blood",
+      "Ash & Violet",
+      "Soot & Gold"
+    ],
+    "idea" : "Only the eyes survive: the portrait is cut to a blood-washed slit across a black cover.",
+    "tags" : [
+      "photo",
+      "dark",
+      "grimdark",
+      "moody",
+      "serif",
+      "bold type"
+    ],
+    "id" : "fantasy-the-slit",
+    "name" : "The Slit",
+    "genre" : "Fantasy"
+  },
+  {
+    "idea" : "A blackletter title sealed inside a red lozenge, like a warning painted on a plague door.",
+    "tags" : [
+      "graphic",
+      "dark",
+      "grimdark",
+      "blackletter",
+      "bold type",
+      "gothic"
+    ],
+    "id" : "fantasy-blood-diamond",
+    "genre" : "Fantasy",
+    "palettes" : [
+      "Char & Crimson",
+      "Moss & Bone",
+      "Midnight Ink"
+    ],
+    "files" : [
+      "083-fantasy-blood-diamond.jpg",
+      "083-fantasy-blood-diamond-p1.jpg",
+      "083-fantasy-blood-diamond-p2.jpg"
+    ],
+    "name" : "Blood Diamond"
+  },
+  {
+    "tags" : [
+      "photo",
+      "dark",
+      "moody",
+      "atmospheric",
+      "serif",
+      "minimal"
+    ],
+    "files" : [
+      "084-fantasy-eclipse.jpg",
+      "084-fantasy-eclipse-p1.jpg",
+      "084-fantasy-eclipse-p2.jpg",
+      "084-fantasy-eclipse-nophoto.jpg"
+    ],
+    "name" : "Eclipse",
+    "genre" : "Fantasy",
+    "idea" : "A black sun ringed by a hairline corona hangs over a darkened land; nothing else is needed.",
+    "palettes" : [
+      "Eclipse Gold",
+      "Blood Moon",
+      "Cold Corona"
+    ],
+    "id" : "fantasy-eclipse"
+  },
+  {
+    "files" : [
+      "085-sciencefiction-orbital-diagram.jpg",
+      "085-sciencefiction-orbital-diagram-p1.jpg",
+      "085-sciencefiction-orbital-diagram-p2.jpg"
+    ],
+    "id" : "sciencefiction-orbital-diagram",
+    "idea" : "The cover is a scientific figure: hairline orbits around a star, and one red world the story happens on.",
+    "palettes" : [
+      "Lab White & Signal",
+      "Blueprint",
+      "Graphite & Cyan"
+    ],
+    "name" : "Orbital Diagram",
+    "genre" : "Science Fiction",
+    "tags" : [
+      "graphic",
+      "light",
+      "hard sf",
+      "swiss",
+      "minimal",
+      "modern"
+    ]
+  },
+  {
+    "files" : [
+      "086-sciencefiction-planet-limb.jpg",
+      "086-sciencefiction-planet-limb-p1.jpg",
+      "086-sciencefiction-planet-limb-p2.jpg",
+      "086-sciencefiction-planet-limb-nophoto.jpg"
+    ],
+    "genre" : "Science Fiction",
+    "palettes" : [
+      "Vacuum",
+      "Mars Dawn",
+      "Ice Moon"
+    ],
+    "name" : "Planet Limb",
+    "id" : "sciencefiction-planet-limb",
+    "idea" : "Half the cover is pure vacuum; the other half is the curve of a world, with wide type floating in the silence between.",
+    "tags" : [
+      "photo",
+      "dark",
+      "hard sf",
+      "minimal",
+      "wide type",
+      "atmospheric"
+    ]
+  },
+  {
+    "tags" : [
+      "graphic",
+      "dark",
+      "hard sf",
+      "condensed",
+      "bold type",
+      "modern"
+    ],
+    "palettes" : [
+      "Deep Field & Phosphor",
+      "Ink & Radar Orange",
+      "Paper & Cobalt"
+    ],
+    "files" : [
+      "087-sciencefiction-carrier-wave.jpg",
+      "087-sciencefiction-carrier-wave-p1.jpg",
+      "087-sciencefiction-carrier-wave-p2.jpg"
+    ],
+    "id" : "sciencefiction-carrier-wave",
+    "idea" : "A single signal pulses up from the bottom edge in fading rings toward a giant condensed title.",
+    "name" : "Carrier Wave",
+    "genre" : "Science Fiction"
+  },
+  {
+    "palettes" : [
+      "Admiralty",
+      "Red Giant",
+      "Teal Nebula"
+    ],
+    "id" : "sciencefiction-rank-insignia",
+    "genre" : "Science Fiction",
+    "idea" : "Three gold chevrons, the rank stripes of a fleet, stand alone against the galaxy like a uniform patch.",
+    "tags" : [
+      "photo",
+      "dark",
+      "space opera",
+      "epic",
+      "bold type",
+      "military"
+    ],
+    "files" : [
+      "088-sciencefiction-rank-insignia.jpg",
+      "088-sciencefiction-rank-insignia-p1.jpg",
+      "088-sciencefiction-rank-insignia-p2.jpg",
+      "088-sciencefiction-rank-insignia-nophoto.jpg"
+    ],
+    "name" : "Rank Insignia"
+  },
+  {
+    "idea" : "A hard duotone portrait is cut off at the chest by a slab of signal color, and the title is printed straight onto the slab.",
+    "palettes" : [
+      "Navy & Amber",
+      "Oxide & Mint",
+      "Ink & Signal Yellow"
+    ],
+    "tags" : [
+      "photo",
+      "dark",
+      "space opera",
+      "bold type",
+      "condensed",
+      "modern"
+    ],
+    "genre" : "Science Fiction",
+    "files" : [
+      "089-sciencefiction-signal-block.jpg",
+      "089-sciencefiction-signal-block-p1.jpg",
+      "089-sciencefiction-signal-block-p2.jpg",
+      "089-sciencefiction-signal-block-nophoto.jpg"
+    ],
+    "name" : "Signal Block",
+    "id" : "sciencefiction-signal-block"
+  },
+  {
+    "tags" : [
+      "graphic",
+      "dark",
+      "space opera",
+      "epic",
+      "wide type",
+      "minimal"
+    ],
+    "name" : "Ringed Crescent",
+    "files" : [
+      "090-sciencefiction-ringed-crescent.jpg",
+      "090-sciencefiction-ringed-crescent-p1.jpg",
+      "090-sciencefiction-ringed-crescent-p2.jpg"
+    ],
+    "idea" : "A planet too big for the cover rises in the dark, lit on one thin edge and crossed by the hairline of its ring.",
+    "genre" : "Science Fiction",
+    "id" : "sciencefiction-ringed-crescent",
+    "palettes" : [
+      "Void & Solar",
+      "Violet Dusk",
+      "Ice Giant"
+    ]
+  },
+  {
+    "tags" : [
+      "typographic",
+      "light",
+      "near future",
+      "literary",
+      "serif",
+      "modern"
+    ],
+    "id" : "sciencefiction-misregistered",
+    "palettes" : [
+      "Newsprint & Cyan",
+      "Riso Pink",
+      "Night Mode"
+    ],
+    "name" : "Misregistered",
+    "genre" : "Science Fiction",
+    "idea" : "The title is printed twice, a hair out of register, so the near future feels like a signal that won't quite hold still.",
+    "files" : [
+      "091-sciencefiction-misregistered.jpg",
+      "091-sciencefiction-misregistered-p1.jpg",
+      "091-sciencefiction-misregistered-p2.jpg"
+    ]
+  },
+  {
+    "files" : [
+      "092-sciencefiction-lit-screen.jpg",
+      "092-sciencefiction-lit-screen-p1.jpg",
+      "092-sciencefiction-lit-screen-p2.jpg",
+      "092-sciencefiction-lit-screen-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Concrete & Glow",
+      "Midnight Scroll",
+      "Peach & Teal"
+    ],
+    "name" : "Lit Screen",
+    "id" : "sciencefiction-lit-screen",
+    "tags" : [
+      "photo",
+      "light",
+      "near future",
+      "literary",
+      "minimal",
+      "serif"
+    ],
+    "genre" : "Science Fiction",
+    "idea" : "One small glowing screen in a vast quiet field: the only face left is the one inside the device."
+  },
+  {
+    "files" : [
+      "093-historical-censored-print.jpg",
+      "093-historical-censored-print-p1.jpg",
+      "093-historical-censored-print-p2.jpg",
+      "093-historical-censored-print-nophoto.jpg"
+    ],
+    "id" : "historical-censored-print",
+    "palettes" : [
+      "Kraft & Stamp Red",
+      "Field Grey",
+      "Navy Ledger"
+    ],
+    "name" : "Censored Print",
+    "idea" : "A sepia photograph mounted on worn paper, cleared for release by a crooked red censor's stamp.",
+    "genre" : "Historical",
+    "tags" : [
+      "photo",
+      "light",
+      "wartime",
+      "vintage",
+      "condensed",
+      "documentary"
+    ]
+  },
+  {
+    "tags" : [
+      "graphic",
+      "dark",
+      "wartime",
+      "condensed",
+      "bold type",
+      "atmospheric"
+    ],
+    "id" : "historical-searchlights",
+    "name" : "Searchlights",
+    "files" : [
+      "094-historical-searchlights.jpg",
+      "094-historical-searchlights-p1.jpg",
+      "094-historical-searchlights-p2.jpg"
+    ],
+    "genre" : "Historical",
+    "idea" : "Two pale searchlight beams cross over a blacked-out city, sweeping straight through a towering title.",
+    "palettes" : [
+      "Blitz Night",
+      "Ember Raid",
+      "Moonlit Steel"
+    ]
+  },
+  {
+    "name" : "Ribbon",
+    "id" : "historical-ribbon",
+    "files" : [
+      "095-historical-ribbon.jpg",
+      "095-historical-ribbon-p1.jpg",
+      "095-historical-ribbon-p2.jpg",
+      "095-historical-ribbon-nophoto.jpg"
+    ],
+    "genre" : "Historical",
+    "idea" : "A striped medal ribbon runs the full height, dividing a stacked title column from a soldier's quiet face.",
+    "tags" : [
+      "photo",
+      "light",
+      "wartime",
+      "asymmetric",
+      "condensed",
+      "moody"
+    ],
+    "palettes" : [
+      "Linen & Ribbon Red",
+      "Olive Drab",
+      "Night Ledger"
+    ]
+  },
+  {
+    "tags" : [
+      "graphic",
+      "dark",
+      "gilded age",
+      "art deco",
+      "elegant",
+      "glamorous"
+    ],
+    "name" : "Deco Window",
+    "files" : [
+      "096-historical-deco-window.jpg",
+      "096-historical-deco-window-p1.jpg",
+      "096-historical-deco-window-p2.jpg"
+    ],
+    "genre" : "Historical",
+    "id" : "historical-deco-window",
+    "idea" : "A black arched window set into a gilded sunburst, the title glowing inside it like a ballroom marquee.",
+    "palettes" : [
+      "Jet & Gilt",
+      "Emerald Salon",
+      "Champagne"
+    ]
+  },
+  {
+    "palettes" : [
+      "Laid Paper & Sealing Wax",
+      "Dove & Ink Blue",
+      "Tea & Black Wax"
+    ],
+    "id" : "historical-sealing-wax",
+    "idea" : "The cover is a private letter: an italic title written on cream paper, closed with one red wax seal.",
+    "files" : [
+      "097-historical-sealing-wax.jpg",
+      "097-historical-sealing-wax-p1.jpg",
+      "097-historical-sealing-wax-p2.jpg"
+    ],
+    "name" : "Sealing Wax",
+    "genre" : "Historical",
+    "tags" : [
+      "typographic",
+      "light",
+      "period",
+      "regency",
+      "elegant",
+      "romantic"
+    ]
+  },
+  {
+    "name" : "Gallery Plaque",
+    "id" : "historical-gallery-plaque",
+    "idea" : "The heroine hangs in a gilt frame like a museum portrait, named on a small engraved plaque.",
+    "files" : [
+      "098-historical-gallery-plaque.jpg",
+      "098-historical-gallery-plaque-p1.jpg",
+      "098-historical-gallery-plaque-p2.jpg",
+      "098-historical-gallery-plaque-nophoto.jpg"
+    ],
+    "palettes" : [
+      "Walnut & Gilt",
+      "Black Lacquer",
+      "Ivory Plaque"
+    ],
+    "genre" : "Historical",
+    "tags" : [
+      "photo",
+      "dark",
+      "gilded age",
+      "period",
+      "elegant",
+      "serif"
+    ]
+  },
+  {
+    "genre" : "Historical",
+    "palettes" : [
+      "Oxblood & Ivory",
+      "Prussian",
+      "Moss Saga"
+    ],
+    "files" : [
+      "099-historical-saga-lintel.jpg",
+      "099-historical-saga-lintel-p1.jpg",
+      "099-historical-saga-lintel-p2.jpg",
+      "099-historical-saga-lintel-nophoto.jpg"
+    ],
+    "id" : "historical-saga-lintel",
+    "name" : "Saga Lintel",
+    "tags" : [
+      "photo",
+      "dark",
+      "saga",
+      "epic",
+      "serif",
+      "bold type"
+    ],
+    "idea" : "One enormous word spans the sky like a carved lintel over generations of land; a deep band below carries the family name."
+  },
+  {
+    "tags" : [
+      "graphic",
+      "light",
+      "saga",
+      "minimal",
+      "serif",
+      "atmospheric"
+    ],
+    "files" : [
+      "100-historical-the-crossing.jpg",
+      "100-historical-the-crossing-p1.jpg",
+      "100-historical-the-crossing-p2.jpg"
+    ],
+    "name" : "The Crossing",
+    "genre" : "Historical",
+    "palettes" : [
+      "Linen Sky & Atlantic",
+      "Dusk Harbour",
+      "Green Water"
+    ],
+    "id" : "historical-the-crossing",
+    "idea" : "A pale sky over a deep sea with one tiny ship on the horizon: a generation's voyage reduced to a single line."
+  }
+]
